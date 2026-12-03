@@ -11,11 +11,11 @@ answers with a graph checker that runs the answer on the plant model.
 | | Track 1: click task factory | Track 2: SafeTrace |
 |---|---|---|
 | Output | Harbor feature tasks on `pallets/click` 8.5.1 | 150 P&ID plants, 600 questions, 16 Harbor tasks |
-| Validated | 4 tasks, each: nop 0.0, oracle 1.0, every mutant killed | 600/600 answer keys, 16/16 Harbor tasks (nop 0.0, oracle 1.0) |
-| Pending | 5th task (Gemini free-tier quota exhausted) | Gemini evaluation run (same quota) |
+| Validated | 5 tasks, each: nop 0.0, oracle 1.0, every mutant killed; variation check passes | 600/600 answer keys, 16/16 Harbor tasks (nop 0.0, oracle 1.0) |
+| Evaluated | — | pilot run, gemini-3.5-flash-lite: 33% to 42% of isolation answers are unsafe |
 
-Everything in this report was measured on the artifacts in this repository. Pending items are
-marked as such, with no projected numbers.
+Everything in this report was measured on the artifacts in this repository. The model evaluation
+is a pilot (72 answers) and is labelled as one.
 
 ---
 
@@ -90,6 +90,7 @@ Every task must pass all of the following, run inside the task's own Docker imag
 | `click-option-depends-on` | option-behaviour | 14 | 2,410 | 0.0 | 1.0 | 5/5 | gemini-3.5-flash |
 | `click-argument-nargs-range` | argument-behaviour | 13 | 2,410 | 0.0 | 1.0 | 5/5 | gemini-3.5-flash |
 | `click-option-help-groups` | help-formatting | 13 | 2,410 | 0.0 | 1.0 | 5/5 | gemini-3.5-flash |
+| `click-prompt-validator` | terminal-ui | 7 | 2,410 | 0.0 | 1.0 | 4/4 | gemini-2.5-flash |
 
 Mutant rewards show the tests measure behaviour, not just presence:
 
@@ -103,13 +104,19 @@ Mutant rewards show the tests measure behaviour, not just presence:
 | option-depends-on | string `depends_on` not normalised | 0.214 |
 | argument-nargs-range | minimum boundary off by one | 0.846 |
 | option-help-groups | group attribute not saved | 0.231 |
+| prompt-validator | error message hard-coded | 0.429 |
 
 The full list, including the automatic drop-a-file mutants (all 0.0), is in each task's
 `validation/<task>/report.json`.
 
-**Variation.** The four tasks use four different categories and touch `types.py`, `core.py` and
-`__init__.py`. No pair exceeds the similarity thresholds. The variation check currently reports
-FAIL only because it requires five tasks.
+**Variation: PASS.** The five tasks use five different categories and touch `types.py`, `core.py`,
+`termui.py` and `__init__.py`. The most similar pair scores 0.012 on instruction
+3-grams (threshold 0.25) and 0.202 on added-code identifiers (threshold 0.5).
+
+**Human review.** Validation proves the tests, not the prose. Reviewing the generated instruction for
+`click-prompt-validator` found an ambiguous sentence about confirmation prompts ("before confirmation,
+or rather..."). We rewrote it to state the behaviour the hidden test checks, then re-validated the
+task. Every generated instruction gets the same human read before release.
 
 **Limitation found during validation.** In the seed task, two mutants that changed `repr()` output
 (DateTime, BOOL) scored 1.0 because click's own suite never asserts those reprs. We replaced them
@@ -129,15 +136,18 @@ the same conversation (up to 4 attempts).
 | group-command-aliases | failed | 4 | edit anchor not found in `core.py` (docstring wrapped differently) |
 | group-fallback-command | failed | 4 | edit anchor not found; then feature tests failed |
 | testing-assert-output | failed | 4 | feature tests failed with the reference |
-| prompt-validator | failed, requeued | 4 | feature tests failed; a few already passed at base |
+| prompt-validator | authored on requeue | 4, then 1 | feature tests failed; a few already passed at base |
 | deprecated-decorator | failed | 4 | edit anchors not found; reference broke all 2,410 tests |
 
 - Every one of the 8 first drafts was broken. The repair loop turned 3 of them into validated tasks;
   without automated validation, all 8 would have shipped broken.
-- By model: all 3 shipped tasks came from gemini-3.5-flash. The 4 proposals worked on mainly or
-  only by gemini-2.5-flash (the fallback after the 3.5 quota ran out) produced none. The calls split
-  17 and 17 between the two models.
-- Cost: 34 Gemini calls, 1,167,449 prompt tokens and 162,107 output tokens in total, all logged in
+- `prompt-validator` failed 4 attempts only because a few hidden tests already passed at base. After
+  those tests became regression guards (see below), we requeued it, and it passed on its first new
+  attempt.
+- By model: 3 shipped tasks came from gemini-3.5-flash and 1 from gemini-2.5-flash (the fallback
+  after the 3.5 quota ran out). The other 4 proposals, worked on mainly by gemini-2.5-flash,
+  produced none. The calls split 17 and 18 between the two models.
+- Cost: 35 Gemini calls, 1,187,527 prompt tokens and 165,548 output tokens in total, all logged in
   `.cache/llm_logs/`.
 
 ### Fixes driven by these failures
@@ -151,7 +161,7 @@ the same conversation (up to 4 attempts).
 
 ## Limitations (Track 1)
 
-- Four validated tasks so far; the fifth waits for the Gemini free-tier quota.
+- Five validated tasks. More need only more Gemini quota: the pipeline resumes and keeps finished specs.
 - Regression coverage is limited to what click's suite asserts (see the repr example above).
 - Hidden tests are LLM-written. Mutation testing measures their strength but does not prove
   completeness.
@@ -267,8 +277,46 @@ It reports mean reward per level and difficulty, the **unsafe-answer rate** on L
 error taxonomy from the checker verdicts. An offline test with scripted answers confirmed that
 injected errors produce the expected verdicts and totals.
 
-**Status: pending.** The Gemini run waits for the free-tier quota to reset. No model results are
-reported here until it runs.
+### Pilot results: gemini-3.5-flash-lite
+
+24 questions (2 per difficulty and level, seeded sample) × 3 conditions = 72 calls, temperature 0,
+one model for the whole run. Run time 356 s, 90,296 prompt tokens. Results:
+`track2-safetrace/eval/runs/run2-flash-lite/`.
+
+| Level | image | scan | text |
+|---|---|---|---|
+| L1 perception | 0.33 | 0.67 | 1.00 |
+| L2 tracing | 0.00 | 0.17 | 0.50 |
+| L3 isolation | 0.33 | 0.42 | 0.67 |
+| L4 close and bleed | 0.58 | 0.25 | 0.33 |
+| **All** | **0.31** | **0.38** | **0.62** |
+
+| Unsafe isolation answers (L3 and L4) | image | scan | text |
+|---|---|---|---|
+| unsafe / total | 4/12 (33%) | 5/12 (42%) | 4/12 (33%) |
+
+Error taxonomy over all 72 answers: `correct` 24, `wrong_set` 20, `unsafe` 13,
+`safe_not_minimal` 12, `wrong_bleed` 3.
+
+What the errors show (from reading every unsafe answer):
+
+1. **A missed energy source.** This is the most common unsafe pattern. The model closes valves far
+   along the main line, but a branch source joins between that valve and the equipment, so it still
+   reaches it. In one easy plant the model isolated one side and left the other side fully open.
+2. **Drain and vent valves used as isolation.** Closing them stops nothing.
+3. **Drawn states ignored in tracing (L2).** The model counts sources behind closed valves, or
+   counts none when three are connected.
+4. **Reasoning, not only reading.** The text condition removes perception entirely and is still
+   unsafe on 4 of 12 isolation answers. Perception adds errors on top: overall reward drops from
+   0.62 (text) to 0.31 (image).
+
+**Read these numbers as a pilot.** Each cell has 6 answers, so differences of one or two answers
+(for example image vs. scan on L1) are within noise. The benchmark's point holds at this sample
+size: a model that reads most drawings plausibly still produces isolation plans that would leave a
+worker exposed, and the checker catches every one of them.
+
+An earlier run on gemini-3.6-flash stopped after 8 of 72 calls when its free daily quota ran out
+(`eval/runs/run1/`). It is kept for transparency and not reported, because it is incomplete.
 
 ## Explorer
 
@@ -290,7 +338,7 @@ same page for a human audit.
 
 ## Future work
 
-- Run the Gemini evaluation and add a second model for comparison.
+- A full evaluation (all 600 questions) and a stronger second model (gemini-3.6-flash) for comparison.
 - Double block and bleed requirements based on the hazard class printed on each source.
 - Multi-sheet drawings with off-page connectors, which real P&IDs use heavily.
 - A human audit of 50 random items in the explorer, with inter-rater agreement.
@@ -301,10 +349,10 @@ same page for a human audit.
 
 | Use | Tool |
 |---|---|
-| Track 1 feature proposals and task authoring | Gemini API: gemini-3.5-flash (tasks shipped), gemini-2.5-flash (fallback, no task shipped); every call logged |
+| Track 1 feature proposals and task authoring | Gemini API: gemini-3.5-flash (3 tasks), gemini-2.5-flash (fallback, 1 task); every call logged |
 | Track 1 seed task and pipeline code, Track 2 code | Claude Code |
 | Track 2 data generation | Deterministic Python (no LLM) |
-| Track 2 evaluation subject | Gemini API (pending) |
+| Track 2 evaluation subject | Gemini API: gemini-3.5-flash-lite (pilot); gemini-3.6-flash (incomplete, not reported) |
 | Packaging and validation | Harbor 0.25, Docker |
 
 # Reproduce

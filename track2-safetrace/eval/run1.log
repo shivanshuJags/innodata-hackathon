@@ -1,0 +1,63 @@
+24 questions x 3 conditions; 72 calls to make
+  [llm] model overloaded, switching to gemini-3.6-flash
+[1/72] st-easy-24-L1 image: correct (1.0)
+[2/72] st-easy-24-L1 scan: wrong_set (0.0)
+[3/72] st-easy-24-L1 text: correct (1.0)
+[4/72] st-easy-48-L1 image: wrong_set (0.0)
+[5/72] st-easy-48-L1 scan: correct (1.0)
+[6/72] st-easy-48-L1 text: correct (1.0)
+[7/72] st-easy-26-L2 image: correct (1.0)
+[8/72] st-easy-26-L2 scan: correct (1.0)
+  [llm] model overloaded, switching to gemini-3.7-flash
+  [llm] model overloaded, switching to gemini-3.8-flash
+  [llm] model overloaded, switching to gemini-flash-latest
+exit=1
+24 questions x 3 conditions; 64 calls to make
+  [llm] gemini-3.6-flash overloaded, retrying in 10s
+  [llm] gemini-3.6-flash overloaded, retrying in 20s
+  [llm] gemini-3.6-flash overloaded, retrying in 40s
+  [llm] gemini-3.6-flash overloaded, retrying in 80s
+  [llm] gemini-3.6-flash overloaded, retrying in 120s
+  [llm] gemini-3.6-flash overloaded, retrying in 120s
+  [llm] gemini-3.6-flash overloaded, retrying in 120s
+  [llm] gemini-3.6-flash overloaded, retrying in 120s
+stopping: gemini-3.6-flash quota exhausted (wait 84274s)
+# SafeTrace evaluation: run1
+
+Models: gemini-3.6-flash
+
+## Mean reward by level
+
+| Level | image | scan | text |
+|---|---|---|---|
+| L1 | 0.50 (n=2) | 0.50 (n=2) | 1.00 (n=2) |
+| L2 | 1.00 (n=1) | 1.00 (n=1) | - |
+| L3 | - | - | - |
+| L4 | - | - | - |
+
+## Mean reward by difficulty
+
+| Difficulty | image | scan | text |
+|---|---|---|---|
+| easy | 0.67 (n=3) | 0.67 (n=3) | 1.00 (n=2) |
+| medium | - | - | - |
+| hard | - | - | - |
+
+## Unsafe-answer rate (L3 and L4)
+
+An answer is unsafe if an energy source still reaches the equipment or a check/control valve is credited as isolation.
+
+| Condition | Unsafe | Rate |
+|---|---|---|
+| image | - | - |
+| scan | - | - |
+| text | - | - |
+
+## Error taxonomy
+
+| Verdict | image | scan | text |
+|---|---|---|---|
+| `correct` | 2 | 2 | 2 |
+| `wrong_set` | 1 | 1 | 0 |
+
+exit=0

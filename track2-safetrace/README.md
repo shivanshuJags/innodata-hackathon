@@ -84,6 +84,7 @@ Items that fail any check are rejected and the next seed is used. The report lis
 | Minimum isolation size | easy 2 to 3 valves, medium 2 to 3, hard 2 to 4 |
 | Plants with several valid minimal isolations | 145 of 150 (why a checker is needed) |
 | Harbor tasks | 16/16 pass: nop 0.0, oracle 1.0 (`validation/harbor/report.json`) |
+| Pilot evaluation, gemini-3.5-flash-lite (72 answers) | mean reward 0.31 image, 0.38 scan, 0.62 text; 33% to 42% of isolation answers unsafe (`eval/runs/run2-flash-lite/SUMMARY.md`) |
 
 ## Evaluation
 

@@ -7,8 +7,8 @@ Conditions for the same question:
 
 Results are appended to eval/runs/<run>/results.jsonl, so an interrupted run resumes.
 
-Environment: GEMINI_API_KEY, GEMINI_MODEL, optional GEMINI_FALLBACK_MODELS (comma-separated).
-Track 1's .env is read as a fallback so one key serves both tracks.
+Environment: GEMINI_API_KEY and GEMINI_EVAL_MODEL (or GEMINI_MODEL). Track 1's .env is read
+too, so one key serves both tracks. A run holds one model's answers only.
 """
 
 from __future__ import annotations
@@ -41,33 +41,27 @@ def _load_env() -> None:
                     os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
-class QuotaExhausted(RuntimeError):
-    pass
+class Unavailable(RuntimeError):
+    """The model cannot answer now (quota exhausted or persistently overloaded); resume later."""
 
 
 class Gemini:
-    """Single-turn calls with the same fallback rules as the Track 1 client."""
+    """One model per evaluation run, so every score in a run belongs to the same model.
+
+    Unlike the Track 1 authoring client there is no fallback chain: a benchmark measures one
+    model. Overload is retried with backoff on the same model; an exhausted quota stops the run,
+    which resumes from results.jsonl when re-run.
+    """
+
+    MAX_OVERLOADED = 12  # consecutive 5xx before giving up for now
 
     def __init__(self) -> None:
         _load_env()
         self.key = os.environ.get("GEMINI_API_KEY") or ""
-        if not self.key:
-            raise SystemExit("Set GEMINI_API_KEY")
-        chain = [os.environ.get("GEMINI_MODEL", "")] + os.environ.get("GEMINI_FALLBACK_MODELS", "").split(",")
-        self.chain = [m.strip().removeprefix("models/") for m in chain if m.strip()]
-        if not self.chain:
-            raise SystemExit("Set GEMINI_MODEL")
-        self.i = 0
-
-    @property
-    def model(self) -> str:
-        return self.chain[self.i]
-
-    def _next(self, why: str) -> None:
-        if self.i + 1 >= len(self.chain):
-            raise QuotaExhausted(f"all models unavailable ({why}); re-run later to resume")
-        self.i += 1
-        print(f"  [llm] {why}, switching to {self.model}", flush=True)
+        model = os.environ.get("GEMINI_EVAL_MODEL") or os.environ.get("GEMINI_MODEL") or ""
+        if not self.key or not model:
+            raise SystemExit("Set GEMINI_API_KEY and GEMINI_EVAL_MODEL (or GEMINI_MODEL)")
+        self.model = model.strip().removeprefix("models/")
 
     def ask(self, parts: list[dict]) -> tuple[str, dict]:
         body = json.dumps({"contents": [{"role": "user", "parts": parts}],
@@ -82,24 +76,20 @@ class Gemini:
                 break
             except urllib.error.HTTPError as e:
                 detail = e.read().decode(errors="replace")
-                if e.code == 404:
-                    self._next("model unavailable")
-                elif e.code == 429:
+                if e.code == 429:
                     wait = _retry_delay(detail) or delay
                     if wait > 300:
-                        self._next("quota exhausted")
-                    else:
-                        time.sleep(wait + random.uniform(0, 2))
+                        raise Unavailable(f"{self.model} quota exhausted (wait {wait:.0f}s)") from e
+                    time.sleep(wait + random.uniform(0, 2))
                 elif e.code in (500, 503):
                     overloaded += 1
-                    if overloaded >= 3:
-                        overloaded = 0
-                        self._next("model overloaded")
-                    else:
-                        time.sleep(delay)
-                        delay = min(delay * 2, 60)
+                    if overloaded >= self.MAX_OVERLOADED:
+                        raise Unavailable(f"{self.model} overloaded {overloaded} times in a row") from e
+                    print(f"  [llm] {self.model} overloaded, retrying in {delay:.0f}s", flush=True)
+                    time.sleep(delay + random.uniform(0, 2))
+                    delay = min(delay * 2, 120)
                 else:
-                    raise RuntimeError(f"Gemini HTTP {e.code}: {detail[:300]}") from e
+                    raise RuntimeError(f"Gemini HTTP {e.code} from {self.model}: {detail[:300]}") from e
             except (urllib.error.URLError, TimeoutError):
                 time.sleep(delay)
         cand = (data.get("candidates") or [{}])[0]
@@ -141,12 +131,14 @@ def run(dataset: str, run_name: str, per_cell: int, conditions: list[str]) -> Pa
     out = RUNS / run_name
     out.mkdir(parents=True, exist_ok=True)
     results_file = out / "results.jsonl"
+    gem = Gemini()
     done = set()
     if results_file.exists():
         for line in results_file.read_text(encoding="utf-8").splitlines():
             r = json.loads(line)
+            if r["model"] != gem.model:
+                raise SystemExit(f"run {run_name} holds {r['model']} answers; use another run name for {gem.model}")
             done.add((r["id"], r["condition"]))
-    gem = Gemini()
     items = sample(load_questions(dataset), per_cell)
     todo = [(q, c) for q in items for c in conditions if (q["id"], c) not in done]
     print(f"{len(items)} questions x {len(conditions)} conditions; {len(todo)} calls to make", flush=True)
@@ -161,7 +153,7 @@ def run(dataset: str, run_name: str, per_cell: int, conditions: list[str]) -> Pa
             started = time.time()
             try:
                 text, usage = gem.ask(parts)
-            except QuotaExhausted as e:
+            except Unavailable as e:
                 print(f"stopping: {e}", flush=True)
                 break
             try:

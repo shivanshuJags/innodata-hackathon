@@ -1,0 +1,17 @@
+{
+ "reward": 0.0,
+ "feature_passed": 0,
+ "feature_total": 7,
+ "regression_failures": 0,
+ "regression_total": 2410,
+ "failed_feature_tests": [
+  "tests/test_task_prompt_validator.py::test_prompt_validator_custom_error",
+  "tests/test_task_prompt_validator.py::test_prompt_validator_multiple_failures",
+  "tests/test_task_prompt_validator.py::test_prompt_validator_string_type",
+  "tests/test_task_prompt_validator.py::test_prompt_validator_success",
+  "tests/test_task_prompt_validator.py::test_prompt_validator_type_conversion_order",
+  "tests/test_task_prompt_validator.py::test_prompt_validator_with_confirmation",
+  "tests/test_task_prompt_validator.py::test_prompt_validator_with_default"
+ ],
+ "failed_regression_tests": []
+}

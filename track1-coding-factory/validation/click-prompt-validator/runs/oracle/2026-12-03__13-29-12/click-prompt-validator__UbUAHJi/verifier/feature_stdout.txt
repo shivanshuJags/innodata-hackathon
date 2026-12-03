@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.0.2, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+collected 7 items
+
+tests/test_task_prompt_validator.py .......                              [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_task_prompt_validator.py::test_prompt_validator_success
+PASSED tests/test_task_prompt_validator.py::test_prompt_validator_custom_error
+PASSED tests/test_task_prompt_validator.py::test_prompt_validator_string_type
+PASSED tests/test_task_prompt_validator.py::test_prompt_validator_with_default
+PASSED tests/test_task_prompt_validator.py::test_prompt_validator_with_confirmation
+PASSED tests/test_task_prompt_validator.py::test_prompt_validator_multiple_failures
+PASSED tests/test_task_prompt_validator.py::test_prompt_validator_type_conversion_order
+============================== 7 passed in 0.06s ===============================

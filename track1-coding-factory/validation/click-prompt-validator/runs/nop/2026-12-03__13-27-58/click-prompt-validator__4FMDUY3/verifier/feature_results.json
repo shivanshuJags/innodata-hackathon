@@ -1,0 +1,9 @@
+{
+ "tests/test_task_prompt_validator.py::test_prompt_validator_custom_error": "failed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_multiple_failures": "failed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_string_type": "failed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_success": "failed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_type_conversion_order": "failed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_with_confirmation": "failed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_with_default": "failed"
+}

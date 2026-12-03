@@ -1,0 +1,9 @@
+{
+ "tests/test_task_prompt_validator.py::test_prompt_validator_custom_error": "passed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_multiple_failures": "passed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_string_type": "passed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_success": "passed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_type_conversion_order": "passed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_with_confirmation": "passed",
+ "tests/test_task_prompt_validator.py::test_prompt_validator_with_default": "passed"
+}

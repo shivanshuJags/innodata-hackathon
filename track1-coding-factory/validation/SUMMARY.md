@@ -8,11 +8,11 @@ Base: pallets/click 8.5.1 (`cf19179e8e2fd54c601378cec9e0d21bb12b6fb1`)
 | `click-duration-type` | parameter-type | medium | 35 | 2410 | 0.0 | 1.0 | 7/7 | PASS | manual (seed example for the pipeline) |
 | `click-option-depends-on` | option-behaviour | medium | 14 | 2410 | 0.0 | 1.0 | 5/5 | PASS | gemini:gemini-3.5-flash |
 | `click-option-help-groups` | help-formatting | medium | 13 | 2410 | 0.0 | 1.0 | 5/5 | PASS | gemini:gemini-3.5-flash |
+| `click-prompt-validator` | terminal-ui | medium | 7 | 2410 | 0.0 | 1.0 | 4/4 | PASS | gemini:gemini-2.5-flash |
 
-## Variation: FAIL
+## Variation: PASS
 
-- Categories: argument-behaviour, help-formatting, option-behaviour, parameter-type
-- Source files touched: src/click/__init__.py, src/click/core.py, src/click/types.py
-- Problem: only 4 tasks (need 5)
+- Categories: argument-behaviour, help-formatting, option-behaviour, parameter-type, terminal-ui
+- Source files touched: src/click/__init__.py, src/click/core.py, src/click/termui.py, src/click/types.py
 
 Expected: nop 0.0, oracle 1.0, every behaviour mutant below 1.0, every regression mutant 0.0.

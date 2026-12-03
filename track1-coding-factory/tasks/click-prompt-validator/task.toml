@@ -1,0 +1,46 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "innodata-hackathon/click-prompt-validator"
+version = "1.0.0"
+description = "Enhance `click.prompt` to accept a `validator` callable and an `error_message`, allowing custom validation logic for user input beyond basic type conversion."
+keywords = ["click", "prompt", "validator", "validation", "termui"]
+[[task.authors]]
+name = "Innodata Hackathon Team"
+
+[metadata]
+title = "Add a validator callable to click.prompt"
+repository = "https://github.com/pallets/click"
+base_tag = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+license = "BSD-3-Clause"
+language = "python"
+test_runner = "pytest"
+task_type = "feature"
+category = "terminal-ui"
+difficulty = "medium"
+touched_files = ["CHANGES.md", "src/click/termui.py"]
+feature_test_file = "tests/test_task_prompt_validator.py"
+generated_by = "gemini:gemini-2.5-flash"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+network_mode = "no-network"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

@@ -1,0 +1,10 @@
+{
+    "job_name": "2026-12-03__13-29-12",
+    "jobs_dir": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track1-coding-factory\\validation\\click-prompt-validator\\runs\\oracle",
+    "quiet": true,
+    "tasks": [
+        {
+            "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track1-coding-factory\\tasks\\click-prompt-validator"
+        }
+    ]
+}
