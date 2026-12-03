@@ -1,0 +1,60 @@
+PLANT st-hard-35  (target equipment: D-312)
+
+EQUIPMENT AND VALVES:
+  CK-305: valve check
+  CK-308: valve check
+  CK-310: valve check
+  D-312: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-322: source header, FROM HP STEAM HDR
+  K-317: source compressor, NITROGEN
+  K-318: source compressor, SOUR WATER
+  V-318: valve gate, drawn closed
+  V-321: valve gate, drawn closed
+  V-323: valve gate, drawn open
+  V-324: valve gate, drawn open
+  V-325: valve globe, drawn open
+  V-326: valve gate, drawn closed
+  V-328: valve gate, drawn open
+  V-329: valve gate, drawn open
+  V-330: valve gate, drawn open
+  V-333: valve ball, drawn closed
+  V-334: valve gate, drawn open
+  V-337: valve ball, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-312 -- V-318
+  V-318 -- DRAIN-1
+  D-312 -- J-1   [line 6"-SW-1845]
+  J-1 -- V-321
+  V-321 -- DRAIN-2
+  J-1 -- J-2   [line 6"-SW-1845]
+  J-2 -- V-323   [line 4"-N-7470]
+  V-323 -- K-317   [line 4"-N-7470]
+  J-2 -- V-324   [line 6"-SW-1845]
+  V-324 -- V-325   [line 6"-SW-1845]
+  V-325 -- J-3   [line 6"-SW-1845]
+  J-3 -- CK-305   [line 6"-SW-1845]
+  CK-305 -- J-4   [line 6"-SW-1845]
+  J-3 -- V-326   [line 6"-SW-1845]
+  V-326 -- J-4   [line 6"-SW-1845]
+  J-4 -- V-328   [line 6"-SW-1845]
+  V-328 -- V-329   [line 6"-SW-1845]
+  V-329 -- J-5   [line 6"-SW-1845]
+  J-5 -- CK-308   [line 6"-SW-1845]
+  CK-308 -- J-6   [line 6"-SW-1845]
+  J-5 -- V-330   [line 6"-SW-1845]
+  V-330 -- J-6   [line 6"-SW-1845]
+  J-6 -- K-318   [line 6"-SW-1845]
+  D-312 -- J-7   [line 2"-HS-3876]
+  J-7 -- V-333
+  V-333 -- DRAIN-3
+  J-7 -- J-8   [line 2"-HS-3876]
+  J-8 -- CK-310   [line 2"-HS-3876]
+  CK-310 -- J-9   [line 2"-HS-3876]
+  J-8 -- V-334   [line 2"-HS-3876]
+  V-334 -- J-9   [line 2"-HS-3876]
+  J-9 -- V-337   [line 2"-HS-3876]
+  V-337 -- H-322   [line 2"-HS-3876]

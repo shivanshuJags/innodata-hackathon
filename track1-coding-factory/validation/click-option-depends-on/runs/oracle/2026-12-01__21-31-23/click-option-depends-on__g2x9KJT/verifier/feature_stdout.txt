@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.0.2, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+collected 14 items
+
+tests/test_task_option_depends_on.py ..............                      [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_task_option_depends_on.py::test_depends_on_single_string_satisfied
+PASSED tests/test_task_option_depends_on.py::test_depends_on_single_string_missing
+PASSED tests/test_task_option_depends_on.py::test_depends_on_not_specified
+PASSED tests/test_task_option_depends_on.py::test_depends_on_neither_specified
+PASSED tests/test_task_option_depends_on.py::test_depends_on_list_all_satisfied
+PASSED tests/test_task_option_depends_on.py::test_depends_on_list_one_missing
+PASSED tests/test_task_option_depends_on.py::test_depends_on_via_envvar
+PASSED tests/test_task_option_depends_on.py::test_depends_on_via_default_map
+PASSED tests/test_task_option_depends_on.py::test_depends_on_default_value_not_sufficient
+PASSED tests/test_task_option_depends_on.py::test_depends_on_option_with_default_not_invoked
+PASSED tests/test_task_option_depends_on.py::test_depends_on_unknown_option_raises_valueerror
+PASSED tests/test_task_option_depends_on.py::test_depends_on_attribute_inspection
+PASSED tests/test_task_option_depends_on.py::test_depends_on_flag_option
+PASSED tests/test_task_option_depends_on.py::test_depends_on_flag_syntax_reference
+============================== 14 passed in 0.03s ==============================

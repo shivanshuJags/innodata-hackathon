@@ -1,0 +1,34 @@
+PLANT st-easy-25  (target equipment: F-109)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  F-109: target filter
+  H-110: source header, FROM NITROGEN HDR
+  K-117: source compressor, AMMONIA
+  V-119: valve ball, drawn closed
+  V-122: valve globe, drawn closed
+  V-125: valve gate, drawn closed
+  V-128: valve gate, drawn open
+  V-130: valve gate, drawn open
+  V-132: valve ball, drawn closed
+  V-134: valve globe, drawn open
+  V-135: valve globe, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-109 -- V-119
+  V-119 -- DRAIN-1
+  F-109 -- V-122   [line 6"-AM-6787]
+  V-122 -- J-1   [line 6"-AM-6787]
+  J-1 -- V-125
+  V-125 -- DRAIN-2
+  J-1 -- V-128   [line 6"-AM-6787]
+  V-128 -- V-130   [line 6"-AM-6787]
+  V-130 -- K-117   [line 6"-AM-6787]
+  F-109 -- J-2   [line 8"-N-9269]
+  J-2 -- V-132
+  V-132 -- VENT-3
+  J-2 -- V-134   [line 8"-N-9269]
+  V-134 -- V-135   [line 8"-N-9269]
+  V-135 -- H-110   [line 8"-N-9269]

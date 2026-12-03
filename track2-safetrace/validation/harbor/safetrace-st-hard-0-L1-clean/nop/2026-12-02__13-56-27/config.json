@@ -1,0 +1,14 @@
+{
+    "jobs_dir": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\validation\\harbor\\safetrace-st-hard-0-L1-clean\\nop",
+    "quiet": true,
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\harbor_tasks\\safetrace-st-hard-0-L1-clean"
+        }
+    ]
+}

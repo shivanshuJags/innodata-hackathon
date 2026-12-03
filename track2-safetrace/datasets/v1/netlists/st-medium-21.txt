@@ -1,0 +1,51 @@
+PLANT st-medium-21  (target equipment: E-717)
+
+EQUIPMENT AND VALVES:
+  CK-706: valve check
+  CK-707: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-717: target exchanger
+  H-723: source header, FROM AMMONIA HDR
+  T-704: source tank, HYDROGEN
+  T-707: source tank, INSTRUMENT AIR
+  V-706: valve gate, drawn closed
+  V-707: valve gate, drawn open
+  V-709: valve gate, drawn open
+  V-712: valve gate, drawn closed
+  V-714: valve globe, drawn open
+  V-716: valve gate, drawn closed
+  V-719: valve globe, drawn open
+  V-720: valve gate, drawn open
+  V-722: valve gate, drawn open
+  V-724: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-717 -- V-706
+  V-706 -- DRAIN-1
+  E-717 -- V-707   [line 6"-H-8239]
+  V-707 -- V-709   [line 6"-H-8239]
+  V-709 -- J-1   [line 6"-H-8239]
+  J-1 -- V-712
+  V-712 -- DRAIN-2
+  J-1 -- V-714   [line 6"-H-8239]
+  V-714 -- J-2   [line 6"-H-8239]
+  J-2 -- CK-706   [line 6"-H-8239]
+  CK-706 -- J-3   [line 6"-H-8239]
+  J-2 -- V-716   [line 6"-H-8239]
+  V-716 -- J-3   [line 6"-H-8239]
+  J-3 -- T-704   [line 6"-H-8239]
+  E-717 -- J-4   [line 8"-AM-2162]
+  J-4 -- V-719   [line 6"-IA-5783]
+  V-719 -- T-707   [line 6"-IA-5783]
+  J-4 -- V-720   [line 8"-AM-2162]
+  V-720 -- J-5   [line 8"-AM-2162]
+  J-5 -- CK-707   [line 8"-AM-2162]
+  CK-707 -- J-6   [line 8"-AM-2162]
+  J-5 -- V-722   [line 8"-AM-2162]
+  V-722 -- J-6   [line 8"-AM-2162]
+  J-6 -- J-7   [line 8"-AM-2162]
+  J-7 -- V-724
+  V-724 -- DRAIN-3
+  J-7 -- H-723   [line 8"-AM-2162]

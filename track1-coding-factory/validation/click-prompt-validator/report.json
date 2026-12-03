@@ -1,0 +1,21 @@
+{
+ "task": "click-prompt-validator",
+ "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+ "validated_at": "2026-12-01T15:48:08+00:00",
+ "lists": {
+  "fail_to_pass": 10,
+  "pass_to_pass": 2410,
+  "seconds": 10.3,
+  "diagnostics": {
+   "feature_passing_at_base": [
+    "tests/test_task_prompt_validator.py::test_confirm_does_not_have_validator_or_error_message",
+    "tests/test_task_prompt_validator.py::test_prompt_no_validator_still_works"
+   ],
+   "base_feature_log": " > 2,\n                error_message=\"Input too short.\"\n            )\n            click.echo(f\"Value: {value}\")\n    \n        # Empty input (re-prompts), then short string (fails validation), then valid string.\n        result = runner.invoke(cli, input=\"\\na\\nabc\\n\")\n>       assert \"Error: Input too short.\" in result.output\nE       assert 'Error: Input too short.' in ''\nE        +  where '' = <Result TypeError(\"prompt() got an unexpected keyword argument 'validator'\")>.output\n\ntests/test_task_prompt_validator.py:230: AssertionError\n=========================== short test summary info ============================\nFAILED tests/test_task_prompt_validator.py::test_prompt_basic_validation - as...\nFAILED tests/test_task_prompt_validator.py::test_prompt_custom_error_message\nFAILED tests/test_task_prompt_validator.py::test_prompt_validation_with_type_conversion\nFAILED tests/test_task_prompt_validator.py::test_prompt_validation_with_default_value\nFAILED tests/test_task_prompt_validator.py::test_prompt_validation_with_hide_input\nFAILED tests/test_task_prompt_validator.py::test_prompt_validation_with_confirmation_prompt\nFAILED tests/test_task_prompt_validator.py::test_prompt_validator_receives_converted_type\nFAILED tests/test_task_prompt_validator.py::test_prompt_validator_with_choice_type\nFAILED tests/test_task_prompt_validator.py::test_prompt_validator_none_input_with_default\nFAILED tests/test_task_prompt_validator.py::test_prompt_validator_empty_string_input\n10 failed, 2 passed in 0.06s\n"
+  }
+ },
+ "problems": [
+  "2 feature tests already pass at the base commit"
+ ],
+ "passed": false
+}

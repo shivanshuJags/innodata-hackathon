@@ -1,0 +1,37 @@
+PLANT st-easy-8  (target equipment: E-614)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  E-614: target exchanger
+  H-609: source header, FROM INSTRUMENT AIR HDR
+  K-614: source compressor, AMMONIA
+  K-615: source compressor, SULFURIC ACID
+  V-617: valve ball, drawn closed
+  V-619: valve ball, drawn closed
+  V-622: valve globe, drawn open
+  V-623: valve ball, drawn closed
+  V-625: valve gate, drawn open
+  V-628: valve gate, drawn closed
+  V-630: valve gate, drawn closed
+  V-632: valve globe, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-614 -- V-617
+  V-617 -- DRAIN-1
+  E-614 -- J-1   [line 2"-AM-8947]
+  J-1 -- V-619
+  V-619 -- DRAIN-2
+  J-1 -- V-622   [line 2"-AM-8947]
+  V-622 -- V-623   [line 2"-AM-8947]
+  V-623 -- V-625   [line 2"-AM-8947]
+  V-625 -- K-614   [line 2"-AM-8947]
+  E-614 -- J-2   [line 4"-IA-4840]
+  J-2 -- V-628
+  V-628 -- VENT-3
+  J-2 -- V-630   [line 4"-IA-4840]
+  V-630 -- J-3   [line 4"-IA-4840]
+  J-3 -- V-632   [line 3"-SA-8475]
+  V-632 -- K-615   [line 3"-SA-8475]
+  J-3 -- H-609   [line 4"-IA-4840]

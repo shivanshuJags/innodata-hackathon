@@ -1,0 +1,83 @@
+PLANT st-hard-47  (target equipment: D-217)
+
+EQUIPMENT AND VALVES:
+  CK-220: valve check
+  D-217: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-203: valve control
+  FV-205: valve control
+  FV-208: valve control
+  H-211: source header, FROM INSTRUMENT AIR HDR
+  H-213: source header, FROM HP STEAM HDR
+  H-215: source header, FROM LP STEAM HDR
+  V-211: valve gate, drawn closed
+  V-214: valve gate, drawn open
+  V-215: valve ball, drawn open
+  V-217: valve globe, drawn closed
+  V-218: valve gate, drawn open
+  V-221: valve gate, drawn open
+  V-223: valve gate, drawn open
+  V-226: valve globe, drawn open
+  V-228: valve gate, drawn open
+  V-230: valve globe, drawn open
+  V-233: valve gate, drawn closed
+  V-235: valve gate, drawn closed
+  V-238: valve gate, drawn open
+  V-241: valve globe, drawn open
+  V-243: valve globe, drawn closed
+  V-244: valve gate, drawn open
+  V-246: valve ball, drawn open
+  V-247: valve gate, drawn open
+  V-248: valve globe, drawn closed
+  V-251: valve gate, drawn closed
+  V-254: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-217 -- V-211
+  V-211 -- DRAIN-1
+  D-217 -- J-1   [line 6"-HS-4769]
+  J-1 -- V-214   [line 6"-HS-4769]
+  V-214 -- FV-203   [line 6"-HS-4769]
+  FV-203 -- V-215   [line 6"-HS-4769]
+  V-215 -- J-2   [line 6"-HS-4769]
+  J-1 -- V-217   [line 6"-HS-4769]
+  V-217 -- J-2   [line 6"-HS-4769]
+  J-2 -- J-3   [line 6"-HS-4769]
+  J-3 -- CK-220   [line 6"-HS-4769]
+  CK-220 -- J-4   [line 6"-HS-4769]
+  J-3 -- V-218   [line 6"-HS-4769]
+  V-218 -- J-4   [line 6"-HS-4769]
+  J-4 -- V-221   [line 6"-HS-4769]
+  V-221 -- V-223   [line 6"-HS-4769]
+  V-223 -- V-226   [line 6"-HS-4769]
+  V-226 -- J-5   [line 6"-HS-4769]
+  J-5 -- V-228   [line 8"-IA-5285]
+  V-228 -- V-230   [line 8"-IA-5285]
+  V-230 -- H-211   [line 8"-IA-5285]
+  J-5 -- J-6   [line 6"-HS-4769]
+  J-6 -- V-233
+  V-233 -- DRAIN-2
+  J-6 -- V-235   [line 6"-HS-4769]
+  V-235 -- H-213   [line 6"-HS-4769]
+  D-217 -- J-7   [line 8"-LS-3444]
+  J-7 -- V-238   [line 8"-LS-3444]
+  V-238 -- FV-205   [line 8"-LS-3444]
+  FV-205 -- V-241   [line 8"-LS-3444]
+  V-241 -- J-8   [line 8"-LS-3444]
+  J-7 -- V-243   [line 8"-LS-3444]
+  V-243 -- J-8   [line 8"-LS-3444]
+  J-8 -- V-244   [line 8"-LS-3444]
+  V-244 -- J-9   [line 8"-LS-3444]
+  J-9 -- V-246   [line 8"-LS-3444]
+  V-246 -- FV-208   [line 8"-LS-3444]
+  FV-208 -- V-247   [line 8"-LS-3444]
+  V-247 -- J-10   [line 8"-LS-3444]
+  J-9 -- V-248   [line 8"-LS-3444]
+  V-248 -- J-10   [line 8"-LS-3444]
+  J-10 -- V-251   [line 8"-LS-3444]
+  V-251 -- J-11   [line 8"-LS-3444]
+  J-11 -- V-254
+  V-254 -- DRAIN-3
+  J-11 -- H-215   [line 8"-LS-3444]

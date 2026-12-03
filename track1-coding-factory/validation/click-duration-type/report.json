@@ -1,0 +1,102 @@
+{
+ "task": "click-duration-type",
+ "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+ "validated_at": "2026-12-01T15:58:25+00:00",
+ "lists": {
+  "fail_to_pass": 35,
+  "pass_to_pass": 2410,
+  "seconds": 10.3
+ },
+ "harbor": {
+  "nop": {
+   "agent": "nop",
+   "reward": 0.0,
+   "exit_code": 0,
+   "seconds": 39.9,
+   "feature_passed": 0,
+   "regression_failures": 0,
+   "log_tail": ""
+  },
+  "oracle": {
+   "agent": "oracle",
+   "reward": 1.0,
+   "exit_code": 0,
+   "seconds": 42.0,
+   "feature_passed": 35,
+   "regression_failures": 0,
+   "log_tail": ""
+  }
+ },
+ "mutation": {
+  "results": [
+   {
+    "name": "no_unit_order_check",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.9142857142857143,
+    "feature_passed": 32,
+    "feature_total": 35,
+    "regression_failures": 0
+   },
+   {
+    "name": "ms_parsed_as_minutes",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.9428571428571428,
+    "feature_passed": 33,
+    "feature_total": 35,
+    "regression_failures": 0
+   },
+   {
+    "name": "exclusive_min_bound",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.9714285714285714,
+    "feature_passed": 34,
+    "feature_total": 35,
+    "regression_failures": 0
+   },
+   {
+    "name": "negative_numbers_allowed",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.9714285714285714,
+    "feature_passed": 34,
+    "feature_total": 35,
+    "regression_failures": 0
+   },
+   {
+    "name": "breaks_integer_type",
+    "kind": "regression",
+    "status": "ran",
+    "reward": 0.0,
+    "feature_passed": 35,
+    "feature_total": 35,
+    "regression_failures": 12
+   },
+   {
+    "name": "auto_drop:src/click/__init__.py",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.0,
+    "feature_passed": 0,
+    "feature_total": 35,
+    "regression_failures": 0
+   },
+   {
+    "name": "auto_drop:src/click/types.py",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.0,
+    "feature_passed": 0,
+    "feature_total": 35,
+    "regression_failures": 0
+   }
+  ],
+  "killed": 7,
+  "total": 7,
+  "seconds": 31.2
+ },
+ "problems": [],
+ "passed": true
+}

@@ -1,0 +1,30 @@
+PLANT st-easy-9  (target equipment: F-610)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-610: target filter
+  H-605: source header, FROM NITROGEN HDR
+  H-606: source header, FROM HP STEAM HDR
+  V-615: valve ball, drawn closed
+  V-618: valve globe, drawn open
+  V-619: valve ball, drawn open
+  V-622: valve gate, drawn closed
+  V-625: valve gate, drawn closed
+  V-626: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-610 -- V-615
+  V-615 -- DRAIN-1
+  F-610 -- V-618   [line 2"-N-3169]
+  V-618 -- V-619   [line 2"-N-3169]
+  V-619 -- J-1   [line 2"-N-3169]
+  J-1 -- V-622
+  V-622 -- DRAIN-2
+  J-1 -- H-605   [line 2"-N-3169]
+  F-610 -- J-2   [line 6"-HS-5606]
+  J-2 -- V-625
+  V-625 -- DRAIN-3
+  J-2 -- V-626   [line 6"-HS-5606]
+  V-626 -- H-606   [line 6"-HS-5606]

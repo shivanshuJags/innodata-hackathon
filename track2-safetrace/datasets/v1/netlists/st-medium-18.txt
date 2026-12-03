@@ -1,0 +1,48 @@
+PLANT st-medium-18  (target equipment: E-217)
+
+EQUIPMENT AND VALVES:
+  CK-222: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-217: target exchanger
+  K-207: source compressor, CRUDE OIL
+  K-209: source compressor, AMMONIA
+  K-211: source compressor, CAUSTIC 25%
+  V-209: valve gate, drawn closed
+  V-212: valve gate, drawn open
+  V-215: valve ball, drawn open
+  V-217: valve gate, drawn closed
+  V-220: valve ball, drawn closed
+  V-223: valve globe, drawn closed
+  V-226: valve gate, drawn open
+  V-229: valve ball, drawn open
+  V-231: valve gate, drawn closed
+  V-234: valve gate, drawn open
+  V-235: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-217 -- V-209
+  V-209 -- DRAIN-1
+  E-217 -- V-212   [line 8"-PC-9318]
+  V-212 -- V-215   [line 8"-PC-9318]
+  V-215 -- J-1   [line 8"-PC-9318]
+  J-1 -- CK-222   [line 8"-PC-9318]
+  CK-222 -- J-2   [line 8"-PC-9318]
+  J-1 -- V-217   [line 8"-PC-9318]
+  V-217 -- J-2   [line 8"-PC-9318]
+  J-2 -- J-3   [line 8"-PC-9318]
+  J-3 -- V-220
+  V-220 -- DRAIN-2
+  J-3 -- V-223   [line 8"-PC-9318]
+  V-223 -- K-207   [line 8"-PC-9318]
+  E-217 -- V-226   [line 3"-CS-4388]
+  V-226 -- V-229   [line 3"-CS-4388]
+  V-229 -- J-4   [line 3"-CS-4388]
+  J-4 -- V-231   [line 2"-AM-9055]
+  V-231 -- V-234   [line 2"-AM-9055]
+  V-234 -- K-209   [line 2"-AM-9055]
+  J-4 -- J-5   [line 3"-CS-4388]
+  J-5 -- V-235
+  V-235 -- DRAIN-3
+  J-5 -- K-211   [line 3"-CS-4388]

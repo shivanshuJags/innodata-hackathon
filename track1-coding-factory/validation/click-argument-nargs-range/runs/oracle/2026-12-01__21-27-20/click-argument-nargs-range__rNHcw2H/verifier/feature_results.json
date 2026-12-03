@@ -1,0 +1,15 @@
+{
+ "tests/test_task_argument_nargs_range.py::test_invalid_nargs_default_raises_value_error": "passed",
+ "tests/test_task_argument_nargs_range.py::test_invalid_nargs_one_raises_value_error": "passed",
+ "tests/test_task_argument_nargs_range.py::test_invalid_nargs_zero_raises_value_error": "passed",
+ "tests/test_task_argument_nargs_range.py::test_max_args_failure_too_many": "passed",
+ "tests/test_task_argument_nargs_range.py::test_max_args_success": "passed",
+ "tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_overflow": "passed",
+ "tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_success": "passed",
+ "tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_underflow": "passed",
+ "tests/test_task_argument_nargs_range.py::test_min_args_failure_too_few": "passed",
+ "tests/test_task_argument_nargs_range.py::test_min_args_failure_zero": "passed",
+ "tests/test_task_argument_nargs_range.py::test_min_args_success": "passed",
+ "tests/test_task_argument_nargs_range.py::test_min_greater_than_max_raises_value_error": "passed",
+ "tests/test_task_argument_nargs_range.py::test_typed_variadic_argument": "passed"
+}

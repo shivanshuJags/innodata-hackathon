@@ -1,0 +1,41 @@
+PLANT st-easy-10  (target equipment: P-719)
+
+EQUIPMENT AND VALVES:
+  CK-704: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-709: source header, FROM FUEL GAS HDR
+  P-719: target pump
+  T-718: source tank, AMMONIA
+  T-719: source tank, HP STEAM
+  V-715: valve gate, drawn closed
+  V-716: valve gate, drawn open
+  V-718: valve gate, drawn open
+  V-720: valve globe, drawn open
+  V-721: valve ball, drawn closed
+  V-724: valve ball, drawn open
+  V-727: valve ball, drawn closed
+  V-728: valve gate, drawn open
+  V-730: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-719 -- V-715
+  V-715 -- DRAIN-1
+  P-719 -- J-1   [line 4"-HS-5297]
+  J-1 -- V-716   [line 6"-AM-1725]
+  V-716 -- T-718   [line 6"-AM-1725]
+  J-1 -- V-718   [line 4"-HS-5297]
+  V-718 -- V-720   [line 4"-HS-5297]
+  V-720 -- J-2   [line 4"-HS-5297]
+  J-2 -- V-721
+  V-721 -- DRAIN-2
+  J-2 -- V-724   [line 4"-HS-5297]
+  V-724 -- T-719   [line 4"-HS-5297]
+  P-719 -- CK-704   [line 3"-FG-1604]
+  CK-704 -- J-3   [line 3"-FG-1604]
+  J-3 -- V-727
+  V-727 -- DRAIN-3
+  J-3 -- V-728   [line 3"-FG-1604]
+  V-728 -- V-730   [line 3"-FG-1604]
+  V-730 -- H-709   [line 3"-FG-1604]

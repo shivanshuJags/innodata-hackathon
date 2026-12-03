@@ -1,0 +1,471 @@
+{
+ "plant": "st-hard-40",
+ "level": "L3",
+ "target": "F-903",
+ "nodes": {
+  "F-903": {
+   "category": "target",
+   "kind": "filter",
+   "role": "",
+   "state": "open"
+  },
+  "V-923": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-1": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "J-1": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-926": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-2": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "J-2": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-928": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "FV-909": {
+   "category": "valve",
+   "kind": "control",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-931": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-3": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-933": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "bypass",
+   "state": "open"
+  },
+  "V-936": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-939": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "inline",
+   "state": "closed"
+  },
+  "J-4": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-904": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-5": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-942": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "K-902": {
+   "category": "source",
+   "kind": "compressor",
+   "role": "",
+   "state": "open"
+  },
+  "J-6": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "T-903": {
+   "category": "source",
+   "kind": "tank",
+   "role": "",
+   "state": "open"
+  },
+  "V-943": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "branch",
+   "state": "closed"
+  },
+  "CK-907": {
+   "category": "valve",
+   "kind": "check",
+   "role": "branch",
+   "state": "open"
+  },
+  "J-7": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-945": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "FV-911": {
+   "category": "valve",
+   "kind": "control",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-946": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-8": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-949": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "J-9": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-950": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "FV-912": {
+   "category": "valve",
+   "kind": "control",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-952": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-10": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-953": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "J-11": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "H-907": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  },
+  "V-954": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "branch",
+   "state": "closed"
+  },
+  "V-956": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "branch",
+   "state": "open"
+  },
+  "V-957": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-12": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-958": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-3": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "K-903": {
+   "category": "source",
+   "kind": "compressor",
+   "role": "",
+   "state": "open"
+  }
+ },
+ "edges": [
+  [
+   "F-903",
+   "V-923"
+  ],
+  [
+   "V-923",
+   "DRAIN-1"
+  ],
+  [
+   "F-903",
+   "J-1"
+  ],
+  [
+   "J-1",
+   "V-926"
+  ],
+  [
+   "V-926",
+   "DRAIN-2"
+  ],
+  [
+   "J-1",
+   "J-2"
+  ],
+  [
+   "J-2",
+   "V-928"
+  ],
+  [
+   "V-928",
+   "FV-909"
+  ],
+  [
+   "FV-909",
+   "V-931"
+  ],
+  [
+   "V-931",
+   "J-3"
+  ],
+  [
+   "J-2",
+   "V-933"
+  ],
+  [
+   "V-933",
+   "J-3"
+  ],
+  [
+   "J-3",
+   "V-936"
+  ],
+  [
+   "V-936",
+   "V-939"
+  ],
+  [
+   "V-939",
+   "J-4"
+  ],
+  [
+   "J-4",
+   "CK-904"
+  ],
+  [
+   "CK-904",
+   "J-5"
+  ],
+  [
+   "J-4",
+   "V-942"
+  ],
+  [
+   "V-942",
+   "J-5"
+  ],
+  [
+   "J-5",
+   "K-902"
+  ],
+  [
+   "F-903",
+   "J-6"
+  ],
+  [
+   "J-6",
+   "V-943"
+  ],
+  [
+   "V-943",
+   "CK-907"
+  ],
+  [
+   "CK-907",
+   "T-903"
+  ],
+  [
+   "J-6",
+   "J-7"
+  ],
+  [
+   "J-7",
+   "V-945"
+  ],
+  [
+   "V-945",
+   "FV-911"
+  ],
+  [
+   "FV-911",
+   "V-946"
+  ],
+  [
+   "V-946",
+   "J-8"
+  ],
+  [
+   "J-7",
+   "V-949"
+  ],
+  [
+   "V-949",
+   "J-8"
+  ],
+  [
+   "J-8",
+   "J-9"
+  ],
+  [
+   "J-9",
+   "V-950"
+  ],
+  [
+   "V-950",
+   "FV-912"
+  ],
+  [
+   "FV-912",
+   "V-952"
+  ],
+  [
+   "V-952",
+   "J-10"
+  ],
+  [
+   "J-9",
+   "V-953"
+  ],
+  [
+   "V-953",
+   "J-10"
+  ],
+  [
+   "J-10",
+   "J-11"
+  ],
+  [
+   "J-11",
+   "V-954"
+  ],
+  [
+   "V-954",
+   "V-956"
+  ],
+  [
+   "V-956",
+   "H-907"
+  ],
+  [
+   "J-11",
+   "V-957"
+  ],
+  [
+   "V-957",
+   "J-12"
+  ],
+  [
+   "J-12",
+   "V-958"
+  ],
+  [
+   "V-958",
+   "DRAIN-3"
+  ],
+  [
+   "J-12",
+   "K-903"
+  ]
+ ],
+ "min_size": 4,
+ "n_minimal_sets": 12,
+ "oracle": {
+  "close": [
+   "V-936",
+   "V-943",
+   "V-945",
+   "V-949"
+  ]
+ }
+}

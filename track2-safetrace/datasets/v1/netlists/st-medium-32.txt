@@ -1,0 +1,59 @@
+PLANT st-medium-32  (target equipment: P-407)
+
+EQUIPMENT AND VALVES:
+  CK-405: valve check
+  CK-408: valve check
+  CK-409: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-415: valve control
+  H-422: source header, FROM SULFURIC ACID HDR
+  P-407: target pump
+  T-417: source tank, FUEL GAS
+  T-418: source tank, SOUR WATER
+  V-419: valve gate, drawn closed
+  V-422: valve gate, drawn open
+  V-423: valve ball, drawn closed
+  V-426: valve ball, drawn open
+  V-428: valve ball, drawn open
+  V-429: valve gate, drawn open
+  V-432: valve globe, drawn open
+  V-434: valve globe, drawn closed
+  V-436: valve gate, drawn closed
+  V-439: valve gate, drawn closed
+  V-441: valve ball, drawn open
+  V-444: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-407 -- V-419
+  V-419 -- DRAIN-1
+  P-407 -- V-422   [line 6"-SW-2335]
+  V-422 -- J-1   [line 6"-SW-2335]
+  J-1 -- V-423
+  V-423 -- VENT-2
+  J-1 -- J-2   [line 6"-SW-2335]
+  J-2 -- V-426   [line 6"-FG-3744]
+  V-426 -- CK-405   [line 6"-FG-3744]
+  CK-405 -- T-417   [line 6"-FG-3744]
+  J-2 -- V-428   [line 6"-SW-2335]
+  V-428 -- J-3   [line 6"-SW-2335]
+  J-3 -- V-429   [line 6"-SW-2335]
+  V-429 -- FV-415   [line 6"-SW-2335]
+  FV-415 -- V-432   [line 6"-SW-2335]
+  V-432 -- J-4   [line 6"-SW-2335]
+  J-3 -- V-434   [line 6"-SW-2335]
+  V-434 -- J-4   [line 6"-SW-2335]
+  J-4 -- T-418   [line 6"-SW-2335]
+  P-407 -- CK-408   [line 3"-SA-2489]
+  CK-408 -- J-5   [line 3"-SA-2489]
+  J-5 -- V-436
+  V-436 -- DRAIN-3
+  J-5 -- J-6   [line 3"-SA-2489]
+  J-6 -- CK-409   [line 3"-SA-2489]
+  CK-409 -- J-7   [line 3"-SA-2489]
+  J-6 -- V-439   [line 3"-SA-2489]
+  V-439 -- J-7   [line 3"-SA-2489]
+  J-7 -- V-441   [line 3"-SA-2489]
+  V-441 -- V-444   [line 3"-SA-2489]
+  V-444 -- H-422   [line 3"-SA-2489]

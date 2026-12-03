@@ -1,0 +1,63 @@
+PLANT st-medium-25  (target equipment: F-109)
+
+EQUIPMENT AND VALVES:
+  CK-117: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-109: target filter
+  FV-120: valve control
+  FV-122: valve control
+  H-107: source header, FROM AMMONIA HDR
+  K-121: source compressor, NITROGEN
+  T-106: source tank, LP STEAM
+  V-119: valve ball, drawn closed
+  V-122: valve gate, drawn open
+  V-125: valve gate, drawn open
+  V-127: valve gate, drawn closed
+  V-129: valve ball, drawn closed
+  V-132: valve globe, drawn open
+  V-134: valve globe, drawn open
+  V-136: valve globe, drawn closed
+  V-139: valve gate, drawn closed
+  V-141: valve globe, drawn open
+  V-143: valve globe, drawn open
+  V-146: valve ball, drawn open
+  V-147: valve globe, drawn open
+  V-149: valve ball, drawn open
+  V-150: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-109 -- V-119
+  V-119 -- DRAIN-1
+  F-109 -- V-122   [line 6"-AM-6787]
+  V-122 -- V-125   [line 6"-AM-6787]
+  V-125 -- V-127   [line 6"-AM-6787]
+  V-127 -- J-1   [line 6"-AM-6787]
+  J-1 -- V-129
+  V-129 -- VENT-2
+  J-1 -- J-2   [line 6"-AM-6787]
+  J-2 -- V-132   [line 6"-AM-6787]
+  V-132 -- FV-120   [line 6"-AM-6787]
+  FV-120 -- V-134   [line 6"-AM-6787]
+  V-134 -- J-3   [line 6"-AM-6787]
+  J-2 -- V-136   [line 6"-AM-6787]
+  V-136 -- J-3   [line 6"-AM-6787]
+  J-3 -- H-107   [line 6"-AM-6787]
+  F-109 -- V-139   [line 6"-N-8491]
+  V-139 -- J-4   [line 6"-N-8491]
+  J-4 -- V-141   [line 3"-LS-7127]
+  V-141 -- CK-117   [line 3"-LS-7127]
+  CK-117 -- T-106   [line 3"-LS-7127]
+  J-4 -- J-5   [line 6"-N-8491]
+  J-5 -- V-143   [line 6"-N-8491]
+  V-143 -- FV-122   [line 6"-N-8491]
+  FV-122 -- V-146   [line 6"-N-8491]
+  V-146 -- J-6   [line 6"-N-8491]
+  J-5 -- V-147   [line 6"-N-8491]
+  V-147 -- J-6   [line 6"-N-8491]
+  J-6 -- V-149   [line 6"-N-8491]
+  V-149 -- J-7   [line 6"-N-8491]
+  J-7 -- V-150
+  V-150 -- DRAIN-3
+  J-7 -- K-121   [line 6"-N-8491]

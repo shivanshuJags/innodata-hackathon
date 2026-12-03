@@ -1,0 +1,5 @@
+{
+ "reward": 0.0,
+ "verdict": "no_answer",
+ "error": "[Errno 2] No such file or directory: '/app/answer.json'"
+}

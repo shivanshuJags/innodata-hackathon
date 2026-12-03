@@ -1,0 +1,44 @@
+PLANT st-medium-30  (target equipment: D-123)
+
+EQUIPMENT AND VALVES:
+  CK-119: valve check
+  D-123: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-104: source header, FROM AMMONIA HDR
+  K-122: source compressor, SOUR WATER
+  T-117: source tank, HOT WATER
+  V-115: valve ball, drawn closed
+  V-117: valve ball, drawn open
+  V-118: valve gate, drawn closed
+  V-119: valve ball, drawn open
+  V-121: valve gate, drawn closed
+  V-124: valve ball, drawn open
+  V-125: valve gate, drawn closed
+  V-126: valve gate, drawn closed
+  V-128: valve globe, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-123 -- V-115
+  V-115 -- DRAIN-1
+  D-123 -- V-117   [line 3"-AM-5584]
+  V-117 -- J-1   [line 3"-AM-5584]
+  J-1 -- V-118
+  V-118 -- VENT-2
+  J-1 -- V-119   [line 3"-AM-5584]
+  V-119 -- J-2   [line 3"-AM-5584]
+  J-2 -- V-121   [line 8"-HW-5930]
+  V-121 -- T-117   [line 8"-HW-5930]
+  J-2 -- V-124   [line 3"-AM-5584]
+  V-124 -- H-104   [line 3"-AM-5584]
+  D-123 -- J-3   [line 6"-SW-8956]
+  J-3 -- V-125
+  V-125 -- DRAIN-3
+  J-3 -- J-4   [line 6"-SW-8956]
+  J-4 -- CK-119   [line 6"-SW-8956]
+  CK-119 -- J-5   [line 6"-SW-8956]
+  J-4 -- V-126   [line 6"-SW-8956]
+  V-126 -- J-5   [line 6"-SW-8956]
+  J-5 -- V-128   [line 6"-SW-8956]
+  V-128 -- K-122   [line 6"-SW-8956]

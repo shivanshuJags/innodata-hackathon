@@ -1,0 +1,41 @@
+PLANT st-easy-37  (target equipment: P-905)
+
+EQUIPMENT AND VALVES:
+  CK-907: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-906: source header, FROM CAUSTIC 25% HDR
+  P-905: target pump
+  T-919: source tank, LP STEAM
+  T-921: source tank, HYDROGEN
+  V-906: valve ball, drawn closed
+  V-907: valve gate, drawn open
+  V-910: valve ball, drawn closed
+  V-913: valve gate, drawn open
+  V-916: valve gate, drawn open
+  V-919: valve ball, drawn closed
+  V-921: valve gate, drawn closed
+  V-923: valve gate, drawn open
+  V-925: valve ball, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-905 -- V-906
+  V-906 -- DRAIN-1
+  P-905 -- V-907   [line 8"-H-6999]
+  V-907 -- J-1   [line 8"-H-6999]
+  J-1 -- V-910   [line 2"-LS-4684]
+  V-910 -- T-919   [line 2"-LS-4684]
+  J-1 -- V-913   [line 8"-H-6999]
+  V-913 -- V-916   [line 8"-H-6999]
+  V-916 -- J-2   [line 8"-H-6999]
+  J-2 -- V-919
+  V-919 -- VENT-2
+  J-2 -- T-921   [line 8"-H-6999]
+  P-905 -- CK-907   [line 3"-CS-8884]
+  CK-907 -- J-3   [line 3"-CS-8884]
+  J-3 -- V-921
+  V-921 -- DRAIN-3
+  J-3 -- V-923   [line 3"-CS-8884]
+  V-923 -- V-925   [line 3"-CS-8884]
+  V-925 -- H-906   [line 3"-CS-8884]

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SafeTrace Explorer</title>
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #16181d; --muted: #5b6270; --line: #dde1e7;
+  --accent: #2457c5; --close: #d22f2f; --open: #0f8f86; --source: #1f9d3a; --pick: #b7791f;
+  --model: #7b3fd1; --bad-bg: #fdecec; --bad-ink: #a61b1b; --ok-bg: #e7f6ec; --ok-ink: #17692e;
+  --mid-bg: #fdf4e3; --mid-ink: #8a5a00;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111318; --panel: #1a1d24; --ink: #e8eaef; --muted: #9aa3b2; --line: #2c313b;
+    --accent: #7aa2ff; --bad-bg: #3a1c1c; --bad-ink: #ff9b9b; --ok-bg: #173022; --ok-ink: #8fe0a6;
+    --mid-bg: #3a2d14; --mid-ink: #f2c46d;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header { display: flex; align-items: baseline; gap: 12px; padding: 14px 20px;
+  border-bottom: 1px solid var(--line); background: var(--panel); flex-wrap: wrap; }
+header h1 { font-size: 18px; margin: 0; }
+header .meta { color: var(--muted); }
+.app { display: grid; grid-template-columns: 300px 1fr; min-height: calc(100vh - 54px); }
+aside { border-right: 1px solid var(--line); background: var(--panel); padding: 14px; overflow: auto;
+  max-height: calc(100vh - 54px); position: sticky; top: 0; }
+.group { margin-bottom: 12px; }
+.group label.title { display: block; font-size: 12px; color: var(--muted); text-transform: uppercase;
+  letter-spacing: .04em; margin-bottom: 6px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px;
+  padding: 3px 10px; cursor: pointer; font: inherit; font-size: 13px; }
+.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+input[type=search] { width: 100%; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px;
+  background: var(--bg); color: var(--ink); font: inherit; }
+ul.list { list-style: none; margin: 8px 0 0; padding: 0; }
+ul.list li button { width: 100%; text-align: left; border: 0; background: transparent; color: var(--ink);
+  padding: 6px 8px; border-radius: 6px; cursor: pointer; font: inherit; display: flex;
+  justify-content: space-between; gap: 6px; }
+ul.list li button:hover { background: var(--bg); }
+ul.list li button[aria-current="true"] { background: var(--accent); color: #fff; }
+.count { color: var(--muted); font-size: 12px; margin-top: 4px; }
+main { padding: 18px 20px; min-width: 0; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+  margin-bottom: 14px; }
+.card h2 { font-size: 16px; margin: 0 0 6px; }
+.prompt { margin: 6px 0 10px; }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; font-size: 13px; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; }
+.toolbar { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+.toolbar label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: var(--muted); }
+.legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border: 3px solid var(--c);
+  border-radius: 3px; margin-right: 5px; vertical-align: -2px; }
+.legend span.dash::before { border-style: dashed; }
+.figure { position: relative; overflow: auto; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+.figure .inner { position: relative; width: max(100%, 1100px); }
+.figure img { display: block; width: 100%; height: auto; }
+.figure svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.badge.ok { background: var(--ok-bg); color: var(--ok-ink); }
+.badge.bad { background: var(--bad-bg); color: var(--bad-ink); }
+.badge.mid { background: var(--mid-bg); color: var(--mid-ink); }
+.dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; align-self: center; flex: none; }
+.empty { color: var(--muted); padding: 30px; text-align: center; }
+.results { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.result { border: 1px solid var(--line); border-radius: 8px; padding: 10px; font-size: 13px; }
+.result button { margin-top: 6px; font: inherit; font-size: 12px; border: 1px solid var(--line); background: transparent;
+  color: var(--ink); border-radius: 6px; padding: 2px 8px; cursor: pointer; }
+.result button[aria-pressed="true"] { border-color: var(--model); color: var(--model); }
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 12px; }
+@media (max-width: 800px) {
+  .app { grid-template-columns: 1fr; }
+  aside { position: static; max-height: none; border-right: 0; border-bottom: 1px solid var(--line); }
+  main { padding: 16px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>SafeTrace Explorer</h1>
+  <span class="meta" id="meta"></span>
+</header>
+<div class="app">
+  <aside>
+    <div class="group"><label class="title">Difficulty</label><div class="chips" id="f-diff"></div></div>
+    <div class="group"><label class="title">Level</label><div class="chips" id="f-level"></div></div>
+    <div class="group" id="g-verdict" hidden><label class="title">Model verdict</label><div class="chips" id="f-verdict"></div></div>
+    <div class="group"><label class="title" for="q">Search</label>
+      <input type="search" id="q" placeholder="plant id or tag, e.g. hard-7 or V-312"></div>
+    <div class="count" id="count"></div>
+    <ul class="list" id="list"></ul>
+  </aside>
+  <main id="main"><div class="empty">Loading…</div></main>
+</div>
+<script src="data.js"></script>
+<script>
+(() => {
+  const D = window.SAFETRACE;
+  const main = document.getElementById("main");
+  if (!D) {
+    main.innerHTML = '<div class="empty">No data. Run <code>python -m safetrace explorer v1</code> first.</div>';
+    return;
+  }
+  const LEVELS = { L1: "L1 perception", L2: "L2 tracing", L3: "L3 isolation", L4: "L4 close and bleed" };
+  const state = { diff: new Set(), level: new Set(), verdict: new Set(), q: "", current: null,
+                  variant: "clean", showKey: true, showModel: null, actual: false };
+  const hasResults = Object.keys(D.results).length > 0;
+  document.getElementById("meta").textContent =
+    `dataset ${D.dataset} · ${Object.keys(D.plants).length} plants · ${D.questions.length} questions` +
+    (D.run ? ` · eval run ${D.run} (${D.models.join(", ")})` : "");
+
+  function verdictClass(v) {
+    return v === "correct" ? "ok" : (v === "safe_not_minimal" || v === "wrong_bleed") ? "mid" : "bad";
+  }
+  function chips(el, values, set, labels = {}) {
+    for (const v of values) {
+      const b = document.createElement("button");
+      b.className = "chip"; b.textContent = labels[v] || v; b.setAttribute("aria-pressed", "false");
+      b.onclick = () => { set.has(v) ? set.delete(v) : set.add(v);
+        b.setAttribute("aria-pressed", String(set.has(v))); renderList(); };
+      el.appendChild(b);
+    }
+  }
+  chips(document.getElementById("f-diff"), ["easy", "medium", "hard"], state.diff);
+  chips(document.getElementById("f-level"), ["L1", "L2", "L3", "L4"], state.level);
+  if (hasResults) {
+    document.getElementById("g-verdict").hidden = false;
+    const verdicts = new Set();
+    for (const r of Object.values(D.results)) for (const c of Object.values(r)) verdicts.add(c.verdict);
+    chips(document.getElementById("f-verdict"), [...verdicts].sort(), state.verdict);
+  }
+  document.getElementById("q").oninput = e => { state.q = e.target.value.trim().toUpperCase(); renderList(); };
+
+  function matches(q) {
+    if (state.diff.size && !state.diff.has(q.difficulty)) return false;
+    if (state.level.size && !state.level.has(q.level)) return false;
+    if (state.verdict.size) {
+      const r = D.results[q.id] || {};
+      if (!Object.values(r).some(c => state.verdict.has(c.verdict))) return false;
+    }
+    if (state.q) {
+      const hay = (q.id + " " + JSON.stringify(q.oracle) + " " + D.plants[q.plant].target).toUpperCase();
+      if (!hay.includes(state.q)) return false;
+    }
+    return true;
+  }
+  let visible = [];
+  function renderList() {
+    visible = D.questions.filter(matches);
+    document.getElementById("count").textContent = `${visible.length} questions`;
+    const ul = document.getElementById("list"); ul.innerHTML = "";
+    for (const q of visible.slice(0, 400)) {
+      const li = document.createElement("li"), b = document.createElement("button");
+      b.innerHTML = `<span>${q.plant.replace("st-", "")} · ${q.level}</span>`;
+      const r = D.results[q.id];
+      if (r) {
+        const worst = Object.values(r).map(c => c.reward).reduce((a, x) => Math.min(a, x), 1);
+        const dot = document.createElement("span"); dot.className = "dot";
+        dot.style.background = worst >= 1 ? "var(--ok-ink)" : worst > 0 ? "var(--mid-ink)" : "var(--bad-ink)";
+        dot.title = "lowest reward across conditions: " + worst;
+        b.appendChild(dot);
+      }
+      b.setAttribute("aria-current", String(q.id === state.current));
+      b.onclick = () => select(q.id);
+      li.appendChild(b); ul.appendChild(li);
+    }
+    if (!state.current && visible.length) select(visible[0].id);
+  }
+
+  function select(id) { state.current = id; state.showModel = null; renderList(); renderMain(); }
+
+  function boxes(plant) {
+    const q = D.questions.find(x => x.id === state.current);
+    const items = [];   // [tag, colour, dashed]
+    const t = D.plants[plant].target;
+    items.push([t, "var(--accent)", false]);
+    if (state.showKey) {
+      const o = q.oracle;
+      for (const v of o.valves || []) items.push([v, "var(--pick)", false]);
+      for (const s of o.sources || []) items.push([s, "var(--source)", false]);
+      for (const v of o.close || []) items.push([v, "var(--close)", false]);
+      for (const v of o.open || []) items.push([v, "var(--open)", false]);
+    }
+    if (state.showModel) {
+      const r = (D.results[q.id] || {})[state.showModel];
+      const a = (r && r.answer) || {};
+      for (const k of ["valves", "sources", "close", "open"])
+        for (const v of a[k] || []) items.push([String(v).toUpperCase(), "var(--model)", true]);
+      for (const s of (r && r.result.sources_still_connected) || []) items.push([s, "var(--close)", true]);
+    }
+    return items;
+  }
+
+  function renderMain() {
+    const q = D.questions.find(x => x.id === state.current);
+    if (!q) { main.innerHTML = '<div class="empty">No question matches the filters.</div>'; return; }
+    const p = D.plants[q.plant], L = p.layout;
+    const img = `${D.image_base}${q.plant}${state.variant === "scan" ? "-scan" : ""}.png`;
+    const rot = state.variant === "scan" ? `rotate(${-L.scan_angle} ${L.width / 2} ${L.height / 2})` : "";
+    const rects = boxes(q.plant).map(([tag, c, dashed]) => {
+      const b = L.symbols[tag]; if (!b) return "";
+      const pad = dashed ? 9 : 5;
+      return `<rect x="${b[0] - pad}" y="${b[1] - pad}" width="${b[2] - b[0] + 2 * pad}" height="${b[3] - b[1] + 2 * pad}"
+        rx="6" fill="none" stroke="${c}" stroke-width="${dashed ? 3 : 4}" ${dashed ? 'stroke-dasharray="8 5"' : ""}/>`;
+    }).join("");
+    const r = D.results[q.id] || {};
+    const oracle = Object.entries(q.oracle).map(([k, v]) => `<dt>${k}</dt><dd>${v.length ? v.join(", ") : "(none)"}</dd>`).join("");
+    const results = Object.entries(r).map(([cond, c]) => `
+      <div class="result"><strong>${cond}</strong> <span class="badge ${verdictClass(c.verdict)}">${c.verdict}</span>
+        reward ${c.reward}<br><code>${escapeHtml(JSON.stringify(c.answer))}</code><br>
+        ${c.result.sources_still_connected ? `still connected: <code>${c.result.sources_still_connected.join(", ")}</code><br>` : ""}
+        <button data-cond="${cond}" aria-pressed="${state.showModel === cond}">show on drawing</button></div>`).join("");
+    main.innerHTML = `
+      <div class="card">
+        <h2>${q.plant} · ${LEVELS[q.level]} · ${q.difficulty}</h2>
+        <p class="prompt">${escapeHtml(q.prompt)}</p>
+        <dl class="kv">${oracle}
+          ${q.min_size ? `<dt>minimum valves</dt><dd>${q.min_size} (${q.n_minimal_sets} valid minimal isolations; any one scores 1.0)</dd>` : ""}
+        </dl>
+      </div>
+      ${Object.keys(r).length ? `<div class="card"><h2>Model answers</h2><div class="results">${results}</div></div>` : ""}
+      <div class="toolbar">
+        <label><input type="radio" name="v" value="clean" ${state.variant === "clean" ? "checked" : ""}> clean</label>
+        <label><input type="radio" name="v" value="scan" ${state.variant === "scan" ? "checked" : ""}> scanned</label>
+        <label><input type="checkbox" id="showKey" ${state.showKey ? "checked" : ""}> show answer key</label>
+        <label><input type="checkbox" id="actual" ${state.actual ? "checked" : ""}> actual size</label>
+        <div class="legend">
+          <span style="--c:var(--accent)">target</span><span style="--c:var(--close)">close</span>
+          <span style="--c:var(--open)">open to bleed</span><span style="--c:var(--source)">connected source</span>
+          <span style="--c:var(--pick)">L1 answer</span><span class="dash" style="--c:var(--model)">model answer</span>
+          <span class="dash" style="--c:var(--close)">source still connected</span>
+        </div>
+      </div>
+      <div class="figure"><div class="inner" ${state.actual ? `style="width:${L.width}px"` : ""}>
+        <img src="${img}" alt="P&ID drawing ${q.plant}" onerror="this.alt='Image missing: run python -m safetrace build ${D.dataset}'">
+        <svg viewBox="0 0 ${L.width} ${L.height}" preserveAspectRatio="none"><g transform="${rot}">${rects}</g></svg>
+      </div></div>`;
+    main.querySelectorAll('input[name=v]').forEach(el => el.onchange = e => { state.variant = e.target.value; renderMain(); });
+    main.querySelector("#showKey").onchange = e => { state.showKey = e.target.checked; renderMain(); };
+    main.querySelector("#actual").onchange = e => { state.actual = e.target.checked; renderMain(); };
+    main.querySelectorAll(".result button").forEach(b => b.onclick = () => {
+      state.showModel = state.showModel === b.dataset.cond ? null : b.dataset.cond;
+      if (state.showModel === "scan") state.variant = "scan";
+      if (state.showModel === "image") state.variant = "clean";
+      renderMain();
+    });
+  }
+  function escapeHtml(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+  document.addEventListener("keydown", e => {
+    if (e.target.tagName === "INPUT") return;
+    const i = visible.findIndex(q => q.id === state.current);
+    if (e.key === "j" && i < visible.length - 1) select(visible[i + 1].id);
+    if (e.key === "k" && i > 0) select(visible[i - 1].id);
+  });
+  renderList();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+ "tests/test_task_group_fallback_command.py::test_fallback_command_by_name": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_chain_mode": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_instance": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_invoked_subcommand": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_known_subcommand_preferred": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_missing_string_raises_runtime_error": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_nested_group": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_none_raises_no_such_command": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_retains_args": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_unregistered_instance": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_with_options": "failed",
+ "tests/test_task_group_fallback_command.py::test_fallback_command_with_token_normalize_func": "failed"
+}

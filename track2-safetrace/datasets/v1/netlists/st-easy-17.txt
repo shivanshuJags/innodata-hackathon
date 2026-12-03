@@ -1,0 +1,30 @@
+PLANT st-easy-17  (target equipment: F-514)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-514: target filter
+  H-519: source header, FROM HOT WATER HDR
+  H-522: source header, FROM FUEL GAS HDR
+  V-519: valve gate, drawn closed
+  V-522: valve gate, drawn open
+  V-525: valve ball, drawn closed
+  V-528: valve gate, drawn open
+  V-530: valve globe, drawn closed
+  V-532: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-514 -- V-519
+  V-519 -- DRAIN-1
+  F-514 -- V-522   [line 8"-HW-4440]
+  V-522 -- J-1   [line 8"-HW-4440]
+  J-1 -- V-525
+  V-525 -- DRAIN-2
+  J-1 -- V-528   [line 8"-HW-4440]
+  V-528 -- H-519   [line 8"-HW-4440]
+  F-514 -- V-530   [line 6"-FG-7098]
+  V-530 -- J-2   [line 6"-FG-7098]
+  J-2 -- V-532
+  V-532 -- DRAIN-3
+  J-2 -- H-522   [line 6"-FG-7098]

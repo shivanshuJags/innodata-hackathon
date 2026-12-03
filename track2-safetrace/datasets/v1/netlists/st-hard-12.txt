@@ -1,0 +1,82 @@
+PLANT st-hard-12  (target equipment: F-520)
+
+EQUIPMENT AND VALVES:
+  CK-509: valve check
+  CK-510: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-520: target filter
+  FV-520: valve control
+  FV-523: valve control
+  H-511: source header, FROM INSTRUMENT AIR HDR
+  H-512: source header, FROM HYDROGEN HDR
+  K-517: source compressor, HP STEAM
+  T-504: source tank, CRUDE OIL
+  V-513: valve ball, drawn closed
+  V-516: valve gate, drawn open
+  V-517: valve globe, drawn open
+  V-520: valve gate, drawn open
+  V-523: valve globe, drawn open
+  V-525: valve gate, drawn open
+  V-527: valve globe, drawn open
+  V-530: valve ball, drawn closed
+  V-531: valve ball, drawn closed
+  V-532: valve gate, drawn open
+  V-533: valve globe, drawn open
+  V-536: valve globe, drawn closed
+  V-537: valve gate, drawn closed
+  V-538: valve ball, drawn closed
+  V-539: valve ball, drawn open
+  V-541: valve globe, drawn open
+  V-542: valve ball, drawn open
+  V-545: valve gate, drawn open
+  V-547: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-520 -- V-513
+  V-513 -- DRAIN-1
+  F-520 -- V-516   [line 8"-PC-4270]
+  V-516 -- J-1   [line 8"-PC-4270]
+  J-1 -- V-517   [line 8"-PC-4270]
+  V-517 -- FV-520   [line 8"-PC-4270]
+  FV-520 -- V-520   [line 8"-PC-4270]
+  V-520 -- J-2   [line 8"-PC-4270]
+  J-1 -- V-523   [line 8"-PC-4270]
+  V-523 -- J-2   [line 8"-PC-4270]
+  J-2 -- J-3   [line 8"-PC-4270]
+  J-3 -- CK-509   [line 8"-PC-4270]
+  CK-509 -- J-4   [line 8"-PC-4270]
+  J-3 -- V-525   [line 8"-PC-4270]
+  V-525 -- J-4   [line 8"-PC-4270]
+  J-4 -- V-527   [line 8"-PC-4270]
+  V-527 -- J-5   [line 8"-PC-4270]
+  J-5 -- V-530
+  V-530 -- VENT-2
+  J-5 -- T-504   [line 8"-PC-4270]
+  F-520 -- J-6   [line 4"-H-6838]
+  J-6 -- V-531
+  V-531 -- DRAIN-3
+  J-6 -- J-7   [line 4"-H-6838]
+  J-7 -- V-532   [line 4"-H-6838]
+  V-532 -- FV-523   [line 4"-H-6838]
+  FV-523 -- V-533   [line 4"-H-6838]
+  V-533 -- J-8   [line 4"-H-6838]
+  J-7 -- V-536   [line 4"-H-6838]
+  V-536 -- J-8   [line 4"-H-6838]
+  J-8 -- V-537   [line 4"-H-6838]
+  V-537 -- V-538   [line 4"-H-6838]
+  V-538 -- J-9   [line 4"-H-6838]
+  J-9 -- V-539   [line 4"-IA-1852]
+  V-539 -- V-541   [line 4"-IA-1852]
+  V-541 -- H-511   [line 4"-IA-1852]
+  J-9 -- J-10   [line 4"-H-6838]
+  J-10 -- V-542   [line 3"-HS-8614]
+  V-542 -- V-545   [line 3"-HS-8614]
+  V-545 -- K-517   [line 3"-HS-8614]
+  J-10 -- J-11   [line 4"-H-6838]
+  J-11 -- CK-510   [line 4"-H-6838]
+  CK-510 -- J-12   [line 4"-H-6838]
+  J-11 -- V-547   [line 4"-H-6838]
+  V-547 -- J-12   [line 4"-H-6838]
+  J-12 -- H-512   [line 4"-H-6838]

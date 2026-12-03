@@ -1,0 +1,294 @@
+{
+ "tasks": 16,
+ "passed": 16,
+ "results": [
+  {
+   "task": "safetrace-st-easy-0-L1-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 82.6,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 39.8,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-easy-0-L2-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 37.9,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 40.2,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-easy-10-L3-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 38.1,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 39.5,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-easy-10-L4-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 38.1,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 39.9,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-hard-0-L1-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 37.2,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 78.6,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-hard-0-L2-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 48.3,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 36.3,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-hard-1-L1-scan",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 34.4,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 37.0,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-hard-1-L2-scan",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 34.5,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 36.9,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-hard-15-L3-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 34.5,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 37.1,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-hard-15-L4-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 49.3,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 50.5,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-hard-40-L3-scan",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 47.2,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 48.9,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-hard-40-L4-scan",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 47.0,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 50.3,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-medium-0-L1-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 51.6,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 49.1,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-medium-1-L2-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 47.0,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 48.9,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-medium-14-L3-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 50.9,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 54.7,
+    "log_tail": ""
+   },
+   "passed": true
+  },
+  {
+   "task": "safetrace-st-medium-14-L4-clean",
+   "nop": {
+    "agent": "nop",
+    "reward": 0.0,
+    "exit_code": 0,
+    "seconds": 53.6,
+    "log_tail": ""
+   },
+   "oracle": {
+    "agent": "oracle",
+    "reward": 1.0,
+    "exit_code": 0,
+    "seconds": 48.4,
+    "log_tail": ""
+   },
+   "passed": true
+  }
+ ]
+}

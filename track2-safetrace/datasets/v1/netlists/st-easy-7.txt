@@ -1,0 +1,35 @@
+PLANT st-easy-7  (target equipment: D-316)
+
+EQUIPMENT AND VALVES:
+  D-316: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-321: source header, FROM NITROGEN HDR
+  K-305: source compressor, INSTRUMENT AIR
+  K-307: source compressor, LP STEAM
+  V-306: valve gate, drawn closed
+  V-307: valve gate, drawn closed
+  V-309: valve gate, drawn open
+  V-312: valve gate, drawn open
+  V-314: valve globe, drawn open
+  V-315: valve gate, drawn open
+  V-316: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-316 -- V-306
+  V-306 -- DRAIN-1
+  D-316 -- J-1   [line 3"-N-2013]
+  J-1 -- V-307
+  V-307 -- DRAIN-2
+  J-1 -- V-309   [line 3"-N-2013]
+  V-309 -- V-312   [line 3"-N-2013]
+  V-312 -- H-321   [line 3"-N-2013]
+  D-316 -- J-2   [line 2"-LS-4078]
+  J-2 -- V-314   [line 3"-IA-9133]
+  V-314 -- K-305   [line 3"-IA-9133]
+  J-2 -- V-315   [line 2"-LS-4078]
+  V-315 -- J-3   [line 2"-LS-4078]
+  J-3 -- V-316
+  V-316 -- DRAIN-3
+  J-3 -- K-307   [line 2"-LS-4078]

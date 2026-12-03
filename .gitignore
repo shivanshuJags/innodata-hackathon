@@ -1,0 +1,13 @@
+vendor/
+.venv/
+__pycache__/
+*.pyc
+.env
+jobs/
+track2-safetrace/datasets/*/images/
+node_modules/
+dist/
+.cache/
+*.egg-info/
+.scratch/
+track2-safetrace/explorer/data.js

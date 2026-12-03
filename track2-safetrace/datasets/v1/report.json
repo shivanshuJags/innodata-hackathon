@@ -1,0 +1,32 @@
+{
+ "dataset": "v1",
+ "plants": 150,
+ "questions": 600,
+ "rejected_plants": 0,
+ "rejections": [],
+ "stats": {
+  "easy.line_labels_dropped": 7,
+  "easy.min_size=2": 43,
+  "easy.min_size=3": 7,
+  "easy.multiple_minimal_sets": 48,
+  "easy.nodes": 847,
+  "hard.line_labels_dropped": 0,
+  "hard.min_size=2": 30,
+  "hard.min_size=3": 17,
+  "hard.min_size=4": 3,
+  "hard.multiple_minimal_sets": 48,
+  "hard.nodes": 1899,
+  "medium.line_labels_dropped": 1,
+  "medium.min_size=2": 37,
+  "medium.min_size=3": 13,
+  "medium.multiple_minimal_sets": 49,
+  "medium.nodes": 1342
+ },
+ "seconds": 32.0,
+ "checks": [
+  "plant graph",
+  "drawing geometry and labels",
+  "oracle scores 1.0",
+  "adversarial answers score as specified"
+ ]
+}

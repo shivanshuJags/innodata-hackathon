@@ -1,0 +1,66 @@
+PLANT st-hard-1  (target equipment: E-210)
+
+EQUIPMENT AND VALVES:
+  CK-214: valve check
+  CK-217: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  E-210: target exchanger
+  FV-218: valve control
+  H-220: source header, FROM AMMONIA HDR
+  K-221: source compressor, LP STEAM
+  T-215: source tank, INSTRUMENT AIR
+  V-211: valve ball, drawn closed
+  V-213: valve gate, drawn open
+  V-215: valve gate, drawn open
+  V-216: valve gate, drawn closed
+  V-217: valve ball, drawn open
+  V-220: valve gate, drawn open
+  V-223: valve globe, drawn open
+  V-225: valve gate, drawn open
+  V-226: valve gate, drawn closed
+  V-229: valve globe, drawn open
+  V-230: valve gate, drawn open
+  V-231: valve gate, drawn open
+  V-234: valve globe, drawn closed
+  V-237: valve ball, drawn closed
+  V-239: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-210 -- V-211
+  V-211 -- DRAIN-1
+  E-210 -- V-213   [line 2"-IA-1416]
+  V-213 -- V-215   [line 2"-IA-1416]
+  V-215 -- J-1   [line 2"-IA-1416]
+  J-1 -- V-216
+  V-216 -- VENT-2
+  J-1 -- V-217   [line 2"-IA-1416]
+  V-217 -- J-2   [line 2"-IA-1416]
+  J-2 -- CK-214   [line 2"-IA-1416]
+  CK-214 -- J-3   [line 2"-IA-1416]
+  J-2 -- V-220   [line 2"-IA-1416]
+  V-220 -- J-3   [line 2"-IA-1416]
+  J-3 -- J-4   [line 2"-IA-1416]
+  J-4 -- V-223   [line 3"-AM-5970]
+  V-223 -- V-225   [line 3"-AM-5970]
+  V-225 -- H-220   [line 3"-AM-5970]
+  J-4 -- T-215   [line 2"-IA-1416]
+  E-210 -- J-5   [line 3"-LS-7014]
+  J-5 -- CK-217   [line 3"-LS-7014]
+  CK-217 -- J-6   [line 3"-LS-7014]
+  J-5 -- V-226   [line 3"-LS-7014]
+  V-226 -- J-6   [line 3"-LS-7014]
+  J-6 -- V-229   [line 3"-LS-7014]
+  V-229 -- J-7   [line 3"-LS-7014]
+  J-7 -- V-230   [line 3"-LS-7014]
+  V-230 -- FV-218   [line 3"-LS-7014]
+  FV-218 -- V-231   [line 3"-LS-7014]
+  V-231 -- J-8   [line 3"-LS-7014]
+  J-7 -- V-234   [line 3"-LS-7014]
+  V-234 -- J-8   [line 3"-LS-7014]
+  J-8 -- V-237   [line 3"-LS-7014]
+  V-237 -- J-9   [line 3"-LS-7014]
+  J-9 -- V-239
+  V-239 -- VENT-3
+  J-9 -- K-221   [line 3"-LS-7014]

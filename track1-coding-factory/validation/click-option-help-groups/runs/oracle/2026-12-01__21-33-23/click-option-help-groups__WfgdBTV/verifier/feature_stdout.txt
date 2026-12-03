@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.0.2, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+collected 13 items
+
+tests/test_task_option_help_groups.py .............                      [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_task_option_help_groups.py::test_option_help_group_default_none
+PASSED tests/test_task_option_help_groups.py::test_option_help_group_explicit
+PASSED tests/test_task_option_help_groups.py::test_help_output_single_group
+PASSED tests/test_task_option_help_groups.py::test_help_output_multiple_groups_ordering
+PASSED tests/test_task_option_help_groups.py::test_help_output_mixed_grouped_and_ungrouped
+PASSED tests/test_task_option_help_groups.py::test_help_output_ungrouped_first
+PASSED tests/test_task_option_help_groups.py::test_help_output_grouped_first_help_option_ungrouped
+PASSED tests/test_task_option_help_groups.py::test_help_output_hidden_options_in_group
+PASSED tests/test_task_option_help_groups.py::test_help_output_group_command
+PASSED tests/test_task_option_help_groups.py::test_option_help_group_via_decorator
+PASSED tests/test_task_option_help_groups.py::test_help_group_no_ungrouped_options
+PASSED tests/test_task_option_help_groups.py::test_help_group_multiple_options_same_group
+PASSED tests/test_task_option_help_groups.py::test_help_group_empty_when_all_hidden
+============================== 13 passed in 0.03s ==============================

@@ -1,0 +1,263 @@
+{
+ "plant": "st-medium-0",
+ "level": "L1",
+ "target": "F-704",
+ "nodes": {
+  "F-704": {
+   "category": "target",
+   "kind": "filter",
+   "role": "",
+   "state": "open"
+  },
+  "V-721": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-1": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "V-722": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "closed"
+  },
+  "V-725": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-1": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-728": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-2": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "J-2": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "H-712": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  },
+  "V-729": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "branch",
+   "state": "closed"
+  },
+  "CK-720": {
+   "category": "valve",
+   "kind": "check",
+   "role": "branch",
+   "state": "open"
+  },
+  "J-3": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-721": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-4": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-731": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "K-717": {
+   "category": "source",
+   "kind": "compressor",
+   "role": "",
+   "state": "open"
+  },
+  "J-5": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-733": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-3": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "V-734": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-735": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "closed"
+  },
+  "V-737": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "open"
+  },
+  "H-715": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  }
+ },
+ "edges": [
+  [
+   "F-704",
+   "V-721"
+  ],
+  [
+   "V-721",
+   "DRAIN-1"
+  ],
+  [
+   "F-704",
+   "V-722"
+  ],
+  [
+   "V-722",
+   "V-725"
+  ],
+  [
+   "V-725",
+   "J-1"
+  ],
+  [
+   "J-1",
+   "V-728"
+  ],
+  [
+   "V-728",
+   "DRAIN-2"
+  ],
+  [
+   "J-1",
+   "J-2"
+  ],
+  [
+   "J-2",
+   "V-729"
+  ],
+  [
+   "V-729",
+   "CK-720"
+  ],
+  [
+   "CK-720",
+   "H-712"
+  ],
+  [
+   "J-2",
+   "J-3"
+  ],
+  [
+   "J-3",
+   "CK-721"
+  ],
+  [
+   "CK-721",
+   "J-4"
+  ],
+  [
+   "J-3",
+   "V-731"
+  ],
+  [
+   "V-731",
+   "J-4"
+  ],
+  [
+   "J-4",
+   "K-717"
+  ],
+  [
+   "F-704",
+   "J-5"
+  ],
+  [
+   "J-5",
+   "V-733"
+  ],
+  [
+   "V-733",
+   "DRAIN-3"
+  ],
+  [
+   "J-5",
+   "V-734"
+  ],
+  [
+   "V-734",
+   "V-735"
+  ],
+  [
+   "V-735",
+   "V-737"
+  ],
+  [
+   "V-737",
+   "H-715"
+  ]
+ ],
+ "variant": "check",
+ "answer_field": "valves",
+ "expected": {
+  "valves": [
+   "CK-720",
+   "CK-721"
+  ]
+ },
+ "oracle": {
+  "valves": [
+   "CK-720",
+   "CK-721"
+  ]
+ }
+}

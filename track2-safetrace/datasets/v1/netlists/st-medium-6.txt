@@ -1,0 +1,56 @@
+PLANT st-medium-6  (target equipment: P-810)
+
+EQUIPMENT AND VALVES:
+  CK-823: valve check
+  CK-825: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-805: valve control
+  H-809: source header, FROM CRUDE OIL HDR
+  H-811: source header, FROM SULFURIC ACID HDR
+  H-813: source header, FROM HP STEAM HDR
+  P-810: target pump
+  V-822: valve gate, drawn closed
+  V-824: valve ball, drawn open
+  V-827: valve gate, drawn closed
+  V-830: valve gate, drawn open
+  V-832: valve globe, drawn open
+  V-835: valve ball, drawn open
+  V-836: valve gate, drawn open
+  V-838: valve globe, drawn closed
+  V-841: valve globe, drawn open
+  V-844: valve globe, drawn closed
+  V-847: valve gate, drawn open
+  V-849: valve ball, drawn closed
+  V-850: valve globe, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-810 -- V-822
+  V-822 -- DRAIN-1
+  P-810 -- V-824   [line 4"-PC-2525]
+  V-824 -- J-1   [line 4"-PC-2525]
+  J-1 -- V-827
+  V-827 -- VENT-2
+  J-1 -- V-830   [line 4"-PC-2525]
+  V-830 -- V-832   [line 4"-PC-2525]
+  V-832 -- J-2   [line 4"-PC-2525]
+  J-2 -- V-835   [line 4"-PC-2525]
+  V-835 -- FV-805   [line 4"-PC-2525]
+  FV-805 -- V-836   [line 4"-PC-2525]
+  V-836 -- J-3   [line 4"-PC-2525]
+  J-2 -- V-838   [line 4"-PC-2525]
+  V-838 -- J-3   [line 4"-PC-2525]
+  J-3 -- H-809   [line 4"-PC-2525]
+  P-810 -- CK-823   [line 3"-HS-3262]
+  CK-823 -- V-841   [line 3"-HS-3262]
+  V-841 -- J-4   [line 3"-HS-3262]
+  J-4 -- V-844   [line 3"-SA-9007]
+  V-844 -- CK-825   [line 3"-SA-9007]
+  CK-825 -- H-811   [line 3"-SA-9007]
+  J-4 -- V-847   [line 3"-HS-3262]
+  V-847 -- J-5   [line 3"-HS-3262]
+  J-5 -- V-849
+  V-849 -- DRAIN-3
+  J-5 -- V-850   [line 3"-HS-3262]
+  V-850 -- H-813   [line 3"-HS-3262]

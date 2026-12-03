@@ -1,0 +1,218 @@
+{
+ "plant": "st-easy-10",
+ "level": "L4",
+ "target": "P-719",
+ "nodes": {
+  "P-719": {
+   "category": "target",
+   "kind": "pump",
+   "role": "",
+   "state": "open"
+  },
+  "V-715": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-1": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "J-1": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "T-718": {
+   "category": "source",
+   "kind": "tank",
+   "role": "",
+   "state": "open"
+  },
+  "V-716": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "branch",
+   "state": "open"
+  },
+  "V-718": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-720": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-2": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-721": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-2": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "V-724": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "open"
+  },
+  "T-719": {
+   "category": "source",
+   "kind": "tank",
+   "role": "",
+   "state": "open"
+  },
+  "CK-704": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-3": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-727": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-3": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "V-728": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-730": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "H-709": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  }
+ },
+ "edges": [
+  [
+   "P-719",
+   "V-715"
+  ],
+  [
+   "V-715",
+   "DRAIN-1"
+  ],
+  [
+   "P-719",
+   "J-1"
+  ],
+  [
+   "J-1",
+   "V-716"
+  ],
+  [
+   "V-716",
+   "T-718"
+  ],
+  [
+   "J-1",
+   "V-718"
+  ],
+  [
+   "V-718",
+   "V-720"
+  ],
+  [
+   "V-720",
+   "J-2"
+  ],
+  [
+   "J-2",
+   "V-721"
+  ],
+  [
+   "V-721",
+   "DRAIN-2"
+  ],
+  [
+   "J-2",
+   "V-724"
+  ],
+  [
+   "V-724",
+   "T-719"
+  ],
+  [
+   "P-719",
+   "CK-704"
+  ],
+  [
+   "CK-704",
+   "J-3"
+  ],
+  [
+   "J-3",
+   "V-727"
+  ],
+  [
+   "V-727",
+   "DRAIN-3"
+  ],
+  [
+   "J-3",
+   "V-728"
+  ],
+  [
+   "V-728",
+   "V-730"
+  ],
+  [
+   "V-730",
+   "H-709"
+  ]
+ ],
+ "min_size": 3,
+ "n_minimal_sets": 6,
+ "oracle": {
+  "close": [
+   "V-716",
+   "V-718",
+   "V-728"
+  ],
+  "open": [
+   "V-715",
+   "V-727"
+  ]
+ }
+}

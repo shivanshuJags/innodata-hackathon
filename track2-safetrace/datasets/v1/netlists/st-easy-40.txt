@@ -1,0 +1,39 @@
+PLANT st-easy-40  (target equipment: F-903)
+
+EQUIPMENT AND VALVES:
+  CK-916: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  F-903: target filter
+  H-921: source header, FROM CRUDE OIL HDR
+  T-911: source tank, HP STEAM
+  T-914: source tank, FUEL GAS
+  V-923: valve gate, drawn closed
+  V-925: valve gate, drawn closed
+  V-928: valve ball, drawn open
+  V-931: valve gate, drawn open
+  V-933: valve ball, drawn closed
+  V-936: valve gate, drawn open
+  V-937: valve ball, drawn closed
+  V-940: valve ball, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-903 -- V-923
+  V-923 -- DRAIN-1
+  F-903 -- J-1   [line 8"-HS-6131]
+  J-1 -- V-925
+  V-925 -- DRAIN-2
+  J-1 -- V-928   [line 8"-HS-6131]
+  V-928 -- V-931   [line 8"-HS-6131]
+  V-931 -- T-911   [line 8"-HS-6131]
+  F-903 -- J-2   [line 4"-PC-8566]
+  J-2 -- V-933
+  V-933 -- VENT-3
+  J-2 -- V-936   [line 4"-PC-8566]
+  V-936 -- J-3   [line 4"-PC-8566]
+  J-3 -- V-937   [line 8"-FG-1146]
+  V-937 -- CK-916   [line 8"-FG-1146]
+  CK-916 -- T-914   [line 8"-FG-1146]
+  J-3 -- V-940   [line 4"-PC-8566]
+  V-940 -- H-921   [line 4"-PC-8566]

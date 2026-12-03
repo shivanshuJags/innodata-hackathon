@@ -1,0 +1,18 @@
+[PASS] safetrace-st-easy-0-L1-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-easy-0-L2-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-easy-10-L3-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-easy-10-L4-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-hard-0-L1-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-hard-0-L2-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-hard-1-L1-scan: nop=0.0 oracle=1.0
+[PASS] safetrace-st-hard-1-L2-scan: nop=0.0 oracle=1.0
+[PASS] safetrace-st-hard-15-L3-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-hard-15-L4-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-hard-40-L3-scan: nop=0.0 oracle=1.0
+[PASS] safetrace-st-hard-40-L4-scan: nop=0.0 oracle=1.0
+[PASS] safetrace-st-medium-0-L1-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-medium-1-L2-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-medium-14-L3-clean: nop=0.0 oracle=1.0
+[PASS] safetrace-st-medium-14-L4-clean: nop=0.0 oracle=1.0
+16/16 tasks passed
+exit=0

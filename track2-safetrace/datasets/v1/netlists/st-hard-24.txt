@@ -1,0 +1,75 @@
+PLANT st-hard-24  (target equipment: F-308)
+
+EQUIPMENT AND VALVES:
+  CK-311: valve check
+  CK-312: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  F-308: target filter
+  FV-314: valve control
+  FV-315: valve control
+  H-321: source header, FROM FUEL GAS HDR
+  K-312: source compressor, SULFURIC ACID
+  T-313: source tank, HYDROGEN
+  T-316: source tank, HOT WATER
+  V-319: valve gate, drawn closed
+  V-320: valve gate, drawn closed
+  V-322: valve globe, drawn open
+  V-323: valve globe, drawn closed
+  V-325: valve gate, drawn closed
+  V-328: valve gate, drawn open
+  V-331: valve ball, drawn open
+  V-333: valve gate, drawn open
+  V-335: valve gate, drawn open
+  V-337: valve globe, drawn open
+  V-339: valve globe, drawn open
+  V-341: valve globe, drawn open
+  V-343: valve globe, drawn open
+  V-345: valve ball, drawn open
+  V-346: valve globe, drawn closed
+  V-349: valve gate, drawn open
+  V-351: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-308 -- V-319
+  V-319 -- DRAIN-1
+  F-308 -- J-1   [line 6"-H-2394]
+  J-1 -- CK-311   [line 6"-H-2394]
+  CK-311 -- J-2   [line 6"-H-2394]
+  J-1 -- V-320   [line 6"-H-2394]
+  V-320 -- J-2   [line 6"-H-2394]
+  J-2 -- V-322   [line 6"-H-2394]
+  V-322 -- J-3   [line 6"-H-2394]
+  J-3 -- V-323   [line 4"-FG-4245]
+  V-323 -- CK-312   [line 4"-FG-4245]
+  CK-312 -- H-321   [line 4"-FG-4245]
+  J-3 -- J-4   [line 6"-H-2394]
+  J-4 -- V-325
+  V-325 -- VENT-2
+  J-4 -- J-5   [line 6"-H-2394]
+  J-5 -- V-328   [line 3"-SA-9717]
+  V-328 -- V-331   [line 3"-SA-9717]
+  V-331 -- K-312   [line 3"-SA-9717]
+  J-5 -- V-333   [line 6"-H-2394]
+  V-333 -- J-6   [line 6"-H-2394]
+  J-6 -- V-335   [line 6"-H-2394]
+  V-335 -- FV-314   [line 6"-H-2394]
+  FV-314 -- V-337   [line 6"-H-2394]
+  V-337 -- J-7   [line 6"-H-2394]
+  J-6 -- V-339   [line 6"-H-2394]
+  V-339 -- J-7   [line 6"-H-2394]
+  J-7 -- V-341   [line 6"-H-2394]
+  V-341 -- T-313   [line 6"-H-2394]
+  F-308 -- J-8   [line 6"-HW-6121]
+  J-8 -- V-343   [line 6"-HW-6121]
+  V-343 -- FV-315   [line 6"-HW-6121]
+  FV-315 -- V-345   [line 6"-HW-6121]
+  V-345 -- J-9   [line 6"-HW-6121]
+  J-8 -- V-346   [line 6"-HW-6121]
+  V-346 -- J-9   [line 6"-HW-6121]
+  J-9 -- V-349   [line 6"-HW-6121]
+  V-349 -- J-10   [line 6"-HW-6121]
+  J-10 -- V-351
+  V-351 -- VENT-3
+  J-10 -- T-316   [line 6"-HW-6121]

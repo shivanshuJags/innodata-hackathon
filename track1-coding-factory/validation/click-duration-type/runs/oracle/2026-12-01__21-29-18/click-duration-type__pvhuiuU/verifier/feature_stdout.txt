@@ -1,0 +1,46 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.0.2, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+collected 35 items
+
+tests/test_task_duration.py ...................................          [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_task_duration.py::test_parses_valid_strings[90s-expected0]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[1h30m-expected1]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[1.5h-expected2]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[2d 4h-expected3]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[1w2d3h4m5s6ms-expected4]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[250ms-expected5]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[5m-expected6]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[1H30M-expected7]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[  45m  -expected8]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[90-expected9]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[2.5-expected10]
+PASSED tests/test_task_duration.py::test_parses_valid_strings[0s-expected11]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[   ]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[abc]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[10x]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[1h1h]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[30m1h]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[5ms1s]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[-5m]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[1 h]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[h]
+PASSED tests/test_task_duration.py::test_rejects_invalid_strings[1h-2m]
+PASSED tests/test_task_duration.py::test_numbers_are_seconds
+PASSED tests/test_task_duration.py::test_negative_number_rejected
+PASSED tests/test_task_duration.py::test_timedelta_passthrough
+PASSED tests/test_task_duration.py::test_min_bound_inclusive_and_enforced
+PASSED tests/test_task_duration.py::test_max_bound_inclusive_and_enforced
+PASSED tests/test_task_duration.py::test_bounds_apply_to_timedelta_input
+PASSED tests/test_task_duration.py::test_option_end_to_end
+PASSED tests/test_task_duration.py::test_option_invalid_value_usage_error
+PASSED tests/test_task_duration.py::test_envvar
+PASSED tests/test_task_duration.py::test_help_shows_type_name
+PASSED tests/test_task_duration.py::test_info_dict
+PASSED tests/test_task_duration.py::test_repr_and_name
+============================== 35 passed in 0.04s ==============================

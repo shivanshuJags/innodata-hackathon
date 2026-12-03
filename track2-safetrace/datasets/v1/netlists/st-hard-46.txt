@@ -1,0 +1,88 @@
+PLANT st-hard-46  (target equipment: P-705)
+
+EQUIPMENT AND VALVES:
+  CK-707: valve check
+  CK-709: valve check
+  CK-710: valve check
+  CK-712: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-720: valve control
+  FV-721: valve control
+  FV-723: valve control
+  H-704: source header, FROM NITROGEN HDR
+  P-705: target pump
+  T-722: source tank, CRUDE OIL
+  T-725: source tank, HP STEAM
+  T-727: source tank, AMMONIA
+  V-705: valve ball, drawn closed
+  V-707: valve ball, drawn closed
+  V-708: valve ball, drawn closed
+  V-710: valve gate, drawn open
+  V-712: valve gate, drawn open
+  V-715: valve gate, drawn open
+  V-716: valve globe, drawn closed
+  V-718: valve gate, drawn closed
+  V-721: valve gate, drawn closed
+  V-723: valve globe, drawn open
+  V-725: valve ball, drawn closed
+  V-726: valve gate, drawn closed
+  V-727: valve gate, drawn open
+  V-729: valve globe, drawn open
+  V-732: valve globe, drawn closed
+  V-733: valve ball, drawn open
+  V-734: valve globe, drawn open
+  V-736: valve globe, drawn open
+  V-739: valve globe, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-705 -- V-705
+  V-705 -- DRAIN-1
+  P-705 -- J-1   [line 6"-HS-8628]
+  J-1 -- V-707   [line 6"-PC-7652]
+  V-707 -- CK-707   [line 6"-PC-7652]
+  CK-707 -- T-722   [line 6"-PC-7652]
+  J-1 -- V-708   [line 6"-HS-8628]
+  V-708 -- V-710   [line 6"-HS-8628]
+  V-710 -- J-2   [line 6"-HS-8628]
+  J-2 -- V-712   [line 6"-HS-8628]
+  V-712 -- FV-720   [line 6"-HS-8628]
+  FV-720 -- V-715   [line 6"-HS-8628]
+  V-715 -- J-3   [line 6"-HS-8628]
+  J-2 -- V-716   [line 6"-HS-8628]
+  V-716 -- J-3   [line 6"-HS-8628]
+  J-3 -- J-4   [line 6"-HS-8628]
+  J-4 -- CK-709   [line 6"-HS-8628]
+  CK-709 -- J-5   [line 6"-HS-8628]
+  J-4 -- V-718   [line 6"-HS-8628]
+  V-718 -- J-5   [line 6"-HS-8628]
+  J-5 -- J-6   [line 6"-HS-8628]
+  J-6 -- V-721
+  V-721 -- DRAIN-2
+  J-6 -- T-725   [line 6"-HS-8628]
+  P-705 -- CK-710   [line 3"-N-5929]
+  CK-710 -- J-7   [line 3"-N-5929]
+  J-7 -- V-723   [line 8"-AM-5583]
+  V-723 -- CK-712   [line 8"-AM-5583]
+  CK-712 -- T-727   [line 8"-AM-5583]
+  J-7 -- J-8   [line 3"-N-5929]
+  J-8 -- V-725
+  V-725 -- DRAIN-3
+  J-8 -- V-726   [line 3"-N-5929]
+  V-726 -- J-9   [line 3"-N-5929]
+  J-9 -- V-727   [line 3"-N-5929]
+  V-727 -- FV-721   [line 3"-N-5929]
+  FV-721 -- V-729   [line 3"-N-5929]
+  V-729 -- J-10   [line 3"-N-5929]
+  J-9 -- V-732   [line 3"-N-5929]
+  V-732 -- J-10   [line 3"-N-5929]
+  J-10 -- V-733   [line 3"-N-5929]
+  V-733 -- J-11   [line 3"-N-5929]
+  J-11 -- V-734   [line 3"-N-5929]
+  V-734 -- FV-723   [line 3"-N-5929]
+  FV-723 -- V-736   [line 3"-N-5929]
+  V-736 -- J-12   [line 3"-N-5929]
+  J-11 -- V-739   [line 3"-N-5929]
+  V-739 -- J-12   [line 3"-N-5929]
+  J-12 -- H-704   [line 3"-N-5929]

@@ -1,0 +1,168 @@
+{
+ "plant": "st-easy-0",
+ "level": "L2",
+ "target": "F-704",
+ "nodes": {
+  "F-704": {
+   "category": "target",
+   "kind": "filter",
+   "role": "",
+   "state": "open"
+  },
+  "V-721": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-1": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "J-1": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-723": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-2": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "V-726": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-727": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "open"
+  },
+  "K-702": {
+   "category": "source",
+   "kind": "compressor",
+   "role": "",
+   "state": "open"
+  },
+  "J-2": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-730": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "vent",
+   "state": "closed"
+  },
+  "VENT-3": {
+   "category": "terminal",
+   "kind": "vent",
+   "role": "",
+   "state": "open"
+  },
+  "V-733": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-736": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "H-705": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  }
+ },
+ "edges": [
+  [
+   "F-704",
+   "V-721"
+  ],
+  [
+   "V-721",
+   "DRAIN-1"
+  ],
+  [
+   "F-704",
+   "J-1"
+  ],
+  [
+   "J-1",
+   "V-723"
+  ],
+  [
+   "V-723",
+   "DRAIN-2"
+  ],
+  [
+   "J-1",
+   "V-726"
+  ],
+  [
+   "V-726",
+   "V-727"
+  ],
+  [
+   "V-727",
+   "K-702"
+  ],
+  [
+   "F-704",
+   "J-2"
+  ],
+  [
+   "J-2",
+   "V-730"
+  ],
+  [
+   "V-730",
+   "VENT-3"
+  ],
+  [
+   "J-2",
+   "V-733"
+  ],
+  [
+   "V-733",
+   "V-736"
+  ],
+  [
+   "V-736",
+   "H-705"
+  ]
+ ],
+ "answer_field": "sources",
+ "expected": {
+  "sources": [
+   "H-705",
+   "K-702"
+  ]
+ },
+ "oracle": {
+  "sources": [
+   "H-705",
+   "K-702"
+  ]
+ }
+}

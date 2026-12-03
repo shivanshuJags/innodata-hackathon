@@ -1,0 +1,34 @@
+PLANT st-easy-26  (target equipment: E-417)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  E-417: target exchanger
+  H-406: source header, FROM SULFURIC ACID HDR
+  K-408: source compressor, CRUDE OIL
+  V-406: valve gate, drawn closed
+  V-409: valve gate, drawn open
+  V-411: valve gate, drawn closed
+  V-413: valve ball, drawn closed
+  V-415: valve globe, drawn open
+  V-416: valve gate, drawn closed
+  V-417: valve gate, drawn open
+  V-418: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-417 -- V-406
+  V-406 -- DRAIN-1
+  E-417 -- V-409   [line 4"-PC-4991]
+  V-409 -- V-411   [line 4"-PC-4991]
+  V-411 -- J-1   [line 4"-PC-4991]
+  J-1 -- V-413
+  V-413 -- VENT-2
+  J-1 -- V-415   [line 4"-PC-4991]
+  V-415 -- K-408   [line 4"-PC-4991]
+  E-417 -- V-416   [line 3"-SA-7296]
+  V-416 -- V-417   [line 3"-SA-7296]
+  V-417 -- J-2   [line 3"-SA-7296]
+  J-2 -- V-418
+  V-418 -- VENT-3
+  J-2 -- H-406   [line 3"-SA-7296]

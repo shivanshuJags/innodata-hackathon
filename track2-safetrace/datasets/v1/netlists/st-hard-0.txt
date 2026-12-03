@@ -1,0 +1,69 @@
+PLANT st-hard-0  (target equipment: F-704)
+
+EQUIPMENT AND VALVES:
+  CK-717: valve check
+  CK-718: valve check
+  CK-721: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-704: target filter
+  FV-702: valve control
+  K-709: source compressor, CAUSTIC 25%
+  K-710: source compressor, LP STEAM
+  K-713: source compressor, NITROGEN
+  V-721: valve ball, drawn closed
+  V-724: valve gate, drawn open
+  V-727: valve globe, drawn open
+  V-730: valve globe, drawn open
+  V-732: valve globe, drawn open
+  V-735: valve gate, drawn closed
+  V-736: valve gate, drawn open
+  V-738: valve gate, drawn open
+  V-740: valve gate, drawn closed
+  V-741: valve gate, drawn closed
+  V-743: valve ball, drawn open
+  V-744: valve gate, drawn closed
+  V-745: valve gate, drawn open
+  V-748: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-704 -- V-721
+  V-721 -- DRAIN-1
+  F-704 -- J-1   [line 2"-LS-6409]
+  J-1 -- V-724   [line 2"-LS-6409]
+  V-724 -- FV-702   [line 2"-LS-6409]
+  FV-702 -- V-727   [line 2"-LS-6409]
+  V-727 -- J-2   [line 2"-LS-6409]
+  J-1 -- V-730   [line 2"-LS-6409]
+  V-730 -- J-2   [line 2"-LS-6409]
+  J-2 -- V-732   [line 2"-LS-6409]
+  V-732 -- J-3   [line 2"-LS-6409]
+  J-3 -- V-735
+  V-735 -- VENT-2
+  J-3 -- V-736   [line 2"-LS-6409]
+  V-736 -- J-4   [line 2"-LS-6409]
+  J-4 -- V-738   [line 3"-CS-9896]
+  V-738 -- K-709   [line 3"-CS-9896]
+  J-4 -- J-5   [line 2"-LS-6409]
+  J-5 -- CK-717   [line 2"-LS-6409]
+  CK-717 -- J-6   [line 2"-LS-6409]
+  J-5 -- V-740   [line 2"-LS-6409]
+  V-740 -- J-6   [line 2"-LS-6409]
+  J-6 -- K-710   [line 2"-LS-6409]
+  F-704 -- J-7   [line 4"-N-9852]
+  J-7 -- V-741
+  V-741 -- DRAIN-3
+  J-7 -- V-743   [line 4"-N-9852]
+  V-743 -- J-8   [line 4"-N-9852]
+  J-8 -- CK-718   [line 4"-N-9852]
+  CK-718 -- J-9   [line 4"-N-9852]
+  J-8 -- V-744   [line 4"-N-9852]
+  V-744 -- J-9   [line 4"-N-9852]
+  J-9 -- V-745   [line 4"-N-9852]
+  V-745 -- J-10   [line 4"-N-9852]
+  J-10 -- CK-721   [line 4"-N-9852]
+  CK-721 -- J-11   [line 4"-N-9852]
+  J-10 -- V-748   [line 4"-N-9852]
+  V-748 -- J-11   [line 4"-N-9852]
+  J-11 -- K-713   [line 4"-N-9852]

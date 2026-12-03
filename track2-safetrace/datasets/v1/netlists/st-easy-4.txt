@@ -1,0 +1,34 @@
+PLANT st-easy-4  (target equipment: E-507)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-507: target exchanger
+  H-522: source header, FROM AMMONIA HDR
+  H-525: source header, FROM SULFURIC ACID HDR
+  V-506: valve gate, drawn closed
+  V-509: valve ball, drawn closed
+  V-510: valve gate, drawn open
+  V-512: valve gate, drawn closed
+  V-513: valve ball, drawn open
+  V-514: valve gate, drawn open
+  V-515: valve gate, drawn open
+  V-517: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-507 -- V-506
+  V-506 -- DRAIN-1
+  E-507 -- V-509   [line 4"-AM-4169]
+  V-509 -- V-510   [line 4"-AM-4169]
+  V-510 -- J-1   [line 4"-AM-4169]
+  J-1 -- V-512
+  V-512 -- DRAIN-2
+  J-1 -- V-513   [line 4"-AM-4169]
+  V-513 -- H-522   [line 4"-AM-4169]
+  E-507 -- V-514   [line 8"-SA-4196]
+  V-514 -- V-515   [line 8"-SA-4196]
+  V-515 -- J-2   [line 8"-SA-4196]
+  J-2 -- V-517
+  V-517 -- DRAIN-3
+  J-2 -- H-525   [line 8"-SA-4196]

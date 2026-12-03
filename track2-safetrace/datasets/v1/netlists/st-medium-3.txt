@@ -1,0 +1,50 @@
+PLANT st-medium-3  (target equipment: E-907)
+
+EQUIPMENT AND VALVES:
+  CK-916: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  E-907: target exchanger
+  FV-921: valve control
+  H-923: source header, FROM SULFURIC ACID HDR
+  T-907: source tank, NITROGEN
+  T-909: source tank, FUEL GAS
+  V-906: valve ball, drawn closed
+  V-908: valve globe, drawn open
+  V-909: valve globe, drawn open
+  V-910: valve ball, drawn closed
+  V-913: valve globe, drawn open
+  V-916: valve ball, drawn open
+  V-918: valve gate, drawn open
+  V-919: valve globe, drawn closed
+  V-920: valve ball, drawn closed
+  V-921: valve globe, drawn closed
+  V-923: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-907 -- V-906
+  V-906 -- DRAIN-1
+  E-907 -- V-908   [line 2"-SA-3611]
+  V-908 -- V-909   [line 2"-SA-3611]
+  V-909 -- J-1   [line 2"-SA-3611]
+  J-1 -- V-910
+  V-910 -- VENT-2
+  J-1 -- J-2   [line 2"-SA-3611]
+  J-2 -- V-913   [line 3"-N-5226]
+  V-913 -- CK-916   [line 3"-N-5226]
+  CK-916 -- T-907   [line 3"-N-5226]
+  J-2 -- J-3   [line 2"-SA-3611]
+  J-3 -- V-916   [line 2"-SA-3611]
+  V-916 -- FV-921   [line 2"-SA-3611]
+  FV-921 -- V-918   [line 2"-SA-3611]
+  V-918 -- J-4   [line 2"-SA-3611]
+  J-3 -- V-919   [line 2"-SA-3611]
+  V-919 -- J-4   [line 2"-SA-3611]
+  J-4 -- H-923   [line 2"-SA-3611]
+  E-907 -- J-5   [line 4"-FG-9876]
+  J-5 -- V-920
+  V-920 -- VENT-3
+  J-5 -- V-921   [line 4"-FG-9876]
+  V-921 -- V-923   [line 4"-FG-9876]
+  V-923 -- T-909   [line 4"-FG-9876]

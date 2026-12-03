@@ -1,0 +1,84 @@
+{
+ "task": "click-option-help-groups",
+ "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+ "validated_at": "2026-12-01T16:02:30+00:00",
+ "lists": {
+  "fail_to_pass": 13,
+  "pass_to_pass": 2410,
+  "seconds": 10.1
+ },
+ "harbor": {
+  "nop": {
+   "agent": "nop",
+   "reward": 0.0,
+   "exit_code": 0,
+   "seconds": 40.1,
+   "feature_passed": 0,
+   "regression_failures": 0,
+   "log_tail": ""
+  },
+  "oracle": {
+   "agent": "oracle",
+   "reward": 1.0,
+   "exit_code": 0,
+   "seconds": 41.6,
+   "feature_passed": 13,
+   "regression_failures": 0,
+   "log_tail": ""
+  }
+ },
+ "mutation": {
+  "results": [
+   {
+    "name": "ignore-help-group-ordering",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.7692307692307693,
+    "feature_passed": 10,
+    "feature_total": 13,
+    "regression_failures": 0
+   },
+   {
+    "name": "default-help-group-heading-wrong",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.0,
+    "feature_passed": 9,
+    "feature_total": 13,
+    "regression_failures": 9
+   },
+   {
+    "name": "help-group-attribute-not-saved",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.23076923076923078,
+    "feature_passed": 3,
+    "feature_total": 13,
+    "regression_failures": 0
+   },
+   {
+    "name": "format-options-combines-all-groups",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.38461538461538464,
+    "feature_passed": 5,
+    "feature_total": 13,
+    "regression_failures": 0
+   },
+   {
+    "name": "auto_drop:src/click/core.py",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.0,
+    "feature_passed": 0,
+    "feature_total": 13,
+    "regression_failures": 0
+   }
+  ],
+  "killed": 5,
+  "total": 5,
+  "seconds": 25.6
+ },
+ "problems": [],
+ "passed": true
+}

@@ -1,0 +1,34 @@
+PLANT st-easy-14  (target equipment: P-910)
+
+EQUIPMENT AND VALVES:
+  CK-909: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  H-905: source header, FROM SULFURIC ACID HDR
+  K-913: source compressor, LP STEAM
+  P-910: target pump
+  V-911: valve ball, drawn closed
+  V-912: valve gate, drawn closed
+  V-914: valve globe, drawn open
+  V-917: valve globe, drawn open
+  V-920: valve gate, drawn closed
+  V-921: valve ball, drawn open
+  V-922: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-910 -- V-911
+  V-911 -- DRAIN-1
+  P-910 -- J-1   [line 3"-LS-1173]
+  J-1 -- V-912
+  V-912 -- VENT-2
+  J-1 -- V-914   [line 3"-LS-1173]
+  V-914 -- V-917   [line 3"-LS-1173]
+  V-917 -- V-920   [line 3"-LS-1173]
+  V-920 -- K-913   [line 3"-LS-1173]
+  P-910 -- CK-909   [line 6"-SA-9417]
+  CK-909 -- V-921   [line 6"-SA-9417]
+  V-921 -- J-2   [line 6"-SA-9417]
+  J-2 -- V-922
+  V-922 -- VENT-3
+  J-2 -- H-905   [line 6"-SA-9417]

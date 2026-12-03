@@ -1,0 +1,79 @@
+PLANT st-hard-7  (target equipment: D-316)
+
+EQUIPMENT AND VALVES:
+  CK-313: valve check
+  D-316: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-317: valve control
+  FV-320: valve control
+  H-313: source header, FROM FUEL GAS HDR
+  H-315: source header, FROM LP STEAM HDR
+  K-306: source compressor, INSTRUMENT AIR
+  T-306: source tank, NITROGEN
+  V-306: valve gate, drawn closed
+  V-309: valve gate, drawn closed
+  V-310: valve gate, drawn open
+  V-312: valve gate, drawn closed
+  V-315: valve gate, drawn closed
+  V-318: valve gate, drawn open
+  V-320: valve globe, drawn closed
+  V-323: valve globe, drawn open
+  V-324: valve ball, drawn open
+  V-327: valve globe, drawn open
+  V-328: valve ball, drawn closed
+  V-331: valve ball, drawn open
+  V-332: valve globe, drawn open
+  V-334: valve ball, drawn open
+  V-335: valve gate, drawn open
+  V-338: valve ball, drawn open
+  V-341: valve globe, drawn closed
+  V-344: valve ball, drawn open
+  V-346: valve gate, drawn closed
+  V-347: valve ball, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-316 -- V-306
+  V-306 -- DRAIN-1
+  D-316 -- V-309   [line 2"-N-4657]
+  V-309 -- J-1   [line 2"-N-4657]
+  J-1 -- CK-313   [line 2"-N-4657]
+  CK-313 -- J-2   [line 2"-N-4657]
+  J-1 -- V-310   [line 2"-N-4657]
+  V-310 -- J-2   [line 2"-N-4657]
+  J-2 -- V-312   [line 2"-N-4657]
+  V-312 -- J-3   [line 2"-N-4657]
+  J-3 -- V-315
+  V-315 -- DRAIN-2
+  J-3 -- V-318   [line 2"-N-4657]
+  V-318 -- V-320   [line 2"-N-4657]
+  V-320 -- J-4   [line 2"-N-4657]
+  J-4 -- V-323   [line 2"-N-4657]
+  V-323 -- FV-317   [line 2"-N-4657]
+  FV-317 -- V-324   [line 2"-N-4657]
+  V-324 -- J-5   [line 2"-N-4657]
+  J-4 -- V-327   [line 2"-N-4657]
+  V-327 -- J-5   [line 2"-N-4657]
+  J-5 -- T-306   [line 2"-N-4657]
+  D-316 -- J-6   [line 8"-LS-9111]
+  J-6 -- V-328
+  V-328 -- DRAIN-3
+  J-6 -- J-7   [line 8"-LS-9111]
+  J-7 -- V-331   [line 8"-IA-6140]
+  V-331 -- V-332   [line 8"-IA-6140]
+  V-332 -- K-306   [line 8"-IA-6140]
+  J-7 -- V-334   [line 8"-LS-9111]
+  V-334 -- J-8   [line 8"-LS-9111]
+  J-8 -- V-335   [line 8"-LS-9111]
+  V-335 -- FV-320   [line 8"-LS-9111]
+  FV-320 -- V-338   [line 8"-LS-9111]
+  V-338 -- J-9   [line 8"-LS-9111]
+  J-8 -- V-341   [line 8"-LS-9111]
+  V-341 -- J-9   [line 8"-LS-9111]
+  J-9 -- V-344   [line 8"-LS-9111]
+  V-344 -- J-10   [line 8"-LS-9111]
+  J-10 -- V-346   [line 6"-FG-6823]
+  V-346 -- V-347   [line 6"-FG-6823]
+  V-347 -- H-313   [line 6"-FG-6823]
+  J-10 -- H-315   [line 8"-LS-9111]

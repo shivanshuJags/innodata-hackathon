@@ -1,0 +1,22 @@
+{
+ "reward": 0.0,
+ "feature_passed": 0,
+ "feature_total": 12,
+ "regression_failures": 0,
+ "regression_total": 2410,
+ "failed_feature_tests": [
+  "tests/test_task_group_fallback_command.py::test_fallback_command_by_name",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_chain_mode",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_instance",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_invoked_subcommand",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_known_subcommand_preferred",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_missing_string_raises_runtime_error",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_nested_group",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_none_raises_no_such_command",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_retains_args",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_unregistered_instance",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_with_options",
+  "tests/test_task_group_fallback_command.py::test_fallback_command_with_token_normalize_func"
+ ],
+ "failed_regression_tests": []
+}

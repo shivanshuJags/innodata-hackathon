@@ -1,0 +1,54 @@
+PLANT st-medium-45  (target equipment: D-718)
+
+EQUIPMENT AND VALVES:
+  CK-711: valve check
+  D-718: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-715: valve control
+  H-722: source header, FROM SOUR WATER HDR
+  H-723: source header, FROM NITROGEN HDR
+  T-704: source tank, SULFURIC ACID
+  V-712: valve gate, drawn closed
+  V-713: valve ball, drawn open
+  V-715: valve gate, drawn open
+  V-717: valve globe, drawn closed
+  V-720: valve ball, drawn open
+  V-722: valve gate, drawn closed
+  V-724: valve gate, drawn open
+  V-725: valve gate, drawn closed
+  V-727: valve ball, drawn open
+  V-728: valve gate, drawn open
+  V-730: valve gate, drawn open
+  V-732: valve globe, drawn open
+  V-734: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-718 -- V-712
+  V-712 -- DRAIN-1
+  D-718 -- J-1   [line 2"-SW-7686]
+  J-1 -- V-713   [line 2"-SW-7686]
+  V-713 -- FV-715   [line 2"-SW-7686]
+  FV-715 -- V-715   [line 2"-SW-7686]
+  V-715 -- J-2   [line 2"-SW-7686]
+  J-1 -- V-717   [line 2"-SW-7686]
+  V-717 -- J-2   [line 2"-SW-7686]
+  J-2 -- V-720   [line 2"-SW-7686]
+  V-720 -- J-3   [line 2"-SW-7686]
+  J-3 -- V-722
+  V-722 -- VENT-2
+  J-3 -- V-724   [line 2"-SW-7686]
+  V-724 -- V-725   [line 2"-SW-7686]
+  V-725 -- H-722   [line 2"-SW-7686]
+  D-718 -- V-727   [line 3"-N-7791]
+  V-727 -- V-728   [line 3"-N-7791]
+  V-728 -- V-730   [line 3"-N-7791]
+  V-730 -- J-4   [line 3"-N-7791]
+  J-4 -- V-732   [line 8"-SA-6935]
+  V-732 -- CK-711   [line 8"-SA-6935]
+  CK-711 -- T-704   [line 8"-SA-6935]
+  J-4 -- J-5   [line 3"-N-7791]
+  J-5 -- V-734
+  V-734 -- DRAIN-3
+  J-5 -- H-723   [line 3"-N-7791]

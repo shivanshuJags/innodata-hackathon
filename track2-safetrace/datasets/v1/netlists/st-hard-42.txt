@@ -1,0 +1,77 @@
+PLANT st-hard-42  (target equipment: P-110)
+
+EQUIPMENT AND VALVES:
+  CK-103: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-118: valve control
+  FV-119: valve control
+  FV-121: valve control
+  H-113: source header, FROM HYDROGEN HDR
+  H-114: source header, FROM SOUR WATER HDR
+  K-116: source compressor, CRUDE OIL
+  P-110: target pump
+  T-114: source tank, NITROGEN
+  V-110: valve ball, drawn closed
+  V-113: valve gate, drawn open
+  V-115: valve gate, drawn open
+  V-117: valve globe, drawn closed
+  V-120: valve ball, drawn open
+  V-121: valve gate, drawn closed
+  V-123: valve gate, drawn closed
+  V-124: valve gate, drawn open
+  V-126: valve globe, drawn open
+  V-128: valve globe, drawn closed
+  V-130: valve gate, drawn open
+  V-131: valve ball, drawn open
+  V-134: valve globe, drawn closed
+  V-135: valve ball, drawn open
+  V-137: valve ball, drawn closed
+  V-140: valve ball, drawn closed
+  V-141: valve gate, drawn open
+  V-144: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-110 -- V-110
+  V-110 -- DRAIN-1
+  P-110 -- J-1   [line 6"-N-6574]
+  J-1 -- V-113   [line 6"-N-6574]
+  V-113 -- FV-118   [line 6"-N-6574]
+  FV-118 -- V-115   [line 6"-N-6574]
+  V-115 -- J-2   [line 6"-N-6574]
+  J-1 -- V-117   [line 6"-N-6574]
+  V-117 -- J-2   [line 6"-N-6574]
+  J-2 -- V-120   [line 6"-N-6574]
+  V-120 -- V-121   [line 6"-N-6574]
+  V-121 -- J-3   [line 6"-N-6574]
+  J-3 -- V-123
+  V-123 -- DRAIN-2
+  J-3 -- J-4   [line 6"-N-6574]
+  J-4 -- V-124   [line 6"-N-6574]
+  V-124 -- FV-119   [line 6"-N-6574]
+  FV-119 -- V-126   [line 6"-N-6574]
+  V-126 -- J-5   [line 6"-N-6574]
+  J-4 -- V-128   [line 6"-N-6574]
+  V-128 -- J-5   [line 6"-N-6574]
+  J-5 -- T-114   [line 6"-N-6574]
+  P-110 -- CK-103   [line 4"-SW-2169]
+  CK-103 -- J-6   [line 4"-SW-2169]
+  J-6 -- V-130   [line 4"-SW-2169]
+  V-130 -- FV-121   [line 4"-SW-2169]
+  FV-121 -- V-131   [line 4"-SW-2169]
+  V-131 -- J-7   [line 4"-SW-2169]
+  J-6 -- V-134   [line 4"-SW-2169]
+  V-134 -- J-7   [line 4"-SW-2169]
+  J-7 -- V-135   [line 4"-SW-2169]
+  V-135 -- J-8   [line 4"-SW-2169]
+  J-8 -- V-137
+  V-137 -- DRAIN-3
+  J-8 -- J-9   [line 4"-SW-2169]
+  J-9 -- V-140   [line 4"-PC-3287]
+  V-140 -- K-116   [line 4"-PC-3287]
+  J-9 -- J-10   [line 4"-SW-2169]
+  J-10 -- V-141   [line 3"-H-9348]
+  V-141 -- V-144   [line 3"-H-9348]
+  V-144 -- H-113   [line 3"-H-9348]
+  J-10 -- H-114   [line 4"-SW-2169]

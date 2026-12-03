@@ -1,0 +1,59 @@
+PLANT st-medium-38  (target equipment: F-705)
+
+EQUIPMENT AND VALVES:
+  CK-707: valve check
+  CK-709: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-705: target filter
+  FV-722: valve control
+  H-708: source header, FROM SULFURIC ACID HDR
+  H-711: source header, FROM HP STEAM HDR
+  T-710: source tank, NITROGEN
+  V-721: valve ball, drawn closed
+  V-724: valve gate, drawn closed
+  V-726: valve gate, drawn closed
+  V-728: valve gate, drawn open
+  V-730: valve globe, drawn open
+  V-733: valve ball, drawn closed
+  V-734: valve gate, drawn open
+  V-737: valve ball, drawn closed
+  V-738: valve gate, drawn open
+  V-740: valve gate, drawn open
+  V-743: valve gate, drawn open
+  V-744: valve ball, drawn open
+  V-747: valve globe, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-705 -- V-721
+  V-721 -- DRAIN-1
+  F-705 -- V-724   [line 3"-SA-8153]
+  V-724 -- J-1   [line 3"-SA-8153]
+  J-1 -- CK-707   [line 3"-SA-8153]
+  CK-707 -- J-2   [line 3"-SA-8153]
+  J-1 -- V-726   [line 3"-SA-8153]
+  V-726 -- J-2   [line 3"-SA-8153]
+  J-2 -- V-728   [line 3"-SA-8153]
+  V-728 -- V-730   [line 3"-SA-8153]
+  V-730 -- J-3   [line 3"-SA-8153]
+  J-3 -- V-733
+  V-733 -- VENT-2
+  J-3 -- H-708   [line 3"-SA-8153]
+  F-705 -- V-734   [line 3"-HS-7108]
+  V-734 -- J-4   [line 3"-HS-7108]
+  J-4 -- V-737
+  V-737 -- DRAIN-3
+  J-4 -- J-5   [line 3"-HS-7108]
+  J-5 -- V-738   [line 3"-N-8236]
+  V-738 -- CK-709   [line 3"-N-8236]
+  CK-709 -- T-710   [line 3"-N-8236]
+  J-5 -- V-740   [line 3"-HS-7108]
+  V-740 -- J-6   [line 3"-HS-7108]
+  J-6 -- V-743   [line 3"-HS-7108]
+  V-743 -- FV-722   [line 3"-HS-7108]
+  FV-722 -- V-744   [line 3"-HS-7108]
+  V-744 -- J-7   [line 3"-HS-7108]
+  J-6 -- V-747   [line 3"-HS-7108]
+  V-747 -- J-7   [line 3"-HS-7108]
+  J-7 -- H-711   [line 3"-HS-7108]

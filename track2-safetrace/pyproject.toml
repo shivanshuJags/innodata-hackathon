@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safetrace"
+version = "0.1.0"
+description = "SafeTrace: a verifiable P&ID lockout/tagout isolation benchmark for vision-language models"
+requires-python = ">=3.11"
+dependencies = ["Pillow>=10.1", "numpy>=1.26"]
+
+[project.scripts]
+safetrace = "safetrace.cli:main"
+
+[tool.setuptools]
+packages = ["safetrace"]

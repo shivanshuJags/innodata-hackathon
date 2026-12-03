@@ -1,0 +1,385 @@
+{
+ "id": "st-easy-28",
+ "seed": 28,
+ "difficulty": "easy",
+ "target": "P-321",
+ "nodes": [
+  {
+   "id": "P-321",
+   "category": "target",
+   "kind": "pump",
+   "col": 0,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-315",
+   "category": "valve",
+   "kind": "gate",
+   "col": 0,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-1",
+   "category": "terminal",
+   "kind": "drain",
+   "col": 0,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "V-316",
+   "category": "valve",
+   "kind": "globe",
+   "col": -1,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-319",
+   "category": "valve",
+   "kind": "ball",
+   "col": -2,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-1",
+   "category": "junction",
+   "kind": "tee",
+   "col": -3,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-320",
+   "category": "valve",
+   "kind": "ball",
+   "col": -3,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-2",
+   "category": "terminal",
+   "kind": "drain",
+   "col": -3,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "V-323",
+   "category": "valve",
+   "kind": "ball",
+   "col": -4,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "T-321",
+   "category": "source",
+   "kind": "tank",
+   "col": -5,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "CRUDE OIL",
+   "orient": "h"
+  },
+  {
+   "id": "V-324",
+   "category": "valve",
+   "kind": "ball",
+   "col": 1,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-2",
+   "category": "junction",
+   "kind": "tee",
+   "col": 2,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-326",
+   "category": "valve",
+   "kind": "ball",
+   "col": 2,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-3",
+   "category": "terminal",
+   "kind": "drain",
+   "col": 2,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "H-320",
+   "category": "source",
+   "kind": "header",
+   "col": 3,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "FROM INSTRUMENT AIR HDR",
+   "orient": "h"
+  }
+ ],
+ "edges": [
+  {
+   "a": "P-321",
+   "b": "V-315",
+   "line": "",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-315",
+   "b": "DRAIN-1",
+   "line": "",
+   "route": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "P-321",
+   "b": "V-316",
+   "line": "4\"-PC-3120",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-316",
+   "b": "V-319",
+   "line": "4\"-PC-3120",
+   "route": [
+    [
+     -1,
+     0
+    ],
+    [
+     -2,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-319",
+   "b": "J-1",
+   "line": "4\"-PC-3120",
+   "route": [
+    [
+     -2,
+     0
+    ],
+    [
+     -3,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-1",
+   "b": "V-320",
+   "line": "",
+   "route": [
+    [
+     -3,
+     0
+    ],
+    [
+     -3,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-320",
+   "b": "DRAIN-2",
+   "line": "",
+   "route": [
+    [
+     -3,
+     1
+    ],
+    [
+     -3,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "J-1",
+   "b": "V-323",
+   "line": "4\"-PC-3120",
+   "route": [
+    [
+     -3,
+     0
+    ],
+    [
+     -4,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-323",
+   "b": "T-321",
+   "line": "4\"-PC-3120",
+   "route": [
+    [
+     -4,
+     0
+    ],
+    [
+     -5,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "P-321",
+   "b": "V-324",
+   "line": "3\"-IA-7031",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-324",
+   "b": "J-2",
+   "line": "3\"-IA-7031",
+   "route": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-2",
+   "b": "V-326",
+   "line": "",
+   "route": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-326",
+   "b": "DRAIN-3",
+   "line": "",
+   "route": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "J-2",
+   "b": "H-320",
+   "line": "3\"-IA-7031",
+   "route": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  }
+ ]
+}

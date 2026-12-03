@@ -1,0 +1,54 @@
+PLANT st-medium-43  (target equipment: P-507)
+
+EQUIPMENT AND VALVES:
+  CK-513: valve check
+  CK-515: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-506: valve control
+  H-510: source header, FROM SOUR WATER HDR
+  H-511: source header, FROM SULFURIC ACID HDR
+  H-512: source header, FROM AMMONIA HDR
+  P-507: target pump
+  V-503: valve gate, drawn closed
+  V-506: valve gate, drawn open
+  V-507: valve gate, drawn closed
+  V-508: valve gate, drawn open
+  V-509: valve globe, drawn open
+  V-510: valve gate, drawn closed
+  V-512: valve gate, drawn open
+  V-515: valve gate, drawn open
+  V-518: valve gate, drawn open
+  V-519: valve globe, drawn open
+  V-521: valve ball, drawn closed
+  V-522: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-507 -- V-503
+  V-503 -- DRAIN-1
+  P-507 -- V-506   [line 2"-SA-3631]
+  V-506 -- V-507   [line 2"-SA-3631]
+  V-507 -- J-1   [line 2"-SA-3631]
+  J-1 -- V-508   [line 8"-SW-2688]
+  V-508 -- CK-513   [line 8"-SW-2688]
+  CK-513 -- H-510   [line 8"-SW-2688]
+  J-1 -- V-509   [line 2"-SA-3631]
+  V-509 -- J-2   [line 2"-SA-3631]
+  J-2 -- V-510
+  V-510 -- DRAIN-2
+  J-2 -- H-511   [line 2"-SA-3631]
+  P-507 -- CK-515   [line 4"-AM-4047]
+  CK-515 -- V-512   [line 4"-AM-4047]
+  V-512 -- J-3   [line 4"-AM-4047]
+  J-3 -- V-515   [line 4"-AM-4047]
+  V-515 -- FV-506   [line 4"-AM-4047]
+  FV-506 -- V-518   [line 4"-AM-4047]
+  V-518 -- J-4   [line 4"-AM-4047]
+  J-3 -- V-519   [line 4"-AM-4047]
+  V-519 -- J-4   [line 4"-AM-4047]
+  J-4 -- J-5   [line 4"-AM-4047]
+  J-5 -- V-521
+  V-521 -- DRAIN-3
+  J-5 -- V-522   [line 4"-AM-4047]
+  V-522 -- H-512   [line 4"-AM-4047]

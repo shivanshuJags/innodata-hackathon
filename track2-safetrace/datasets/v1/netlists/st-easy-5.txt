@@ -1,0 +1,39 @@
+PLANT st-easy-5  (target equipment: D-618)
+
+EQUIPMENT AND VALVES:
+  D-618: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-613: source header, FROM FUEL GAS HDR
+  K-609: source compressor, CRUDE OIL
+  T-614: source tank, HYDROGEN
+  V-609: valve gate, drawn closed
+  V-610: valve gate, drawn closed
+  V-611: valve gate, drawn open
+  V-614: valve gate, drawn open
+  V-615: valve gate, drawn closed
+  V-616: valve ball, drawn open
+  V-617: valve ball, drawn open
+  V-619: valve ball, drawn closed
+  V-621: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-618 -- V-609
+  V-609 -- DRAIN-1
+  D-618 -- V-610   [line 3"-PC-2178]
+  V-610 -- V-611   [line 3"-PC-2178]
+  V-611 -- V-614   [line 3"-PC-2178]
+  V-614 -- J-1   [line 3"-PC-2178]
+  J-1 -- V-615
+  V-615 -- DRAIN-2
+  J-1 -- K-609   [line 3"-PC-2178]
+  D-618 -- J-2   [line 2"-H-6917]
+  J-2 -- V-616   [line 8"-FG-1055]
+  V-616 -- H-613   [line 8"-FG-1055]
+  J-2 -- V-617   [line 2"-H-6917]
+  V-617 -- J-3   [line 2"-H-6917]
+  J-3 -- V-619
+  V-619 -- DRAIN-3
+  J-3 -- V-621   [line 2"-H-6917]
+  V-621 -- T-614   [line 2"-H-6917]

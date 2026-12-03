@@ -1,0 +1,73 @@
+PLANT st-hard-34  (target equipment: D-109)
+
+EQUIPMENT AND VALVES:
+  CK-107: valve check
+  CK-108: valve check
+  CK-111: valve check
+  D-109: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-119: valve control
+  H-106: source header, FROM LP STEAM HDR
+  K-120: source compressor, NITROGEN
+  T-116: source tank, HYDROGEN
+  V-108: valve gate, drawn closed
+  V-111: valve ball, drawn closed
+  V-114: valve gate, drawn open
+  V-115: valve gate, drawn closed
+  V-117: valve ball, drawn open
+  V-118: valve ball, drawn closed
+  V-120: valve gate, drawn closed
+  V-122: valve gate, drawn closed
+  V-123: valve globe, drawn open
+  V-125: valve gate, drawn open
+  V-126: valve gate, drawn open
+  V-128: valve ball, drawn closed
+  V-129: valve ball, drawn open
+  V-132: valve ball, drawn open
+  V-134: valve gate, drawn open
+  V-136: valve globe, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-109 -- V-108
+  V-108 -- DRAIN-1
+  D-109 -- J-1   [line 4"-LS-1978]
+  J-1 -- V-111
+  V-111 -- DRAIN-2
+  J-1 -- V-114   [line 4"-LS-1978]
+  V-114 -- J-2   [line 4"-LS-1978]
+  J-2 -- CK-107   [line 4"-LS-1978]
+  CK-107 -- J-3   [line 4"-LS-1978]
+  J-2 -- V-115   [line 4"-LS-1978]
+  V-115 -- J-3   [line 4"-LS-1978]
+  J-3 -- V-117   [line 4"-LS-1978]
+  V-117 -- V-118   [line 4"-LS-1978]
+  V-118 -- J-4   [line 4"-LS-1978]
+  J-4 -- CK-108   [line 4"-LS-1978]
+  CK-108 -- J-5   [line 4"-LS-1978]
+  J-4 -- V-120   [line 4"-LS-1978]
+  V-120 -- J-5   [line 4"-LS-1978]
+  J-5 -- H-106   [line 4"-LS-1978]
+  D-109 -- J-6   [line 6"-N-7882]
+  J-6 -- CK-111   [line 6"-N-7882]
+  CK-111 -- J-7   [line 6"-N-7882]
+  J-6 -- V-122   [line 6"-N-7882]
+  V-122 -- J-7   [line 6"-N-7882]
+  J-7 -- J-8   [line 6"-N-7882]
+  J-8 -- V-123   [line 8"-H-6802]
+  V-123 -- V-125   [line 8"-H-6802]
+  V-125 -- T-116   [line 8"-H-6802]
+  J-8 -- V-126   [line 6"-N-7882]
+  V-126 -- J-9   [line 6"-N-7882]
+  J-9 -- V-128
+  V-128 -- DRAIN-3
+  J-9 -- V-129   [line 6"-N-7882]
+  V-129 -- J-10   [line 6"-N-7882]
+  J-10 -- V-132   [line 6"-N-7882]
+  V-132 -- FV-119   [line 6"-N-7882]
+  FV-119 -- V-134   [line 6"-N-7882]
+  V-134 -- J-11   [line 6"-N-7882]
+  J-10 -- V-136   [line 6"-N-7882]
+  V-136 -- J-11   [line 6"-N-7882]
+  J-11 -- K-120   [line 6"-N-7882]

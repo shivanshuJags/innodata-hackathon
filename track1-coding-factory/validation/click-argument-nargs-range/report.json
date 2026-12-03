@@ -1,0 +1,84 @@
+{
+ "task": "click-argument-nargs-range",
+ "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+ "validated_at": "2026-12-01T15:55:47+00:00",
+ "lists": {
+  "fail_to_pass": 13,
+  "pass_to_pass": 2410,
+  "seconds": 10.5
+ },
+ "harbor": {
+  "nop": {
+   "agent": "nop",
+   "reward": 0.0,
+   "exit_code": 0,
+   "seconds": 80.0,
+   "feature_passed": 0,
+   "regression_failures": 0,
+   "log_tail": ""
+  },
+  "oracle": {
+   "agent": "oracle",
+   "reward": 1.0,
+   "exit_code": 0,
+   "seconds": 41.9,
+   "feature_passed": 13,
+   "regression_failures": 0,
+   "log_tail": ""
+  }
+ },
+ "mutation": {
+  "results": [
+   {
+    "name": "min_args_boundary_off_by_one",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.8461538461538461,
+    "feature_passed": 11,
+    "feature_total": 13,
+    "regression_failures": 0
+   },
+   {
+    "name": "max_args_boundary_off_by_one",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.9230769230769231,
+    "feature_passed": 12,
+    "feature_total": 13,
+    "regression_failures": 0
+   },
+   {
+    "name": "skip_init_nargs_validation",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.7692307692307693,
+    "feature_passed": 10,
+    "feature_total": 13,
+    "regression_failures": 0
+   },
+   {
+    "name": "min_args_error_message_typo",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.7692307692307693,
+    "feature_passed": 10,
+    "feature_total": 13,
+    "regression_failures": 0
+   },
+   {
+    "name": "auto_drop:src/click/core.py",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.0,
+    "feature_passed": 0,
+    "feature_total": 13,
+    "regression_failures": 0
+   }
+  ],
+  "killed": 5,
+  "total": 5,
+  "seconds": 25.7
+ },
+ "problems": [],
+ "passed": true
+}

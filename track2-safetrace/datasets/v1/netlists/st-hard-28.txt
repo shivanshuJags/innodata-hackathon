@@ -1,0 +1,66 @@
+PLANT st-hard-28  (target equipment: P-321)
+
+EQUIPMENT AND VALVES:
+  CK-320: valve check
+  CK-323: valve check
+  CK-324: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-315: valve control
+  H-312: source header, FROM CAUSTIC 25% HDR
+  K-320: source compressor, CRUDE OIL
+  P-321: target pump
+  T-317: source tank, INSTRUMENT AIR
+  V-315: valve gate, drawn closed
+  V-318: valve gate, drawn open
+  V-320: valve gate, drawn open
+  V-322: valve globe, drawn closed
+  V-324: valve globe, drawn open
+  V-326: valve ball, drawn closed
+  V-327: valve gate, drawn closed
+  V-329: valve gate, drawn closed
+  V-332: valve gate, drawn open
+  V-333: valve globe, drawn open
+  V-334: valve ball, drawn closed
+  V-336: valve gate, drawn open
+  V-338: valve ball, drawn open
+  V-341: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-321 -- V-315
+  V-315 -- DRAIN-1
+  P-321 -- J-1   [line 4"-PC-3120]
+  J-1 -- V-318   [line 4"-PC-3120]
+  V-318 -- FV-315   [line 4"-PC-3120]
+  FV-315 -- V-320   [line 4"-PC-3120]
+  V-320 -- J-2   [line 4"-PC-3120]
+  J-1 -- V-322   [line 4"-PC-3120]
+  V-322 -- J-2   [line 4"-PC-3120]
+  J-2 -- V-324   [line 4"-PC-3120]
+  V-324 -- V-326   [line 4"-PC-3120]
+  V-326 -- J-3   [line 4"-PC-3120]
+  J-3 -- CK-320   [line 4"-PC-3120]
+  CK-320 -- J-4   [line 4"-PC-3120]
+  J-3 -- V-327   [line 4"-PC-3120]
+  V-327 -- J-4   [line 4"-PC-3120]
+  J-4 -- J-5   [line 4"-PC-3120]
+  J-5 -- V-329
+  V-329 -- DRAIN-2
+  J-5 -- V-332   [line 4"-PC-3120]
+  V-332 -- K-320   [line 4"-PC-3120]
+  P-321 -- CK-323   [line 3"-IA-4238]
+  CK-323 -- V-333   [line 3"-IA-4238]
+  V-333 -- J-6   [line 3"-IA-4238]
+  J-6 -- V-334
+  V-334 -- DRAIN-3
+  J-6 -- J-7   [line 3"-IA-4238]
+  J-7 -- V-336   [line 3"-CS-4867]
+  V-336 -- V-338   [line 3"-CS-4867]
+  V-338 -- H-312   [line 3"-CS-4867]
+  J-7 -- J-8   [line 3"-IA-4238]
+  J-8 -- CK-324   [line 3"-IA-4238]
+  CK-324 -- J-9   [line 3"-IA-4238]
+  J-8 -- V-341   [line 3"-IA-4238]
+  V-341 -- J-9   [line 3"-IA-4238]
+  J-9 -- T-317   [line 3"-IA-4238]

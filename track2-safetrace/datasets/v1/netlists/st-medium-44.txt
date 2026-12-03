@@ -1,0 +1,61 @@
+PLANT st-medium-44  (target equipment: F-921)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-921: target filter
+  FV-917: valve control
+  FV-918: valve control
+  H-918: source header, FROM INSTRUMENT AIR HDR
+  T-914: source tank, SOUR WATER
+  T-917: source tank, HYDROGEN
+  V-921: valve ball, drawn closed
+  V-922: valve gate, drawn open
+  V-923: valve gate, drawn open
+  V-926: valve gate, drawn open
+  V-929: valve gate, drawn open
+  V-932: valve globe, drawn open
+  V-934: valve ball, drawn open
+  V-937: valve ball, drawn closed
+  V-938: valve gate, drawn open
+  V-941: valve ball, drawn closed
+  V-943: valve gate, drawn closed
+  V-946: valve gate, drawn open
+  V-948: valve gate, drawn open
+  V-949: valve globe, drawn open
+  V-952: valve globe, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-921 -- V-921
+  V-921 -- DRAIN-1
+  F-921 -- J-1   [line 4"-IA-5632]
+  J-1 -- V-922   [line 2"-SW-8819]
+  V-922 -- V-923   [line 2"-SW-8819]
+  V-923 -- T-914   [line 2"-SW-8819]
+  J-1 -- J-2   [line 4"-IA-5632]
+  J-2 -- V-926   [line 4"-IA-5632]
+  V-926 -- FV-917   [line 4"-IA-5632]
+  FV-917 -- V-929   [line 4"-IA-5632]
+  V-929 -- J-3   [line 4"-IA-5632]
+  J-2 -- V-932   [line 4"-IA-5632]
+  V-932 -- J-3   [line 4"-IA-5632]
+  J-3 -- V-934   [line 4"-IA-5632]
+  V-934 -- J-4   [line 4"-IA-5632]
+  J-4 -- V-937
+  V-937 -- DRAIN-2
+  J-4 -- V-938   [line 4"-IA-5632]
+  V-938 -- H-918   [line 4"-IA-5632]
+  F-921 -- J-5   [line 8"-H-1714]
+  J-5 -- V-941
+  V-941 -- DRAIN-3
+  J-5 -- V-943   [line 8"-H-1714]
+  V-943 -- V-946   [line 8"-H-1714]
+  V-946 -- J-6   [line 8"-H-1714]
+  J-6 -- V-948   [line 8"-H-1714]
+  V-948 -- FV-918   [line 8"-H-1714]
+  FV-918 -- V-949   [line 8"-H-1714]
+  V-949 -- J-7   [line 8"-H-1714]
+  J-6 -- V-952   [line 8"-H-1714]
+  V-952 -- J-7   [line 8"-H-1714]
+  J-7 -- T-917   [line 8"-H-1714]

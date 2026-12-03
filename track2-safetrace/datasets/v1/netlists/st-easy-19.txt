@@ -1,0 +1,34 @@
+PLANT st-easy-19  (target equipment: P-907)
+
+EQUIPMENT AND VALVES:
+  CK-906: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-919: source header, FROM NITROGEN HDR
+  K-909: source compressor, SOUR WATER
+  P-907: target pump
+  V-913: valve gate, drawn closed
+  V-915: valve gate, drawn closed
+  V-917: valve globe, drawn closed
+  V-920: valve ball, drawn open
+  V-923: valve gate, drawn open
+  V-924: valve ball, drawn closed
+  V-927: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-907 -- V-913
+  V-913 -- DRAIN-1
+  P-907 -- J-1   [line 3"-SW-2865]
+  J-1 -- V-915
+  V-915 -- DRAIN-2
+  J-1 -- V-917   [line 3"-SW-2865]
+  V-917 -- V-920   [line 3"-SW-2865]
+  V-920 -- K-909   [line 3"-SW-2865]
+  P-907 -- CK-906   [line 3"-N-9933]
+  CK-906 -- V-923   [line 3"-N-9933]
+  V-923 -- J-2   [line 3"-N-9933]
+  J-2 -- V-924
+  V-924 -- DRAIN-3
+  J-2 -- V-927   [line 3"-N-9933]
+  V-927 -- H-919   [line 3"-N-9933]

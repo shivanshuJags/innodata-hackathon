@@ -1,0 +1,66 @@
+PLANT st-hard-16  (target equipment: D-818)
+
+EQUIPMENT AND VALVES:
+  CK-814: valve check
+  CK-817: valve check
+  D-818: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  FV-804: valve control
+  H-818: source header, FROM LP STEAM HDR
+  K-805: source compressor, INSTRUMENT AIR
+  T-817: source tank, SOUR WATER
+  V-822: valve gate, drawn closed
+  V-825: valve gate, drawn closed
+  V-828: valve ball, drawn closed
+  V-829: valve gate, drawn closed
+  V-831: valve gate, drawn closed
+  V-833: valve ball, drawn closed
+  V-834: valve gate, drawn open
+  V-837: valve ball, drawn closed
+  V-838: valve gate, drawn open
+  V-841: valve gate, drawn open
+  V-843: valve gate, drawn closed
+  V-844: valve gate, drawn open
+  V-847: valve gate, drawn open
+  V-848: valve globe, drawn closed
+  V-851: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-818 -- V-822
+  V-822 -- DRAIN-1
+  D-818 -- J-1   [line 4"-SW-1333]
+  J-1 -- CK-814   [line 4"-SW-1333]
+  CK-814 -- J-2   [line 4"-SW-1333]
+  J-1 -- V-825   [line 4"-SW-1333]
+  V-825 -- J-2   [line 4"-SW-1333]
+  J-2 -- V-828   [line 4"-SW-1333]
+  V-828 -- V-829   [line 4"-SW-1333]
+  V-829 -- J-3   [line 4"-SW-1333]
+  J-3 -- CK-817   [line 4"-SW-1333]
+  CK-817 -- J-4   [line 4"-SW-1333]
+  J-3 -- V-831   [line 4"-SW-1333]
+  V-831 -- J-4   [line 4"-SW-1333]
+  J-4 -- V-833   [line 4"-SW-1333]
+  V-833 -- V-834   [line 4"-SW-1333]
+  V-834 -- J-5   [line 4"-SW-1333]
+  J-5 -- V-837
+  V-837 -- VENT-2
+  J-5 -- T-817   [line 4"-SW-1333]
+  D-818 -- J-6   [line 6"-LS-3014]
+  J-6 -- V-838   [line 6"-IA-6232]
+  V-838 -- V-841   [line 6"-IA-6232]
+  V-841 -- K-805   [line 6"-IA-6232]
+  J-6 -- V-843   [line 6"-LS-3014]
+  V-843 -- J-7   [line 6"-LS-3014]
+  J-7 -- V-844   [line 6"-LS-3014]
+  V-844 -- FV-804   [line 6"-LS-3014]
+  FV-804 -- V-847   [line 6"-LS-3014]
+  V-847 -- J-8   [line 6"-LS-3014]
+  J-7 -- V-848   [line 6"-LS-3014]
+  V-848 -- J-8   [line 6"-LS-3014]
+  J-8 -- J-9   [line 6"-LS-3014]
+  J-9 -- V-851
+  V-851 -- VENT-3
+  J-9 -- H-818   [line 6"-LS-3014]

@@ -1,0 +1,57 @@
+PLANT st-medium-14  (target equipment: P-910)
+
+EQUIPMENT AND VALVES:
+  CK-922: valve check
+  CK-925: valve check
+  CK-927: valve check
+  CK-930: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-907: source header, FROM INSTRUMENT AIR HDR
+  H-910: source header, FROM SULFURIC ACID HDR
+  K-909: source compressor, LP STEAM
+  P-910: target pump
+  V-911: valve ball, drawn closed
+  V-914: valve globe, drawn open
+  V-917: valve gate, drawn closed
+  V-920: valve gate, drawn open
+  V-921: valve gate, drawn closed
+  V-924: valve globe, drawn open
+  V-927: valve gate, drawn open
+  V-929: valve ball, drawn closed
+  V-931: valve gate, drawn open
+  V-933: valve gate, drawn open
+  V-934: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-910 -- V-911
+  V-911 -- DRAIN-1
+  P-910 -- V-914   [line 3"-LS-1173]
+  V-914 -- J-1   [line 3"-LS-1173]
+  J-1 -- V-917
+  V-917 -- DRAIN-2
+  J-1 -- V-920   [line 3"-LS-1173]
+  V-920 -- J-2   [line 3"-LS-1173]
+  J-2 -- CK-922   [line 3"-LS-1173]
+  CK-922 -- J-3   [line 3"-LS-1173]
+  J-2 -- V-921   [line 3"-LS-1173]
+  V-921 -- J-3   [line 3"-LS-1173]
+  J-3 -- V-924   [line 3"-LS-1173]
+  V-924 -- K-909   [line 3"-LS-1173]
+  P-910 -- CK-925   [line 8"-SA-4574]
+  CK-925 -- J-4   [line 8"-SA-4574]
+  J-4 -- V-927   [line 8"-IA-2523]
+  V-927 -- CK-927   [line 8"-IA-2523]
+  CK-927 -- H-907   [line 8"-IA-2523]
+  J-4 -- J-5   [line 8"-SA-4574]
+  J-5 -- V-929
+  V-929 -- DRAIN-3
+  J-5 -- J-6   [line 8"-SA-4574]
+  J-6 -- CK-930   [line 8"-SA-4574]
+  CK-930 -- J-7   [line 8"-SA-4574]
+  J-6 -- V-931   [line 8"-SA-4574]
+  V-931 -- J-7   [line 8"-SA-4574]
+  J-7 -- V-933   [line 8"-SA-4574]
+  V-933 -- V-934   [line 8"-SA-4574]
+  V-934 -- H-910   [line 8"-SA-4574]

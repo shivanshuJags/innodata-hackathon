@@ -1,0 +1,59 @@
+PLANT st-medium-28  (target equipment: P-321)
+
+EQUIPMENT AND VALVES:
+  CK-320: valve check
+  CK-322: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-315: valve control
+  H-313: source header, FROM CRUDE OIL HDR
+  H-316: source header, FROM CAUSTIC 25% HDR
+  H-317: source header, FROM INSTRUMENT AIR HDR
+  P-321: target pump
+  V-315: valve gate, drawn closed
+  V-318: valve ball, drawn closed
+  V-321: valve gate, drawn open
+  V-324: valve gate, drawn open
+  V-325: valve gate, drawn open
+  V-327: valve gate, drawn open
+  V-329: valve gate, drawn open
+  V-332: valve gate, drawn open
+  V-333: valve globe, drawn open
+  V-335: valve globe, drawn open
+  V-336: valve globe, drawn closed
+  V-338: valve gate, drawn open
+  V-341: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-321 -- V-315
+  V-315 -- DRAIN-1
+  P-321 -- J-1   [line 4"-PC-3120]
+  J-1 -- V-318
+  V-318 -- VENT-2
+  J-1 -- V-321   [line 4"-PC-3120]
+  V-321 -- J-2   [line 4"-PC-3120]
+  J-2 -- CK-320   [line 4"-PC-3120]
+  CK-320 -- J-3   [line 4"-PC-3120]
+  J-2 -- V-324   [line 4"-PC-3120]
+  V-324 -- J-3   [line 4"-PC-3120]
+  J-3 -- V-325   [line 4"-PC-3120]
+  V-325 -- V-327   [line 4"-PC-3120]
+  V-327 -- H-313   [line 4"-PC-3120]
+  P-321 -- V-329   [line 4"-IA-7327]
+  V-329 -- J-4   [line 4"-IA-7327]
+  J-4 -- V-332   [line 6"-CS-2741]
+  V-332 -- CK-322   [line 6"-CS-2741]
+  CK-322 -- H-316   [line 6"-CS-2741]
+  J-4 -- J-5   [line 4"-IA-7327]
+  J-5 -- V-333   [line 4"-IA-7327]
+  V-333 -- FV-315   [line 4"-IA-7327]
+  FV-315 -- V-335   [line 4"-IA-7327]
+  V-335 -- J-6   [line 4"-IA-7327]
+  J-5 -- V-336   [line 4"-IA-7327]
+  V-336 -- J-6   [line 4"-IA-7327]
+  J-6 -- V-338   [line 4"-IA-7327]
+  V-338 -- J-7   [line 4"-IA-7327]
+  J-7 -- V-341
+  V-341 -- DRAIN-3
+  J-7 -- H-317   [line 4"-IA-7327]

@@ -1,0 +1,76 @@
+PLANT st-hard-22  (target equipment: E-404)
+
+EQUIPMENT AND VALVES:
+  CK-408: valve check
+  CK-410: valve check
+  CK-413: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-404: target exchanger
+  FV-404: valve control
+  H-403: source header, FROM HYDROGEN HDR
+  K-421: source compressor, HOT WATER
+  K-423: source compressor, CRUDE OIL
+  T-419: source tank, SULFURIC ACID
+  V-421: valve gate, drawn closed
+  V-423: valve gate, drawn open
+  V-425: valve gate, drawn open
+  V-428: valve globe, drawn open
+  V-430: valve globe, drawn open
+  V-432: valve gate, drawn closed
+  V-435: valve ball, drawn open
+  V-436: valve globe, drawn open
+  V-438: valve globe, drawn open
+  V-440: valve gate, drawn closed
+  V-441: valve globe, drawn closed
+  V-442: valve gate, drawn closed
+  V-445: valve gate, drawn open
+  V-447: valve globe, drawn open
+  V-450: valve gate, drawn closed
+  V-451: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-404 -- V-421
+  V-421 -- DRAIN-1
+  E-404 -- J-1   [line 3"-H-2827]
+  J-1 -- V-423   [line 3"-H-2827]
+  V-423 -- FV-404   [line 3"-H-2827]
+  FV-404 -- V-425   [line 3"-H-2827]
+  V-425 -- J-2   [line 3"-H-2827]
+  J-1 -- V-428   [line 3"-H-2827]
+  V-428 -- J-2   [line 3"-H-2827]
+  J-2 -- V-430   [line 3"-H-2827]
+  V-430 -- J-3   [line 3"-H-2827]
+  J-3 -- CK-408   [line 3"-H-2827]
+  CK-408 -- J-4   [line 3"-H-2827]
+  J-3 -- V-432   [line 3"-H-2827]
+  V-432 -- J-4   [line 3"-H-2827]
+  J-4 -- V-435   [line 3"-H-2827]
+  V-435 -- J-5   [line 3"-H-2827]
+  J-5 -- V-436   [line 8"-HW-8102]
+  V-436 -- V-438   [line 8"-HW-8102]
+  V-438 -- K-421   [line 8"-HW-8102]
+  J-5 -- J-6   [line 3"-H-2827]
+  J-6 -- V-440
+  V-440 -- DRAIN-2
+  J-6 -- H-403   [line 3"-H-2827]
+  E-404 -- J-7   [line 3"-PC-7564]
+  J-7 -- V-441   [line 3"-SA-2654]
+  V-441 -- T-419   [line 3"-SA-2654]
+  J-7 -- J-8   [line 3"-PC-7564]
+  J-8 -- CK-410   [line 3"-PC-7564]
+  CK-410 -- J-9   [line 3"-PC-7564]
+  J-8 -- V-442   [line 3"-PC-7564]
+  V-442 -- J-9   [line 3"-PC-7564]
+  J-9 -- V-445   [line 3"-PC-7564]
+  V-445 -- V-447   [line 3"-PC-7564]
+  V-447 -- J-10   [line 3"-PC-7564]
+  J-10 -- V-450
+  V-450 -- DRAIN-3
+  J-10 -- J-11   [line 3"-PC-7564]
+  J-11 -- CK-413   [line 3"-PC-7564]
+  CK-413 -- J-12   [line 3"-PC-7564]
+  J-11 -- V-451   [line 3"-PC-7564]
+  V-451 -- J-12   [line 3"-PC-7564]
+  J-12 -- K-423   [line 3"-PC-7564]

@@ -1,0 +1,68 @@
+PLANT st-hard-15  (target equipment: E-120)
+
+EQUIPMENT AND VALVES:
+  CK-108: valve check
+  CK-111: valve check
+  CK-113: valve check
+  CK-114: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-120: target exchanger
+  H-121: source header, FROM INSTRUMENT AIR HDR
+  H-122: source header, FROM HP STEAM HDR
+  H-124: source header, FROM SULFURIC ACID HDR
+  K-120: source compressor, CRUDE OIL
+  V-111: valve ball, drawn closed
+  V-113: valve gate, drawn open
+  V-116: valve gate, drawn closed
+  V-117: valve gate, drawn open
+  V-120: valve ball, drawn closed
+  V-121: valve gate, drawn open
+  V-123: valve gate, drawn open
+  V-125: valve gate, drawn open
+  V-126: valve ball, drawn closed
+  V-128: valve gate, drawn closed
+  V-130: valve gate, drawn open
+  V-133: valve globe, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-120 -- V-111
+  V-111 -- DRAIN-1
+  E-120 -- J-1   [line 3"-PC-6819]
+  J-1 -- V-113   [line 6"-IA-7637]
+  V-113 -- H-121   [line 6"-IA-7637]
+  J-1 -- J-2   [line 3"-PC-6819]
+  J-2 -- CK-108   [line 3"-PC-6819]
+  CK-108 -- J-3   [line 3"-PC-6819]
+  J-2 -- V-116   [line 3"-PC-6819]
+  V-116 -- J-3   [line 3"-PC-6819]
+  J-3 -- J-4   [line 3"-PC-6819]
+  J-4 -- CK-111   [line 3"-PC-6819]
+  CK-111 -- J-5   [line 3"-PC-6819]
+  J-4 -- V-117   [line 3"-PC-6819]
+  V-117 -- J-5   [line 3"-PC-6819]
+  J-5 -- J-6   [line 3"-PC-6819]
+  J-6 -- V-120
+  V-120 -- VENT-2
+  J-6 -- V-121   [line 3"-PC-6819]
+  V-121 -- V-123   [line 3"-PC-6819]
+  V-123 -- K-120   [line 3"-PC-6819]
+  E-120 -- J-7   [line 8"-SA-4807]
+  J-7 -- CK-113   [line 8"-SA-4807]
+  CK-113 -- J-8   [line 8"-SA-4807]
+  J-7 -- V-125   [line 8"-SA-4807]
+  V-125 -- J-8   [line 8"-SA-4807]
+  J-8 -- J-9   [line 8"-SA-4807]
+  J-9 -- V-126
+  V-126 -- DRAIN-3
+  J-9 -- J-10   [line 8"-SA-4807]
+  J-10 -- CK-114   [line 8"-SA-4807]
+  CK-114 -- J-11   [line 8"-SA-4807]
+  J-10 -- V-128   [line 8"-SA-4807]
+  V-128 -- J-11   [line 8"-SA-4807]
+  J-11 -- J-12   [line 8"-SA-4807]
+  J-12 -- V-130   [line 4"-HS-2512]
+  V-130 -- H-122   [line 4"-HS-2512]
+  J-12 -- V-133   [line 8"-SA-4807]
+  V-133 -- H-124   [line 8"-SA-4807]

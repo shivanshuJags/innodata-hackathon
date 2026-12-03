@@ -1,0 +1,16 @@
+{
+ "tests/test_task_option_depends_on.py::test_depends_on_attribute_inspection": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_default_value_not_sufficient": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_flag_option": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_flag_syntax_reference": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_list_all_satisfied": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_list_one_missing": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_neither_specified": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_not_specified": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_option_with_default_not_invoked": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_single_string_missing": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_single_string_satisfied": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_unknown_option_raises_valueerror": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_via_default_map": "failed",
+ "tests/test_task_option_depends_on.py::test_depends_on_via_envvar": "failed"
+}

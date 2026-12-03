@@ -1,0 +1,48 @@
+PLANT st-medium-27  (target equipment: F-511)
+
+EQUIPMENT AND VALVES:
+  CK-518: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-511: target filter
+  H-519: source header, FROM HYDROGEN HDR
+  K-515: source compressor, FUEL GAS
+  T-513: source tank, CAUSTIC 25%
+  V-522: valve gate, drawn closed
+  V-525: valve gate, drawn open
+  V-528: valve gate, drawn closed
+  V-529: valve gate, drawn closed
+  V-531: valve gate, drawn closed
+  V-534: valve ball, drawn open
+  V-537: valve globe, drawn closed
+  V-539: valve gate, drawn open
+  V-541: valve gate, drawn closed
+  V-544: valve ball, drawn open
+  V-546: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-511 -- V-522
+  V-522 -- DRAIN-1
+  F-511 -- V-525   [line 4"-FG-1198]
+  V-525 -- J-1   [line 4"-FG-1198]
+  J-1 -- CK-518   [line 4"-FG-1198]
+  CK-518 -- J-2   [line 4"-FG-1198]
+  J-1 -- V-528   [line 4"-FG-1198]
+  V-528 -- J-2   [line 4"-FG-1198]
+  J-2 -- V-529   [line 4"-FG-1198]
+  V-529 -- J-3   [line 4"-FG-1198]
+  J-3 -- V-531
+  V-531 -- VENT-2
+  J-3 -- V-534   [line 4"-FG-1198]
+  V-534 -- K-515   [line 4"-FG-1198]
+  F-511 -- V-537   [line 6"-H-8661]
+  V-537 -- J-4   [line 6"-H-8661]
+  J-4 -- V-539   [line 2"-CS-7440]
+  V-539 -- T-513   [line 2"-CS-7440]
+  J-4 -- J-5   [line 6"-H-8661]
+  J-5 -- V-541
+  V-541 -- DRAIN-3
+  J-5 -- V-544   [line 6"-H-8661]
+  V-544 -- V-546   [line 6"-H-8661]
+  V-546 -- H-519   [line 6"-H-8661]

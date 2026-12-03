@@ -1,0 +1,743 @@
+{
+ "id": "st-medium-31",
+ "seed": 31,
+ "difficulty": "medium",
+ "target": "P-806",
+ "nodes": [
+  {
+   "id": "P-806",
+   "category": "target",
+   "kind": "pump",
+   "col": 0,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-821",
+   "category": "valve",
+   "kind": "gate",
+   "col": 0,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-1",
+   "category": "terminal",
+   "kind": "drain",
+   "col": 0,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "J-1",
+   "category": "junction",
+   "kind": "tee",
+   "col": -1,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "CK-821",
+   "category": "valve",
+   "kind": "check",
+   "col": -2,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-2",
+   "category": "junction",
+   "kind": "tee",
+   "col": -3,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-822",
+   "category": "valve",
+   "kind": "gate",
+   "col": -2,
+   "row": -1,
+   "role": "bypass",
+   "state": "closed",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-3",
+   "category": "junction",
+   "kind": "tee",
+   "col": -4,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "H-822",
+   "category": "source",
+   "kind": "header",
+   "col": -4,
+   "row": 3,
+   "role": "",
+   "state": "open",
+   "label": "FROM HOT WATER HDR",
+   "orient": "h"
+  },
+  {
+   "id": "V-824",
+   "category": "valve",
+   "kind": "gate",
+   "col": -4,
+   "row": 1,
+   "role": "branch",
+   "state": "open",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "V-826",
+   "category": "valve",
+   "kind": "gate",
+   "col": -4,
+   "row": 2,
+   "role": "branch",
+   "state": "open",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "J-4",
+   "category": "junction",
+   "kind": "tee",
+   "col": -5,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-827",
+   "category": "valve",
+   "kind": "gate",
+   "col": -5,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-2",
+   "category": "terminal",
+   "kind": "drain",
+   "col": -5,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "V-830",
+   "category": "valve",
+   "kind": "globe",
+   "col": -6,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-832",
+   "category": "valve",
+   "kind": "gate",
+   "col": -7,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "K-813",
+   "category": "source",
+   "kind": "compressor",
+   "col": -8,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "CRUDE OIL",
+   "orient": "h"
+  },
+  {
+   "id": "J-5",
+   "category": "junction",
+   "kind": "tee",
+   "col": 1,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "CK-824",
+   "category": "valve",
+   "kind": "check",
+   "col": 2,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-6",
+   "category": "junction",
+   "kind": "tee",
+   "col": 3,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-834",
+   "category": "valve",
+   "kind": "gate",
+   "col": 2,
+   "row": -1,
+   "role": "bypass",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-835",
+   "category": "valve",
+   "kind": "ball",
+   "col": 4,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-838",
+   "category": "valve",
+   "kind": "gate",
+   "col": 5,
+   "row": 0,
+   "role": "inline",
+   "state": "closed",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-7",
+   "category": "junction",
+   "kind": "tee",
+   "col": 6,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-841",
+   "category": "valve",
+   "kind": "ball",
+   "col": 6,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-3",
+   "category": "terminal",
+   "kind": "drain",
+   "col": 6,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "K-815",
+   "category": "source",
+   "kind": "compressor",
+   "col": 7,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "HYDROGEN",
+   "orient": "h"
+  }
+ ],
+ "edges": [
+  {
+   "a": "P-806",
+   "b": "V-821",
+   "line": "",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-821",
+   "b": "DRAIN-1",
+   "line": "",
+   "route": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "P-806",
+   "b": "J-1",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-1",
+   "b": "CK-821",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -1,
+     0
+    ],
+    [
+     -2,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "CK-821",
+   "b": "J-2",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -2,
+     0
+    ],
+    [
+     -3,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-1",
+   "b": "V-822",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -2,
+     -1
+    ]
+   ]
+  },
+  {
+   "a": "V-822",
+   "b": "J-2",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -2,
+     -1
+    ],
+    [
+     -3,
+     -1
+    ],
+    [
+     -3,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-2",
+   "b": "J-3",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -3,
+     0
+    ],
+    [
+     -4,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-3",
+   "b": "V-824",
+   "line": "8\"-HW-1983",
+   "route": [
+    [
+     -4,
+     0
+    ],
+    [
+     -4,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-824",
+   "b": "V-826",
+   "line": "8\"-HW-1983",
+   "route": [
+    [
+     -4,
+     1
+    ],
+    [
+     -4,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "V-826",
+   "b": "H-822",
+   "line": "8\"-HW-1983",
+   "route": [
+    [
+     -4,
+     2
+    ],
+    [
+     -4,
+     3
+    ]
+   ]
+  },
+  {
+   "a": "J-3",
+   "b": "J-4",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -4,
+     0
+    ],
+    [
+     -5,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-4",
+   "b": "V-827",
+   "line": "",
+   "route": [
+    [
+     -5,
+     0
+    ],
+    [
+     -5,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-827",
+   "b": "DRAIN-2",
+   "line": "",
+   "route": [
+    [
+     -5,
+     1
+    ],
+    [
+     -5,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "J-4",
+   "b": "V-830",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -5,
+     0
+    ],
+    [
+     -6,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-830",
+   "b": "V-832",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -6,
+     0
+    ],
+    [
+     -7,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-832",
+   "b": "K-813",
+   "line": "8\"-PC-2525",
+   "route": [
+    [
+     -7,
+     0
+    ],
+    [
+     -8,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "P-806",
+   "b": "J-5",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-5",
+   "b": "CK-824",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "CK-824",
+   "b": "J-6",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-5",
+   "b": "V-834",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     2,
+     -1
+    ]
+   ]
+  },
+  {
+   "a": "V-834",
+   "b": "J-6",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     2,
+     -1
+    ],
+    [
+     3,
+     -1
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-6",
+   "b": "V-835",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-835",
+   "b": "V-838",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-838",
+   "b": "J-7",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-7",
+   "b": "V-841",
+   "line": "",
+   "route": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-841",
+   "b": "DRAIN-3",
+   "line": "",
+   "route": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "J-7",
+   "b": "K-815",
+   "line": "3\"-H-8898",
+   "route": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  }
+ ]
+}

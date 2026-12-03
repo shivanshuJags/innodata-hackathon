@@ -1,0 +1,15 @@
+{
+    "job_name": "2026-12-01__21-26-05",
+    "jobs_dir": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track1-coding-factory\\validation\\click-argument-nargs-range\\runs\\nop",
+    "quiet": true,
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track1-coding-factory\\tasks\\click-argument-nargs-range"
+        }
+    ]
+}

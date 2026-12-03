@@ -1,0 +1,66 @@
+PLANT st-hard-4  (target equipment: E-507)
+
+EQUIPMENT AND VALVES:
+  CK-513: valve check
+  CK-516: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-507: target exchanger
+  FV-521: valve control
+  H-508: source header, FROM FUEL GAS HDR
+  K-517: source compressor, SULFURIC ACID
+  T-518: source tank, AMMONIA
+  V-506: valve gate, drawn closed
+  V-508: valve ball, drawn closed
+  V-509: valve ball, drawn closed
+  V-511: valve gate, drawn open
+  V-513: valve gate, drawn closed
+  V-515: valve globe, drawn open
+  V-517: valve ball, drawn closed
+  V-518: valve gate, drawn open
+  V-520: valve ball, drawn open
+  V-522: valve gate, drawn open
+  V-523: valve globe, drawn closed
+  V-526: valve ball, drawn open
+  V-527: valve gate, drawn closed
+  V-529: valve gate, drawn closed
+  V-531: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-507 -- V-506
+  V-506 -- DRAIN-1
+  E-507 -- J-1   [line 4"-AM-5452]
+  J-1 -- V-508
+  V-508 -- DRAIN-2
+  J-1 -- V-509   [line 4"-AM-5452]
+  V-509 -- J-2   [line 4"-AM-5452]
+  J-2 -- CK-513   [line 4"-AM-5452]
+  CK-513 -- J-3   [line 4"-AM-5452]
+  J-2 -- V-511   [line 4"-AM-5452]
+  V-511 -- J-3   [line 4"-AM-5452]
+  J-3 -- J-4   [line 4"-AM-5452]
+  J-4 -- CK-516   [line 4"-AM-5452]
+  CK-516 -- J-5   [line 4"-AM-5452]
+  J-4 -- V-513   [line 4"-AM-5452]
+  V-513 -- J-5   [line 4"-AM-5452]
+  J-5 -- V-515   [line 4"-AM-5452]
+  V-515 -- V-517   [line 4"-AM-5452]
+  V-517 -- V-518   [line 4"-AM-5452]
+  V-518 -- T-518   [line 4"-AM-5452]
+  E-507 -- J-6   [line 8"-SA-9759]
+  J-6 -- V-520   [line 8"-SA-9759]
+  V-520 -- FV-521   [line 8"-SA-9759]
+  FV-521 -- V-522   [line 8"-SA-9759]
+  V-522 -- J-7   [line 8"-SA-9759]
+  J-6 -- V-523   [line 8"-SA-9759]
+  V-523 -- J-7   [line 8"-SA-9759]
+  J-7 -- V-526   [line 8"-SA-9759]
+  V-526 -- J-8   [line 8"-SA-9759]
+  J-8 -- V-527
+  V-527 -- DRAIN-3
+  J-8 -- J-9   [line 8"-SA-9759]
+  J-9 -- V-529   [line 6"-FG-1420]
+  V-529 -- H-508   [line 6"-FG-1420]
+  J-9 -- V-531   [line 8"-SA-9759]
+  V-531 -- K-517   [line 8"-SA-9759]

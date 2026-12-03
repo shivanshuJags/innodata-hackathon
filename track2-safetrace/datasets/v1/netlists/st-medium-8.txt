@@ -1,0 +1,52 @@
+PLANT st-medium-8  (target equipment: E-614)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  E-614: target exchanger
+  FV-610: valve control
+  H-610: source header, FROM INSTRUMENT AIR HDR
+  T-619: source tank, AMMONIA
+  T-622: source tank, SULFURIC ACID
+  V-617: valve ball, drawn closed
+  V-620: valve gate, drawn open
+  V-622: valve gate, drawn open
+  V-624: valve globe, drawn closed
+  V-626: valve gate, drawn closed
+  V-628: valve gate, drawn open
+  V-631: valve gate, drawn open
+  V-634: valve gate, drawn closed
+  V-637: valve ball, drawn open
+  V-639: valve gate, drawn closed
+  V-642: valve gate, drawn open
+  V-644: valve gate, drawn closed
+  V-646: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-614 -- V-617
+  V-617 -- DRAIN-1
+  E-614 -- J-1   [line 2"-AM-8947]
+  J-1 -- V-620   [line 2"-AM-8947]
+  V-620 -- FV-610   [line 2"-AM-8947]
+  FV-610 -- V-622   [line 2"-AM-8947]
+  V-622 -- J-2   [line 2"-AM-8947]
+  J-1 -- V-624   [line 2"-AM-8947]
+  V-624 -- J-2   [line 2"-AM-8947]
+  J-2 -- V-626   [line 2"-AM-8947]
+  V-626 -- V-628   [line 2"-AM-8947]
+  V-628 -- V-631   [line 2"-AM-8947]
+  V-631 -- J-3   [line 2"-AM-8947]
+  J-3 -- V-634
+  V-634 -- VENT-2
+  J-3 -- T-619   [line 2"-AM-8947]
+  E-614 -- J-4   [line 3"-IA-3428]
+  J-4 -- V-637   [line 2"-SA-9713]
+  V-637 -- T-622   [line 2"-SA-9713]
+  J-4 -- V-639   [line 3"-IA-3428]
+  V-639 -- V-642   [line 3"-IA-3428]
+  V-642 -- J-5   [line 3"-IA-3428]
+  J-5 -- V-644
+  V-644 -- VENT-3
+  J-5 -- V-646   [line 3"-IA-3428]
+  V-646 -- H-610   [line 3"-IA-3428]

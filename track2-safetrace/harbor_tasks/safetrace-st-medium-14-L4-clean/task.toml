@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "innodata-hackathon/safetrace-st-medium-14-L4-clean"
+version = "1.0.0"
+description = "Read a synthetic P&ID image and answer a lockout/tagout isolation question (L4)."
+keywords = ["vision", "p&id", "lockout-tagout", "isolation", "l4", "medium"]
+[[task.authors]]
+name = "Innodata hackathon team"
+
+[metadata]
+benchmark = "SafeTrace"
+plant = "st-medium-14"
+level = "L4"
+difficulty = "medium"
+image_variant = "clean"
+answer_checking = "graph checker (any safe minimal isolation is accepted)"
+generated_by = "safetrace deterministic generator (no LLM)"
+
+[verifier]
+timeout_sec = 120.0
+environment_mode = "shared"
+network_mode = "no-network"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 900.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

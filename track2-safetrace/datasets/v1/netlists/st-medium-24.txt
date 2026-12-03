@@ -1,0 +1,55 @@
+PLANT st-medium-24  (target equipment: F-308)
+
+EQUIPMENT AND VALVES:
+  CK-309: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-308: target filter
+  FV-314: valve control
+  K-310: source compressor, FUEL GAS
+  K-312: source compressor, HYDROGEN
+  T-304: source tank, SULFURIC ACID
+  V-319: valve gate, drawn closed
+  V-322: valve gate, drawn closed
+  V-324: valve gate, drawn closed
+  V-326: valve gate, drawn closed
+  V-329: valve ball, drawn open
+  V-331: valve gate, drawn open
+  V-333: valve gate, drawn open
+  V-335: valve ball, drawn open
+  V-337: valve gate, drawn open
+  V-338: valve ball, drawn open
+  V-340: valve globe, drawn open
+  V-341: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-308 -- V-319
+  V-319 -- DRAIN-1
+  F-308 -- J-1   [line 2"-H-5160]
+  J-1 -- CK-309   [line 2"-H-5160]
+  CK-309 -- J-2   [line 2"-H-5160]
+  J-1 -- V-322   [line 2"-H-5160]
+  V-322 -- J-2   [line 2"-H-5160]
+  J-2 -- J-3   [line 2"-H-5160]
+  J-3 -- V-324
+  V-324 -- VENT-2
+  J-3 -- V-326   [line 2"-H-5160]
+  V-326 -- V-329   [line 2"-H-5160]
+  V-329 -- J-4   [line 2"-H-5160]
+  J-4 -- V-331   [line 2"-FG-9100]
+  V-331 -- K-310   [line 2"-FG-9100]
+  J-4 -- V-333   [line 2"-H-5160]
+  V-333 -- K-312   [line 2"-H-5160]
+  F-308 -- V-335   [line 8"-SA-4974]
+  V-335 -- J-5   [line 8"-SA-4974]
+  J-5 -- V-337   [line 8"-SA-4974]
+  V-337 -- FV-314   [line 8"-SA-4974]
+  FV-314 -- V-338   [line 8"-SA-4974]
+  V-338 -- J-6   [line 8"-SA-4974]
+  J-5 -- V-340   [line 8"-SA-4974]
+  V-340 -- J-6   [line 8"-SA-4974]
+  J-6 -- J-7   [line 8"-SA-4974]
+  J-7 -- V-341
+  V-341 -- DRAIN-3
+  J-7 -- T-304   [line 8"-SA-4974]

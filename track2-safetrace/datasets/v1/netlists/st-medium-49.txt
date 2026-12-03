@@ -1,0 +1,59 @@
+PLANT st-medium-49  (target equipment: P-615)
+
+EQUIPMENT AND VALVES:
+  CK-606: valve check
+  CK-607: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  FV-609: valve control
+  H-618: source header, FROM HOT WATER HDR
+  H-620: source header, FROM LP STEAM HDR
+  H-622: source header, FROM AMMONIA HDR
+  P-615: target pump
+  V-602: valve ball, drawn closed
+  V-605: valve gate, drawn open
+  V-608: valve gate, drawn closed
+  V-610: valve gate, drawn open
+  V-612: valve ball, drawn open
+  V-615: valve ball, drawn closed
+  V-617: valve ball, drawn closed
+  V-619: valve gate, drawn open
+  V-622: valve ball, drawn open
+  V-624: valve globe, drawn closed
+  V-626: valve globe, drawn open
+  V-627: valve gate, drawn open
+  V-630: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-615 -- V-602
+  V-602 -- DRAIN-1
+  P-615 -- V-605   [line 6"-HW-6350]
+  V-605 -- J-1   [line 6"-HW-6350]
+  J-1 -- CK-606   [line 6"-HW-6350]
+  CK-606 -- J-2   [line 6"-HW-6350]
+  J-1 -- V-608   [line 6"-HW-6350]
+  V-608 -- J-2   [line 6"-HW-6350]
+  J-2 -- V-610   [line 6"-HW-6350]
+  V-610 -- V-612   [line 6"-HW-6350]
+  V-612 -- J-3   [line 6"-HW-6350]
+  J-3 -- V-615
+  V-615 -- VENT-2
+  J-3 -- H-618   [line 6"-HW-6350]
+  P-615 -- CK-607   [line 8"-AM-1364]
+  CK-607 -- J-4   [line 8"-AM-1364]
+  J-4 -- V-617
+  V-617 -- VENT-3
+  J-4 -- J-5   [line 8"-AM-1364]
+  J-5 -- V-619   [line 8"-AM-1364]
+  V-619 -- FV-609   [line 8"-AM-1364]
+  FV-609 -- V-622   [line 8"-AM-1364]
+  V-622 -- J-6   [line 8"-AM-1364]
+  J-5 -- V-624   [line 8"-AM-1364]
+  V-624 -- J-6   [line 8"-AM-1364]
+  J-6 -- J-7   [line 8"-AM-1364]
+  J-7 -- V-626   [line 2"-LS-2684]
+  V-626 -- H-620   [line 2"-LS-2684]
+  J-7 -- V-627   [line 8"-AM-1364]
+  V-627 -- V-630   [line 8"-AM-1364]
+  V-630 -- H-622   [line 8"-AM-1364]

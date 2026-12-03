@@ -1,0 +1,79 @@
+PLANT st-hard-45  (target equipment: D-718)
+
+EQUIPMENT AND VALVES:
+  CK-719: valve check
+  CK-720: valve check
+  D-718: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-716: valve control
+  FV-717: valve control
+  H-716: source header, FROM SULFURIC ACID HDR
+  H-718: source header, FROM NITROGEN HDR
+  K-721: source compressor, SOUR WATER
+  V-712: valve gate, drawn closed
+  V-714: valve ball, drawn open
+  V-717: valve ball, drawn open
+  V-719: valve globe, drawn closed
+  V-720: valve ball, drawn closed
+  V-721: valve gate, drawn open
+  V-723: valve gate, drawn closed
+  V-725: valve globe, drawn closed
+  V-728: valve globe, drawn closed
+  V-729: valve globe, drawn closed
+  V-731: valve gate, drawn open
+  V-734: valve gate, drawn open
+  V-736: valve ball, drawn open
+  V-739: valve gate, drawn open
+  V-740: valve globe, drawn closed
+  V-743: valve gate, drawn open
+  V-746: valve gate, drawn open
+  V-747: valve gate, drawn closed
+  V-749: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-718 -- V-712
+  V-712 -- DRAIN-1
+  D-718 -- J-1   [line 6"-SW-2228]
+  J-1 -- V-714   [line 6"-SW-2228]
+  V-714 -- FV-716   [line 6"-SW-2228]
+  FV-716 -- V-717   [line 6"-SW-2228]
+  V-717 -- J-2   [line 6"-SW-2228]
+  J-1 -- V-719   [line 6"-SW-2228]
+  V-719 -- J-2   [line 6"-SW-2228]
+  J-2 -- J-3   [line 6"-SW-2228]
+  J-3 -- V-720
+  V-720 -- DRAIN-2
+  J-3 -- V-721   [line 6"-SW-2228]
+  V-721 -- J-4   [line 6"-SW-2228]
+  J-4 -- CK-719   [line 6"-SW-2228]
+  CK-719 -- J-5   [line 6"-SW-2228]
+  J-4 -- V-723   [line 6"-SW-2228]
+  V-723 -- J-5   [line 6"-SW-2228]
+  J-5 -- V-725   [line 6"-SW-2228]
+  V-725 -- V-728   [line 6"-SW-2228]
+  V-728 -- V-729   [line 6"-SW-2228]
+  V-729 -- K-721   [line 6"-SW-2228]
+  D-718 -- J-6   [line 8"-N-9528]
+  J-6 -- V-731   [line 4"-SA-5435]
+  V-731 -- V-734   [line 4"-SA-5435]
+  V-734 -- H-716   [line 4"-SA-5435]
+  J-6 -- J-7   [line 8"-N-9528]
+  J-7 -- V-736   [line 8"-N-9528]
+  V-736 -- FV-717   [line 8"-N-9528]
+  FV-717 -- V-739   [line 8"-N-9528]
+  V-739 -- J-8   [line 8"-N-9528]
+  J-7 -- V-740   [line 8"-N-9528]
+  V-740 -- J-8   [line 8"-N-9528]
+  J-8 -- V-743   [line 8"-N-9528]
+  V-743 -- J-9   [line 8"-N-9528]
+  J-9 -- CK-720   [line 8"-N-9528]
+  CK-720 -- J-10   [line 8"-N-9528]
+  J-9 -- V-746   [line 8"-N-9528]
+  V-746 -- J-10   [line 8"-N-9528]
+  J-10 -- J-11   [line 8"-N-9528]
+  J-11 -- V-747
+  V-747 -- DRAIN-3
+  J-11 -- V-749   [line 8"-N-9528]
+  V-749 -- H-718   [line 8"-N-9528]

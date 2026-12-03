@@ -1,0 +1,9 @@
+{
+    "jobs_dir": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track1-coding-factory\\validation\\click-argument-nargs-range\\runs\\oracle",
+    "quiet": true,
+    "tasks": [
+        {
+            "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track1-coding-factory\\tasks\\click-argument-nargs-range"
+        }
+    ]
+}

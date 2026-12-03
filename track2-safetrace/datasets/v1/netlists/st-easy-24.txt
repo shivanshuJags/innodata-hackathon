@@ -1,0 +1,37 @@
+PLANT st-easy-24  (target equipment: F-308)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-308: target filter
+  H-314: source header, FROM SULFURIC ACID HDR
+  K-315: source compressor, FUEL GAS
+  T-313: source tank, HYDROGEN
+  V-319: valve gate, drawn closed
+  V-321: valve gate, drawn open
+  V-323: valve globe, drawn open
+  V-326: valve ball, drawn closed
+  V-327: valve gate, drawn open
+  V-330: valve gate, drawn open
+  V-333: valve gate, drawn open
+  V-334: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-308 -- V-319
+  V-319 -- DRAIN-1
+  F-308 -- J-1   [line 2"-H-5160]
+  J-1 -- V-321   [line 2"-FG-4501]
+  V-321 -- K-315   [line 2"-FG-4501]
+  J-1 -- V-323   [line 2"-H-5160]
+  V-323 -- J-2   [line 2"-H-5160]
+  J-2 -- V-326
+  V-326 -- VENT-2
+  J-2 -- V-327   [line 2"-H-5160]
+  V-327 -- V-330   [line 2"-H-5160]
+  V-330 -- T-313   [line 2"-H-5160]
+  F-308 -- V-333   [line 8"-SA-3152]
+  V-333 -- J-3   [line 8"-SA-3152]
+  J-3 -- V-334
+  V-334 -- DRAIN-3
+  J-3 -- H-314   [line 8"-SA-3152]

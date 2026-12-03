@@ -1,0 +1,71 @@
+PLANT st-hard-43  (target equipment: P-507)
+
+EQUIPMENT AND VALVES:
+  CK-503: valve check
+  CK-506: valve check
+  CK-507: valve check
+  CK-510: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  FV-511: valve control
+  H-507: source header, FROM AMMONIA HDR
+  K-518: source compressor, SOUR WATER
+  P-507: target pump
+  T-521: source tank, SULFURIC ACID
+  V-503: valve gate, drawn closed
+  V-506: valve gate, drawn closed
+  V-507: valve gate, drawn open
+  V-510: valve gate, drawn open
+  V-513: valve gate, drawn closed
+  V-514: valve gate, drawn open
+  V-515: valve globe, drawn open
+  V-517: valve gate, drawn open
+  V-518: valve ball, drawn closed
+  V-521: valve gate, drawn closed
+  V-524: valve gate, drawn open
+  V-526: valve globe, drawn open
+  V-527: valve globe, drawn closed
+  V-528: valve gate, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-507 -- V-503
+  V-503 -- DRAIN-1
+  P-507 -- J-1   [line 2"-SA-3631]
+  J-1 -- V-506
+  V-506 -- DRAIN-2
+  J-1 -- J-2   [line 2"-SA-3631]
+  J-2 -- CK-503   [line 2"-SA-3631]
+  CK-503 -- J-3   [line 2"-SA-3631]
+  J-2 -- V-507   [line 2"-SA-3631]
+  V-507 -- J-3   [line 2"-SA-3631]
+  J-3 -- V-510   [line 2"-SA-3631]
+  V-510 -- J-4   [line 2"-SA-3631]
+  J-4 -- CK-506   [line 2"-SA-3631]
+  CK-506 -- J-5   [line 2"-SA-3631]
+  J-4 -- V-513   [line 2"-SA-3631]
+  V-513 -- J-5   [line 2"-SA-3631]
+  J-5 -- V-514   [line 2"-SA-3631]
+  V-514 -- J-6   [line 2"-SA-3631]
+  J-6 -- V-515   [line 4"-SW-6409]
+  V-515 -- V-517   [line 4"-SW-6409]
+  V-517 -- K-518   [line 4"-SW-6409]
+  J-6 -- T-521   [line 2"-SA-3631]
+  P-507 -- CK-507   [line 3"-AM-2152]
+  CK-507 -- J-7   [line 3"-AM-2152]
+  J-7 -- V-518
+  V-518 -- VENT-3
+  J-7 -- J-8   [line 3"-AM-2152]
+  J-8 -- CK-510   [line 3"-AM-2152]
+  CK-510 -- J-9   [line 3"-AM-2152]
+  J-8 -- V-521   [line 3"-AM-2152]
+  V-521 -- J-9   [line 3"-AM-2152]
+  J-9 -- J-10   [line 3"-AM-2152]
+  J-10 -- V-524   [line 3"-AM-2152]
+  V-524 -- FV-511   [line 3"-AM-2152]
+  FV-511 -- V-526   [line 3"-AM-2152]
+  V-526 -- J-11   [line 3"-AM-2152]
+  J-10 -- V-527   [line 3"-AM-2152]
+  V-527 -- J-11   [line 3"-AM-2152]
+  J-11 -- V-528   [line 3"-AM-2152]
+  V-528 -- H-507   [line 3"-AM-2152]

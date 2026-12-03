@@ -1,0 +1,57 @@
+PLANT st-medium-33  (target equipment: E-411)
+
+EQUIPMENT AND VALVES:
+  CK-408: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-411: target exchanger
+  FV-409: valve control
+  H-422: source header, FROM HP STEAM HDR
+  K-419: source compressor, INSTRUMENT AIR
+  K-421: source compressor, CAUSTIC 25%
+  V-413: valve ball, drawn closed
+  V-416: valve gate, drawn closed
+  V-419: valve gate, drawn open
+  V-421: valve gate, drawn open
+  V-424: valve ball, drawn open
+  V-426: valve globe, drawn open
+  V-427: valve gate, drawn open
+  V-430: valve globe, drawn closed
+  V-432: valve gate, drawn closed
+  V-434: valve ball, drawn open
+  V-436: valve globe, drawn open
+  V-437: valve ball, drawn open
+  V-438: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-411 -- V-413
+  V-413 -- DRAIN-1
+  E-411 -- J-1   [line 4"-IA-6234]
+  J-1 -- V-416
+  V-416 -- DRAIN-2
+  J-1 -- V-419   [line 4"-IA-6234]
+  V-419 -- V-421   [line 4"-IA-6234]
+  V-421 -- V-424   [line 4"-IA-6234]
+  V-424 -- J-2   [line 4"-IA-6234]
+  J-2 -- V-426   [line 4"-IA-6234]
+  V-426 -- FV-409   [line 4"-IA-6234]
+  FV-409 -- V-427   [line 4"-IA-6234]
+  V-427 -- J-3   [line 4"-IA-6234]
+  J-2 -- V-430   [line 4"-IA-6234]
+  V-430 -- J-3   [line 4"-IA-6234]
+  J-3 -- K-419   [line 4"-IA-6234]
+  E-411 -- J-4   [line 3"-CS-2528]
+  J-4 -- CK-408   [line 3"-CS-2528]
+  CK-408 -- J-5   [line 3"-CS-2528]
+  J-4 -- V-432   [line 3"-CS-2528]
+  V-432 -- J-5   [line 3"-CS-2528]
+  J-5 -- J-6   [line 3"-CS-2528]
+  J-6 -- V-434   [line 4"-HS-9831]
+  V-434 -- V-436   [line 4"-HS-9831]
+  V-436 -- H-422   [line 4"-HS-9831]
+  J-6 -- V-437   [line 3"-CS-2528]
+  V-437 -- J-7   [line 3"-CS-2528]
+  J-7 -- V-438
+  V-438 -- DRAIN-3
+  J-7 -- K-421   [line 3"-CS-2528]

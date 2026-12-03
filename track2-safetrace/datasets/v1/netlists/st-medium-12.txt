@@ -1,0 +1,51 @@
+PLANT st-medium-12  (target equipment: F-520)
+
+EQUIPMENT AND VALVES:
+  CK-515: valve check
+  CK-517: valve check
+  CK-519: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  F-520: target filter
+  H-515: source header, FROM HYDROGEN HDR
+  K-509: source compressor, CRUDE OIL
+  K-511: source compressor, INSTRUMENT AIR
+  V-513: valve ball, drawn closed
+  V-514: valve gate, drawn open
+  V-516: valve globe, drawn open
+  V-519: valve gate, drawn closed
+  V-522: valve gate, drawn closed
+  V-523: valve gate, drawn open
+  V-526: valve globe, drawn open
+  V-529: valve gate, drawn closed
+  V-530: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-520 -- V-513
+  V-513 -- DRAIN-1
+  F-520 -- V-514   [line 8"-PC-4270]
+  V-514 -- V-516   [line 8"-PC-4270]
+  V-516 -- J-1   [line 8"-PC-4270]
+  J-1 -- V-519
+  V-519 -- VENT-2
+  J-1 -- J-2   [line 8"-PC-4270]
+  J-2 -- CK-515   [line 8"-PC-4270]
+  CK-515 -- J-3   [line 8"-PC-4270]
+  J-2 -- V-522   [line 8"-PC-4270]
+  V-522 -- J-3   [line 8"-PC-4270]
+  J-3 -- K-509   [line 8"-PC-4270]
+  F-520 -- V-523   [line 8"-H-3805]
+  V-523 -- J-4   [line 8"-H-3805]
+  J-4 -- V-526   [line 4"-IA-6949]
+  V-526 -- CK-517   [line 4"-IA-6949]
+  CK-517 -- K-511   [line 4"-IA-6949]
+  J-4 -- J-5   [line 8"-H-3805]
+  J-5 -- CK-519   [line 8"-H-3805]
+  CK-519 -- J-6   [line 8"-H-3805]
+  J-5 -- V-529   [line 8"-H-3805]
+  V-529 -- J-6   [line 8"-H-3805]
+  J-6 -- J-7   [line 8"-H-3805]
+  J-7 -- V-530
+  V-530 -- VENT-3
+  J-7 -- H-515   [line 8"-H-3805]

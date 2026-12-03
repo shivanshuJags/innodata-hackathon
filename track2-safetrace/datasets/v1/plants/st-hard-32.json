@@ -1,0 +1,1075 @@
+{
+ "id": "st-hard-32",
+ "seed": 32,
+ "difficulty": "hard",
+ "target": "P-407",
+ "nodes": [
+  {
+   "id": "P-407",
+   "category": "target",
+   "kind": "pump",
+   "col": 0,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-419",
+   "category": "valve",
+   "kind": "gate",
+   "col": 0,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-1",
+   "category": "terminal",
+   "kind": "drain",
+   "col": 0,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "J-1",
+   "category": "junction",
+   "kind": "tee",
+   "col": -1,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-420",
+   "category": "valve",
+   "kind": "gate",
+   "col": -1,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-2",
+   "category": "terminal",
+   "kind": "drain",
+   "col": -1,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "V-421",
+   "category": "valve",
+   "kind": "globe",
+   "col": -2,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-2",
+   "category": "junction",
+   "kind": "tee",
+   "col": -3,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-424",
+   "category": "valve",
+   "kind": "ball",
+   "col": -4,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "FV-422",
+   "category": "valve",
+   "kind": "control",
+   "col": -5,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-425",
+   "category": "valve",
+   "kind": "gate",
+   "col": -6,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-3",
+   "category": "junction",
+   "kind": "tee",
+   "col": -7,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-426",
+   "category": "valve",
+   "kind": "globe",
+   "col": -5,
+   "row": -1,
+   "role": "bypass",
+   "state": "closed",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-4",
+   "category": "junction",
+   "kind": "tee",
+   "col": -8,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "H-412",
+   "category": "source",
+   "kind": "header",
+   "col": -8,
+   "row": 3,
+   "role": "",
+   "state": "open",
+   "label": "FROM FUEL GAS HDR",
+   "orient": "h"
+  },
+  {
+   "id": "V-428",
+   "category": "valve",
+   "kind": "ball",
+   "col": -8,
+   "row": 1,
+   "role": "branch",
+   "state": "open",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "J-5",
+   "category": "junction",
+   "kind": "tee",
+   "col": -9,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-429",
+   "category": "valve",
+   "kind": "gate",
+   "col": -10,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "FV-424",
+   "category": "valve",
+   "kind": "control",
+   "col": -11,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-432",
+   "category": "valve",
+   "kind": "gate",
+   "col": -12,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-6",
+   "category": "junction",
+   "kind": "tee",
+   "col": -13,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-433",
+   "category": "valve",
+   "kind": "globe",
+   "col": -11,
+   "row": -1,
+   "role": "bypass",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-434",
+   "category": "valve",
+   "kind": "ball",
+   "col": -14,
+   "row": 0,
+   "role": "inline",
+   "state": "closed",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "K-411",
+   "category": "source",
+   "kind": "compressor",
+   "col": -15,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "SOUR WATER",
+   "orient": "h"
+  },
+  {
+   "id": "CK-420",
+   "category": "valve",
+   "kind": "check",
+   "col": 1,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-436",
+   "category": "valve",
+   "kind": "gate",
+   "col": 2,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-7",
+   "category": "junction",
+   "kind": "tee",
+   "col": 3,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "CK-422",
+   "category": "valve",
+   "kind": "check",
+   "col": 4,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-8",
+   "category": "junction",
+   "kind": "tee",
+   "col": 5,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-438",
+   "category": "valve",
+   "kind": "gate",
+   "col": 4,
+   "row": -1,
+   "role": "bypass",
+   "state": "closed",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-9",
+   "category": "junction",
+   "kind": "tee",
+   "col": 6,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "CK-423",
+   "category": "valve",
+   "kind": "check",
+   "col": 7,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-10",
+   "category": "junction",
+   "kind": "tee",
+   "col": 8,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-441",
+   "category": "valve",
+   "kind": "gate",
+   "col": 7,
+   "row": -1,
+   "role": "bypass",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-11",
+   "category": "junction",
+   "kind": "tee",
+   "col": 9,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-444",
+   "category": "valve",
+   "kind": "gate",
+   "col": 9,
+   "row": -1,
+   "role": "vent",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "VENT-3",
+   "category": "terminal",
+   "kind": "vent",
+   "col": 9,
+   "row": -2,
+   "role": "",
+   "state": "open",
+   "label": "VENT",
+   "orient": "h"
+  },
+  {
+   "id": "H-415",
+   "category": "source",
+   "kind": "header",
+   "col": 10,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "FROM SULFURIC ACID HDR",
+   "orient": "h"
+  }
+ ],
+ "edges": [
+  {
+   "a": "P-407",
+   "b": "V-419",
+   "line": "",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-419",
+   "b": "DRAIN-1",
+   "line": "",
+   "route": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "P-407",
+   "b": "J-1",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-1",
+   "b": "V-420",
+   "line": "",
+   "route": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-420",
+   "b": "DRAIN-2",
+   "line": "",
+   "route": [
+    [
+     -1,
+     1
+    ],
+    [
+     -1,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "J-1",
+   "b": "V-421",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -1,
+     0
+    ],
+    [
+     -2,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-421",
+   "b": "J-2",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -2,
+     0
+    ],
+    [
+     -3,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-2",
+   "b": "V-424",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -3,
+     0
+    ],
+    [
+     -4,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-424",
+   "b": "FV-422",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -4,
+     0
+    ],
+    [
+     -5,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "FV-422",
+   "b": "V-425",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -5,
+     0
+    ],
+    [
+     -6,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-425",
+   "b": "J-3",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -6,
+     0
+    ],
+    [
+     -7,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-2",
+   "b": "V-426",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -3,
+     0
+    ],
+    [
+     -3,
+     -1
+    ],
+    [
+     -5,
+     -1
+    ]
+   ]
+  },
+  {
+   "a": "V-426",
+   "b": "J-3",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -5,
+     -1
+    ],
+    [
+     -7,
+     -1
+    ],
+    [
+     -7,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-3",
+   "b": "J-4",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -7,
+     0
+    ],
+    [
+     -8,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-4",
+   "b": "V-428",
+   "line": "3\"-FG-7564",
+   "route": [
+    [
+     -8,
+     0
+    ],
+    [
+     -8,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-428",
+   "b": "H-412",
+   "line": "3\"-FG-7564",
+   "route": [
+    [
+     -8,
+     1
+    ],
+    [
+     -8,
+     3
+    ]
+   ]
+  },
+  {
+   "a": "J-4",
+   "b": "J-5",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -8,
+     0
+    ],
+    [
+     -9,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-5",
+   "b": "V-429",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -9,
+     0
+    ],
+    [
+     -10,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-429",
+   "b": "FV-424",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -10,
+     0
+    ],
+    [
+     -11,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "FV-424",
+   "b": "V-432",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -11,
+     0
+    ],
+    [
+     -12,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-432",
+   "b": "J-6",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -12,
+     0
+    ],
+    [
+     -13,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-5",
+   "b": "V-433",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -9,
+     0
+    ],
+    [
+     -9,
+     -1
+    ],
+    [
+     -11,
+     -1
+    ]
+   ]
+  },
+  {
+   "a": "V-433",
+   "b": "J-6",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -11,
+     -1
+    ],
+    [
+     -13,
+     -1
+    ],
+    [
+     -13,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-6",
+   "b": "V-434",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -13,
+     0
+    ],
+    [
+     -14,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-434",
+   "b": "K-411",
+   "line": "6\"-SW-2335",
+   "route": [
+    [
+     -14,
+     0
+    ],
+    [
+     -15,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "P-407",
+   "b": "CK-420",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "CK-420",
+   "b": "V-436",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-436",
+   "b": "J-7",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-7",
+   "b": "CK-422",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "CK-422",
+   "b": "J-8",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-7",
+   "b": "V-438",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     3,
+     0
+    ],
+    [
+     3,
+     -1
+    ],
+    [
+     4,
+     -1
+    ]
+   ]
+  },
+  {
+   "a": "V-438",
+   "b": "J-8",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     4,
+     -1
+    ],
+    [
+     5,
+     -1
+    ],
+    [
+     5,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-8",
+   "b": "J-9",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     5,
+     0
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-9",
+   "b": "CK-423",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "CK-423",
+   "b": "J-10",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     7,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-9",
+   "b": "V-441",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     -1
+    ],
+    [
+     7,
+     -1
+    ]
+   ]
+  },
+  {
+   "a": "V-441",
+   "b": "J-10",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     7,
+     -1
+    ],
+    [
+     8,
+     -1
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-10",
+   "b": "J-11",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     8,
+     0
+    ],
+    [
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-11",
+   "b": "V-444",
+   "line": "",
+   "route": [
+    [
+     9,
+     0
+    ],
+    [
+     9,
+     -1
+    ]
+   ]
+  },
+  {
+   "a": "V-444",
+   "b": "VENT-3",
+   "line": "",
+   "route": [
+    [
+     9,
+     -1
+    ],
+    [
+     9,
+     -2
+    ]
+   ]
+  },
+  {
+   "a": "J-11",
+   "b": "H-415",
+   "line": "2\"-SA-4170",
+   "route": [
+    [
+     9,
+     0
+    ],
+    [
+     10,
+     0
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+id = "click-argument-nargs-range"
+title = "Add min_args and max_args validation for Argument"
+summary = "Add min_args and max_args parameters to Argument to validate positional argument count limits for variadic arguments."
+category = "argument-behaviour"
+difficulty = "easy"
+keywords = ["argument", "min_args", "max_args", "nargs", "validation", "BadArgumentUsage"]
+feature_test_path = "tests/test_task_argument_nargs_range.py"
+generated_by = "gemini:gemini-3.5-flash"
+
+[[mutants]]
+name = "min_args_boundary_off_by_one"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "if self.min_args is not None and actual_count < self.min_args:"
+new = "if self.min_args is not None and actual_count <= self.min_args:"
+
+[[mutants]]
+name = "max_args_boundary_off_by_one"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "if self.max_args is not None and actual_count > self.max_args:"
+new = "if self.max_args is not None and actual_count >= self.max_args:"
+
+[[mutants]]
+name = "skip_init_nargs_validation"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "if (min_args is not None or max_args is not None) and 0 <= self.nargs <= 1:"
+new = "if False:"
+
+[[mutants]]
+name = "min_args_error_message_typo"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "\"Argument '{name}' requires at least {min_args}\""
+new = "\"Argument '{name}' requires minimum {min_args}\""

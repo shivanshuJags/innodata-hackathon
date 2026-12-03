@@ -1,0 +1,84 @@
+PLANT st-hard-10  (target equipment: P-719)
+
+EQUIPMENT AND VALVES:
+  CK-704: valve check
+  CK-705: valve check
+  CK-707: valve check
+  CK-710: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  FV-714: valve control
+  FV-717: valve control
+  H-717: source header, FROM FUEL GAS HDR
+  K-714: source compressor, AMMONIA
+  P-719: target pump
+  T-709: source tank, HP STEAM
+  T-711: source tank, HYDROGEN
+  V-715: valve gate, drawn closed
+  V-718: valve ball, drawn closed
+  V-719: valve ball, drawn open
+  V-721: valve globe, drawn open
+  V-724: valve globe, drawn closed
+  V-725: valve gate, drawn open
+  V-728: valve ball, drawn open
+  V-731: valve gate, drawn closed
+  V-733: valve gate, drawn closed
+  V-734: valve gate, drawn open
+  V-736: valve gate, drawn open
+  V-738: valve gate, drawn closed
+  V-739: valve gate, drawn closed
+  V-742: valve gate, drawn open
+  V-744: valve gate, drawn open
+  V-745: valve globe, drawn open
+  V-747: valve globe, drawn open
+  V-750: valve ball, drawn open
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-719 -- V-715
+  V-715 -- DRAIN-1
+  P-719 -- V-718   [line 4"-HS-5297]
+  V-718 -- J-1   [line 4"-HS-5297]
+  J-1 -- V-719   [line 4"-HS-5297]
+  V-719 -- FV-714   [line 4"-HS-5297]
+  FV-714 -- V-721   [line 4"-HS-5297]
+  V-721 -- J-2   [line 4"-HS-5297]
+  J-1 -- V-724   [line 4"-HS-5297]
+  V-724 -- J-2   [line 4"-HS-5297]
+  J-2 -- J-3   [line 4"-HS-5297]
+  J-3 -- V-725   [line 3"-AM-4674]
+  V-725 -- V-728   [line 3"-AM-4674]
+  V-728 -- K-714   [line 3"-AM-4674]
+  J-3 -- J-4   [line 4"-HS-5297]
+  J-4 -- V-731
+  V-731 -- VENT-2
+  J-4 -- J-5   [line 4"-HS-5297]
+  J-5 -- CK-704   [line 4"-HS-5297]
+  CK-704 -- J-6   [line 4"-HS-5297]
+  J-5 -- V-733   [line 4"-HS-5297]
+  V-733 -- J-6   [line 4"-HS-5297]
+  J-6 -- V-734   [line 4"-HS-5297]
+  V-734 -- V-736   [line 4"-HS-5297]
+  V-736 -- T-709   [line 4"-HS-5297]
+  P-719 -- CK-705   [line 6"-FG-8300]
+  CK-705 -- J-7   [line 6"-FG-8300]
+  J-7 -- V-738
+  V-738 -- VENT-3
+  J-7 -- J-8   [line 6"-FG-8300]
+  J-8 -- CK-707   [line 6"-FG-8300]
+  CK-707 -- J-9   [line 6"-FG-8300]
+  J-8 -- V-739   [line 6"-FG-8300]
+  V-739 -- J-9   [line 6"-FG-8300]
+  J-9 -- J-10   [line 6"-FG-8300]
+  J-10 -- V-742   [line 6"-FG-8300]
+  V-742 -- FV-717   [line 6"-FG-8300]
+  FV-717 -- V-744   [line 6"-FG-8300]
+  V-744 -- J-11   [line 6"-FG-8300]
+  J-10 -- V-745   [line 6"-FG-8300]
+  V-745 -- J-11   [line 6"-FG-8300]
+  J-11 -- J-12   [line 6"-FG-8300]
+  J-12 -- V-747   [line 6"-H-7632]
+  V-747 -- CK-710   [line 6"-H-7632]
+  CK-710 -- T-711   [line 6"-H-7632]
+  J-12 -- V-750   [line 6"-FG-8300]
+  V-750 -- H-717   [line 6"-FG-8300]

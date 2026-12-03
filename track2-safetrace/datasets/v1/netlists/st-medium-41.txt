@@ -1,0 +1,52 @@
+PLANT st-medium-41  (target equipment: F-609)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-609: target filter
+  FV-607: valve control
+  H-606: source header, FROM HP STEAM HDR
+  H-609: source header, FROM LP STEAM HDR
+  K-612: source compressor, NITROGEN
+  V-608: valve gate, drawn closed
+  V-609: valve ball, drawn closed
+  V-610: valve gate, drawn open
+  V-611: valve gate, drawn open
+  V-613: valve ball, drawn open
+  V-614: valve globe, drawn closed
+  V-616: valve gate, drawn open
+  V-618: valve gate, drawn open
+  V-620: valve globe, drawn closed
+  V-621: valve ball, drawn open
+  V-624: valve gate, drawn open
+  V-627: valve gate, drawn closed
+  V-630: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-609 -- V-608
+  V-608 -- DRAIN-1
+  F-609 -- J-1   [line 8"-HS-1974]
+  J-1 -- V-609
+  V-609 -- DRAIN-2
+  J-1 -- V-610   [line 8"-HS-1974]
+  V-610 -- J-2   [line 8"-HS-1974]
+  J-2 -- V-611   [line 8"-HS-1974]
+  V-611 -- FV-607   [line 8"-HS-1974]
+  FV-607 -- V-613   [line 8"-HS-1974]
+  V-613 -- J-3   [line 8"-HS-1974]
+  J-2 -- V-614   [line 8"-HS-1974]
+  V-614 -- J-3   [line 8"-HS-1974]
+  J-3 -- V-616   [line 8"-HS-1974]
+  V-616 -- V-618   [line 8"-HS-1974]
+  V-618 -- H-606   [line 8"-HS-1974]
+  F-609 -- V-620   [line 6"-LS-1352]
+  V-620 -- J-4   [line 6"-LS-1352]
+  J-4 -- V-621   [line 2"-N-1233]
+  V-621 -- V-624   [line 2"-N-1233]
+  V-624 -- K-612   [line 2"-N-1233]
+  J-4 -- J-5   [line 6"-LS-1352]
+  J-5 -- V-627
+  V-627 -- DRAIN-3
+  J-5 -- V-630   [line 6"-LS-1352]
+  V-630 -- H-609   [line 6"-LS-1352]

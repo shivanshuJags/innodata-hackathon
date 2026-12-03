@@ -1,0 +1,50 @@
+PLANT st-medium-13  (target equipment: D-509)
+
+EQUIPMENT AND VALVES:
+  D-509: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-523: valve control
+  H-517: source header, FROM FUEL GAS HDR
+  K-519: source compressor, HYDROGEN
+  T-509: source tank, AMMONIA
+  V-510: valve gate, drawn closed
+  V-513: valve ball, drawn open
+  V-515: valve gate, drawn open
+  V-518: valve ball, drawn open
+  V-521: valve globe, drawn closed
+  V-523: valve gate, drawn open
+  V-526: valve globe, drawn open
+  V-528: valve gate, drawn closed
+  V-531: valve ball, drawn open
+  V-532: valve globe, drawn open
+  V-533: valve gate, drawn closed
+  V-536: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-509 -- V-510
+  V-510 -- DRAIN-1
+  D-509 -- V-513   [line 6"-H-3285]
+  V-513 -- J-1   [line 6"-H-3285]
+  J-1 -- V-515   [line 6"-H-3285]
+  V-515 -- FV-523   [line 6"-H-3285]
+  FV-523 -- V-518   [line 6"-H-3285]
+  V-518 -- J-2   [line 6"-H-3285]
+  J-1 -- V-521   [line 6"-H-3285]
+  V-521 -- J-2   [line 6"-H-3285]
+  J-2 -- V-523   [line 6"-H-3285]
+  V-523 -- V-526   [line 6"-H-3285]
+  V-526 -- J-3   [line 6"-H-3285]
+  J-3 -- V-528
+  V-528 -- DRAIN-2
+  J-3 -- J-4   [line 6"-H-3285]
+  J-4 -- V-531   [line 4"-AM-5150]
+  V-531 -- T-509   [line 4"-AM-5150]
+  J-4 -- K-519   [line 6"-H-3285]
+  D-509 -- V-532   [line 8"-FG-4861]
+  V-532 -- J-5   [line 8"-FG-4861]
+  J-5 -- V-533
+  V-533 -- DRAIN-3
+  J-5 -- V-536   [line 8"-FG-4861]
+  V-536 -- H-517   [line 8"-FG-4861]

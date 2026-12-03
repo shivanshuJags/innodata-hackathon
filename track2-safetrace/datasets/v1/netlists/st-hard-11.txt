@@ -1,0 +1,68 @@
+PLANT st-hard-11  (target equipment: F-917)
+
+EQUIPMENT AND VALVES:
+  CK-912: valve check
+  CK-914: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  F-917: target filter
+  FV-902: valve control
+  FV-903: valve control
+  H-908: source header, FROM FUEL GAS HDR
+  T-911: source tank, SOUR WATER
+  T-913: source tank, INSTRUMENT AIR
+  V-921: valve gate, drawn closed
+  V-923: valve ball, drawn open
+  V-925: valve gate, drawn closed
+  V-928: valve globe, drawn open
+  V-931: valve gate, drawn open
+  V-932: valve gate, drawn open
+  V-933: valve gate, drawn open
+  V-936: valve globe, drawn closed
+  V-938: valve globe, drawn open
+  V-941: valve gate, drawn open
+  V-942: valve globe, drawn closed
+  V-944: valve ball, drawn closed
+  V-947: valve gate, drawn closed
+  V-949: valve gate, drawn closed
+  V-951: valve gate, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-917 -- V-921
+  V-921 -- DRAIN-1
+  F-917 -- V-923   [line 8"-IA-3580]
+  V-923 -- V-925   [line 8"-IA-3580]
+  V-925 -- V-928   [line 8"-IA-3580]
+  V-928 -- J-1   [line 8"-IA-3580]
+  J-1 -- V-931   [line 3"-SW-9403]
+  V-931 -- CK-912   [line 3"-SW-9403]
+  CK-912 -- T-911   [line 3"-SW-9403]
+  J-1 -- J-2   [line 8"-IA-3580]
+  J-2 -- V-932   [line 8"-IA-3580]
+  V-932 -- FV-902   [line 8"-IA-3580]
+  FV-902 -- V-933   [line 8"-IA-3580]
+  V-933 -- J-3   [line 8"-IA-3580]
+  J-2 -- V-936   [line 8"-IA-3580]
+  V-936 -- J-3   [line 8"-IA-3580]
+  J-3 -- J-4   [line 8"-IA-3580]
+  J-4 -- V-938   [line 8"-IA-3580]
+  V-938 -- FV-903   [line 8"-IA-3580]
+  FV-903 -- V-941   [line 8"-IA-3580]
+  V-941 -- J-5   [line 8"-IA-3580]
+  J-4 -- V-942   [line 8"-IA-3580]
+  V-942 -- J-5   [line 8"-IA-3580]
+  J-5 -- J-6   [line 8"-IA-3580]
+  J-6 -- V-944
+  V-944 -- DRAIN-2
+  J-6 -- T-913   [line 8"-IA-3580]
+  F-917 -- J-7   [line 3"-FG-5036]
+  J-7 -- CK-914   [line 3"-FG-5036]
+  CK-914 -- J-8   [line 3"-FG-5036]
+  J-7 -- V-947   [line 3"-FG-5036]
+  V-947 -- J-8   [line 3"-FG-5036]
+  J-8 -- J-9   [line 3"-FG-5036]
+  J-9 -- V-949
+  V-949 -- VENT-3
+  J-9 -- V-951   [line 3"-FG-5036]
+  V-951 -- H-908   [line 3"-FG-5036]

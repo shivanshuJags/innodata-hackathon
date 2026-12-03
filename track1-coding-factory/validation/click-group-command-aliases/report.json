@@ -1,0 +1,21 @@
+{
+ "task": "click-group-command-aliases",
+ "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+ "validated_at": "2026-11-27T15:25:38+00:00",
+ "lists": {
+  "fail_to_pass": 11,
+  "pass_to_pass": 2410,
+  "seconds": 25.3,
+  "diagnostics": {
+   "feature_passing_at_base": [
+    "tests/test_task_group_command_aliases.py::test_get_command_direct_command",
+    "tests/test_task_group_command_aliases.py::test_get_command_unknown_name"
+   ],
+   "base_feature_log": "mmand]\n        | None = None,\n        invoke_without_command: bool = False,\n        no_args_is_help: bool | None = None,\n        subcommand_metavar: str | None = None,\n        chain: bool = False,\n        result_callback: t.Callable[..., t.Any] | None = None,\n        **kwargs: t.Any,\n    ) -> None:\n>       super().__init__(name, **kwargs)\nE       TypeError: Command.__init__() got an unexpected keyword argument 'aliases'\n\nsrc/click/core.py:1743: TypeError\n=========================== short test summary info ============================\nFAILED tests/test_task_group_command_aliases.py::test_group_init_aliases - Ty...\nFAILED tests/test_task_group_command_aliases.py::test_group_add_alias_method\nFAILED tests/test_task_group_command_aliases.py::test_get_command_alias_resolution\nFAILED tests/test_task_group_command_aliases.py::test_get_command_nonexistent_alias_target\nFAILED tests/test_task_group_command_aliases.py::test_canonical_precedence_over_alias\nFAILED tests/test_task_group_command_aliases.py::test_cli_runner_invoke_alias_with_args\nFAILED tests/test_task_group_command_aliases.py::test_chain_group_aliases - T...\nFAILED tests/test_task_group_command_aliases.py::test_nested_group_aliases - ...\nFAILED tests/test_task_group_command_aliases.py::test_add_alias_before_adding_command\nFAILED tests/test_task_group_command_aliases.py::test_direct_aliases_dict_mutation\nFAILED tests/test_task_group_command_aliases.py::test_no_such_command_error_for_invalid_alias\n11 failed, 2 passed in 0.80s\n"
+  }
+ },
+ "problems": [
+  "2 feature tests already pass at the base commit"
+ ],
+ "passed": false
+}

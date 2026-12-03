@@ -1,0 +1,55 @@
+PLANT st-medium-48  (target equipment: D-321)
+
+EQUIPMENT AND VALVES:
+  CK-316: valve check
+  D-321: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-307: valve control
+  H-321: source header, FROM INSTRUMENT AIR HDR
+  H-324: source header, FROM HOT WATER HDR
+  K-307: source compressor, SOUR WATER
+  V-317: valve gate, drawn closed
+  V-319: valve gate, drawn closed
+  V-322: valve gate, drawn open
+  V-325: valve ball, drawn open
+  V-326: valve globe, drawn open
+  V-329: valve globe, drawn closed
+  V-330: valve ball, drawn open
+  V-333: valve ball, drawn closed
+  V-335: valve gate, drawn closed
+  V-336: valve gate, drawn open
+  V-338: valve globe, drawn open
+  V-340: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-321 -- V-317
+  V-317 -- DRAIN-1
+  D-321 -- V-319   [line 2"-IA-3170]
+  V-319 -- V-322   [line 2"-IA-3170]
+  V-322 -- J-1   [line 2"-IA-3170]
+  J-1 -- V-325   [line 2"-IA-3170]
+  V-325 -- FV-307   [line 2"-IA-3170]
+  FV-307 -- V-326   [line 2"-IA-3170]
+  V-326 -- J-2   [line 2"-IA-3170]
+  J-1 -- V-329   [line 2"-IA-3170]
+  V-329 -- J-2   [line 2"-IA-3170]
+  J-2 -- V-330   [line 2"-IA-3170]
+  V-330 -- J-3   [line 2"-IA-3170]
+  J-3 -- V-333
+  V-333 -- DRAIN-2
+  J-3 -- H-321   [line 2"-IA-3170]
+  D-321 -- J-4   [line 2"-SW-4698]
+  J-4 -- V-335
+  V-335 -- DRAIN-3
+  J-4 -- J-5   [line 2"-SW-4698]
+  J-5 -- CK-316   [line 2"-SW-4698]
+  CK-316 -- J-6   [line 2"-SW-4698]
+  J-5 -- V-336   [line 2"-SW-4698]
+  V-336 -- J-6   [line 2"-SW-4698]
+  J-6 -- V-338   [line 2"-SW-4698]
+  V-338 -- J-7   [line 2"-SW-4698]
+  J-7 -- V-340   [line 4"-HW-3540]
+  V-340 -- H-324   [line 4"-HW-3540]
+  J-7 -- K-307   [line 2"-SW-4698]

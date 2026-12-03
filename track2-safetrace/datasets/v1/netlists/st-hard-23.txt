@@ -1,0 +1,68 @@
+PLANT st-hard-23  (target equipment: D-204)
+
+EQUIPMENT AND VALVES:
+  D-204: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-213: valve control
+  FV-215: valve control
+  H-203: source header, FROM CAUSTIC 25% HDR
+  K-209: source compressor, INSTRUMENT AIR
+  K-211: source compressor, NITROGEN
+  T-220: source tank, CRUDE OIL
+  V-205: valve gate, drawn closed
+  V-208: valve ball, drawn open
+  V-211: valve ball, drawn open
+  V-213: valve globe, drawn closed
+  V-216: valve globe, drawn closed
+  V-217: valve gate, drawn open
+  V-218: valve gate, drawn open
+  V-221: valve ball, drawn open
+  V-224: valve ball, drawn open
+  V-226: valve gate, drawn open
+  V-229: valve globe, drawn open
+  V-231: valve ball, drawn closed
+  V-232: valve ball, drawn closed
+  V-233: valve gate, drawn open
+  V-236: valve gate, drawn closed
+  V-239: valve gate, drawn open
+  V-242: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-204 -- V-205
+  V-205 -- DRAIN-1
+  D-204 -- J-1   [line 8"-IA-8066]
+  J-1 -- V-208   [line 8"-IA-8066]
+  V-208 -- FV-213   [line 8"-IA-8066]
+  FV-213 -- V-211   [line 8"-IA-8066]
+  V-211 -- J-2   [line 8"-IA-8066]
+  J-1 -- V-213   [line 8"-IA-8066]
+  V-213 -- J-2   [line 8"-IA-8066]
+  J-2 -- V-216   [line 8"-IA-8066]
+  V-216 -- V-217   [line 8"-IA-8066]
+  V-217 -- J-3   [line 8"-IA-8066]
+  J-3 -- V-218   [line 8"-PC-4204]
+  V-218 -- V-221   [line 8"-PC-4204]
+  V-221 -- T-220   [line 8"-PC-4204]
+  J-3 -- J-4   [line 8"-IA-8066]
+  J-4 -- V-224   [line 8"-IA-8066]
+  V-224 -- FV-215   [line 8"-IA-8066]
+  FV-215 -- V-226   [line 8"-IA-8066]
+  V-226 -- J-5   [line 8"-IA-8066]
+  J-4 -- V-229   [line 8"-IA-8066]
+  V-229 -- J-5   [line 8"-IA-8066]
+  J-5 -- J-6   [line 8"-IA-8066]
+  J-6 -- V-231
+  V-231 -- DRAIN-2
+  J-6 -- K-209   [line 8"-IA-8066]
+  D-204 -- J-7   [line 2"-CS-2956]
+  J-7 -- V-232
+  V-232 -- DRAIN-3
+  J-7 -- V-233   [line 2"-CS-2956]
+  V-233 -- J-8   [line 2"-CS-2956]
+  J-8 -- V-236   [line 6"-N-1382]
+  V-236 -- V-239   [line 6"-N-1382]
+  V-239 -- K-211   [line 6"-N-1382]
+  J-8 -- V-242   [line 2"-CS-2956]
+  V-242 -- H-203   [line 2"-CS-2956]

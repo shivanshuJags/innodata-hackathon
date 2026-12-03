@@ -1,0 +1,53 @@
+PLANT st-medium-40  (target equipment: F-903)
+
+EQUIPMENT AND VALVES:
+  CK-919: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  F-903: target filter
+  FV-917: valve control
+  H-909: source header, FROM HP STEAM HDR
+  H-910: source header, FROM CRUDE OIL HDR
+  K-911: source compressor, FUEL GAS
+  V-923: valve gate, drawn closed
+  V-926: valve ball, drawn open
+  V-927: valve ball, drawn closed
+  V-928: valve ball, drawn open
+  V-930: valve gate, drawn closed
+  V-932: valve gate, drawn open
+  V-935: valve ball, drawn open
+  V-936: valve gate, drawn open
+  V-937: valve globe, drawn open
+  V-938: valve ball, drawn closed
+  V-939: valve globe, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-903 -- V-923
+  V-923 -- DRAIN-1
+  F-903 -- V-926   [line 8"-HS-6131]
+  V-926 -- J-1   [line 8"-HS-6131]
+  J-1 -- V-927
+  V-927 -- DRAIN-2
+  J-1 -- V-928   [line 8"-HS-6131]
+  V-928 -- J-2   [line 8"-HS-6131]
+  J-2 -- CK-919   [line 8"-HS-6131]
+  CK-919 -- J-3   [line 8"-HS-6131]
+  J-2 -- V-930   [line 8"-HS-6131]
+  V-930 -- J-3   [line 8"-HS-6131]
+  J-3 -- H-909   [line 8"-HS-6131]
+  F-903 -- J-4   [line 6"-PC-8101]
+  J-4 -- V-932   [line 3"-FG-4946]
+  V-932 -- K-911   [line 3"-FG-4946]
+  J-4 -- J-5   [line 6"-PC-8101]
+  J-5 -- V-935   [line 6"-PC-8101]
+  V-935 -- FV-917   [line 6"-PC-8101]
+  FV-917 -- V-936   [line 6"-PC-8101]
+  V-936 -- J-6   [line 6"-PC-8101]
+  J-5 -- V-937   [line 6"-PC-8101]
+  V-937 -- J-6   [line 6"-PC-8101]
+  J-6 -- J-7   [line 6"-PC-8101]
+  J-7 -- V-938
+  V-938 -- VENT-3
+  J-7 -- V-939   [line 6"-PC-8101]
+  V-939 -- H-910   [line 6"-PC-8101]

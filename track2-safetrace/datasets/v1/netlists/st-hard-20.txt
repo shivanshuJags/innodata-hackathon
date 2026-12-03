@@ -1,0 +1,79 @@
+PLANT st-hard-20  (target equipment: E-506)
+
+EQUIPMENT AND VALVES:
+  CK-506: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-506: target exchanger
+  FV-516: valve control
+  FV-519: valve control
+  FV-522: valve control
+  H-513: source header, FROM AMMONIA HDR
+  H-514: source header, FROM SOUR WATER HDR
+  K-515: source compressor, HYDROGEN
+  T-511: source tank, CRUDE OIL
+  V-513: valve ball, drawn closed
+  V-516: valve gate, drawn closed
+  V-518: valve gate, drawn closed
+  V-521: valve gate, drawn open
+  V-524: valve gate, drawn closed
+  V-525: valve ball, drawn open
+  V-528: valve ball, drawn open
+  V-531: valve ball, drawn open
+  V-532: valve globe, drawn open
+  V-534: valve gate, drawn open
+  V-537: valve gate, drawn open
+  V-540: valve globe, drawn closed
+  V-541: valve gate, drawn open
+  V-542: valve gate, drawn open
+  V-543: valve gate, drawn open
+  V-546: valve globe, drawn closed
+  V-549: valve gate, drawn closed
+  V-550: valve gate, drawn open
+  V-552: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-506 -- V-513
+  V-513 -- DRAIN-1
+  E-506 -- J-1   [line 8"-AM-9062]
+  J-1 -- V-516
+  V-516 -- DRAIN-2
+  J-1 -- V-518   [line 8"-AM-9062]
+  V-518 -- V-521   [line 8"-AM-9062]
+  V-521 -- V-524   [line 8"-AM-9062]
+  V-524 -- V-525   [line 8"-AM-9062]
+  V-525 -- J-2   [line 8"-AM-9062]
+  J-2 -- V-528   [line 8"-AM-9062]
+  V-528 -- FV-516   [line 8"-AM-9062]
+  FV-516 -- V-531   [line 8"-AM-9062]
+  V-531 -- J-3   [line 8"-AM-9062]
+  J-2 -- V-532   [line 8"-AM-9062]
+  V-532 -- J-3   [line 8"-AM-9062]
+  J-3 -- J-4   [line 8"-AM-9062]
+  J-4 -- V-534   [line 8"-AM-9062]
+  V-534 -- FV-519   [line 8"-AM-9062]
+  FV-519 -- V-537   [line 8"-AM-9062]
+  V-537 -- J-5   [line 8"-AM-9062]
+  J-4 -- V-540   [line 8"-AM-9062]
+  V-540 -- J-5   [line 8"-AM-9062]
+  J-5 -- H-513   [line 8"-AM-9062]
+  E-506 -- J-6   [line 8"-SW-1849]
+  J-6 -- V-541   [line 8"-H-1890]
+  V-541 -- K-515   [line 8"-H-1890]
+  J-6 -- J-7   [line 8"-SW-1849]
+  J-7 -- V-542   [line 8"-SW-1849]
+  V-542 -- FV-522   [line 8"-SW-1849]
+  FV-522 -- V-543   [line 8"-SW-1849]
+  V-543 -- J-8   [line 8"-SW-1849]
+  J-7 -- V-546   [line 8"-SW-1849]
+  V-546 -- J-8   [line 8"-SW-1849]
+  J-8 -- J-9   [line 8"-SW-1849]
+  J-9 -- V-549
+  V-549 -- DRAIN-3
+  J-9 -- V-550   [line 8"-SW-1849]
+  V-550 -- J-10   [line 8"-SW-1849]
+  J-10 -- V-552   [line 8"-PC-1199]
+  V-552 -- CK-506   [line 8"-PC-1199]
+  CK-506 -- T-511   [line 8"-PC-1199]
+  J-10 -- H-514   [line 8"-SW-1849]

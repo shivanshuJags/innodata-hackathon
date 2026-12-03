@@ -1,0 +1,39 @@
+PLANT st-easy-46  (target equipment: P-705)
+
+EQUIPMENT AND VALVES:
+  CK-708: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-704: source header, FROM NITROGEN HDR
+  K-712: source compressor, HP STEAM
+  P-705: target pump
+  T-722: source tank, CRUDE OIL
+  V-705: valve ball, drawn closed
+  V-708: valve ball, drawn open
+  V-709: valve ball, drawn open
+  V-710: valve globe, drawn open
+  V-713: valve gate, drawn closed
+  V-714: valve gate, drawn closed
+  V-715: valve ball, drawn open
+  V-717: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-705 -- V-705
+  V-705 -- DRAIN-1
+  P-705 -- V-708   [line 6"-HS-8628]
+  V-708 -- V-709   [line 6"-HS-8628]
+  V-709 -- J-1   [line 6"-HS-8628]
+  J-1 -- V-710   [line 2"-PC-6498]
+  V-710 -- CK-708   [line 2"-PC-6498]
+  CK-708 -- T-722   [line 2"-PC-6498]
+  J-1 -- J-2   [line 6"-HS-8628]
+  J-2 -- V-713
+  V-713 -- VENT-2
+  J-2 -- K-712   [line 6"-HS-8628]
+  P-705 -- J-3   [line 2"-N-7043]
+  J-3 -- V-714
+  V-714 -- DRAIN-3
+  J-3 -- V-715   [line 2"-N-7043]
+  V-715 -- V-717   [line 2"-N-7043]
+  V-717 -- H-704   [line 2"-N-7043]

@@ -1,0 +1,53 @@
+PLANT st-medium-15  (target equipment: E-120)
+
+EQUIPMENT AND VALVES:
+  CK-105: valve check
+  CK-106: valve check
+  CK-108: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-120: target exchanger
+  H-120: source header, FROM CRUDE OIL HDR
+  H-122: source header, FROM SULFURIC ACID HDR
+  K-109: source compressor, INSTRUMENT AIR
+  V-111: valve ball, drawn closed
+  V-113: valve ball, drawn open
+  V-115: valve globe, drawn open
+  V-116: valve gate, drawn open
+  V-117: valve gate, drawn closed
+  V-118: valve gate, drawn open
+  V-120: valve ball, drawn closed
+  V-122: valve gate, drawn closed
+  V-124: valve ball, drawn open
+  V-126: valve globe, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-120 -- V-111
+  V-111 -- DRAIN-1
+  E-120 -- V-113   [line 3"-PC-6819]
+  V-113 -- V-115   [line 3"-PC-6819]
+  V-115 -- J-1   [line 3"-PC-6819]
+  J-1 -- CK-105   [line 3"-PC-6819]
+  CK-105 -- J-2   [line 3"-PC-6819]
+  J-1 -- V-116   [line 3"-PC-6819]
+  V-116 -- J-2   [line 3"-PC-6819]
+  J-2 -- J-3   [line 3"-PC-6819]
+  J-3 -- V-117
+  V-117 -- DRAIN-2
+  J-3 -- J-4   [line 3"-PC-6819]
+  J-4 -- V-118   [line 2"-IA-5695]
+  V-118 -- CK-106   [line 2"-IA-5695]
+  CK-106 -- K-109   [line 2"-IA-5695]
+  J-4 -- H-120   [line 3"-PC-6819]
+  E-120 -- J-5   [line 8"-SA-4807]
+  J-5 -- V-120
+  V-120 -- DRAIN-3
+  J-5 -- J-6   [line 8"-SA-4807]
+  J-6 -- CK-108   [line 8"-SA-4807]
+  CK-108 -- J-7   [line 8"-SA-4807]
+  J-6 -- V-122   [line 8"-SA-4807]
+  V-122 -- J-7   [line 8"-SA-4807]
+  J-7 -- V-124   [line 8"-SA-4807]
+  V-124 -- V-126   [line 8"-SA-4807]
+  V-126 -- H-122   [line 8"-SA-4807]

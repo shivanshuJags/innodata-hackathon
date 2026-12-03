@@ -1,0 +1,308 @@
+{
+ "plant": "st-medium-1",
+ "level": "L2",
+ "target": "E-210",
+ "nodes": {
+  "E-210": {
+   "category": "target",
+   "kind": "exchanger",
+   "role": "",
+   "state": "open"
+  },
+  "V-211": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-1": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "J-1": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-217": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-2": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-213": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "J-3": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-216": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "vent",
+   "state": "closed"
+  },
+  "VENT-2": {
+   "category": "terminal",
+   "kind": "vent",
+   "role": "",
+   "state": "open"
+  },
+  "V-218": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-221": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-4": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "K-205": {
+   "category": "source",
+   "kind": "compressor",
+   "role": "",
+   "state": "open"
+  },
+  "V-224": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "branch",
+   "state": "open"
+  },
+  "H-213": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  },
+  "V-225": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-226": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-5": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-228": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "inline",
+   "state": "open"
+  },
+  "FV-219": {
+   "category": "valve",
+   "kind": "control",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-230": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-6": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-233": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "J-7": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-236": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "vent",
+   "state": "closed"
+  },
+  "VENT-3": {
+   "category": "terminal",
+   "kind": "vent",
+   "role": "",
+   "state": "open"
+  },
+  "H-216": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  }
+ },
+ "edges": [
+  [
+   "E-210",
+   "V-211"
+  ],
+  [
+   "V-211",
+   "DRAIN-1"
+  ],
+  [
+   "E-210",
+   "J-1"
+  ],
+  [
+   "J-1",
+   "CK-217"
+  ],
+  [
+   "CK-217",
+   "J-2"
+  ],
+  [
+   "J-1",
+   "V-213"
+  ],
+  [
+   "V-213",
+   "J-2"
+  ],
+  [
+   "J-2",
+   "J-3"
+  ],
+  [
+   "J-3",
+   "V-216"
+  ],
+  [
+   "V-216",
+   "VENT-2"
+  ],
+  [
+   "J-3",
+   "V-218"
+  ],
+  [
+   "V-218",
+   "V-221"
+  ],
+  [
+   "V-221",
+   "J-4"
+  ],
+  [
+   "J-4",
+   "V-224"
+  ],
+  [
+   "V-224",
+   "K-205"
+  ],
+  [
+   "J-4",
+   "H-213"
+  ],
+  [
+   "E-210",
+   "V-225"
+  ],
+  [
+   "V-225",
+   "V-226"
+  ],
+  [
+   "V-226",
+   "J-5"
+  ],
+  [
+   "J-5",
+   "V-228"
+  ],
+  [
+   "V-228",
+   "FV-219"
+  ],
+  [
+   "FV-219",
+   "V-230"
+  ],
+  [
+   "V-230",
+   "J-6"
+  ],
+  [
+   "J-5",
+   "V-233"
+  ],
+  [
+   "V-233",
+   "J-6"
+  ],
+  [
+   "J-6",
+   "J-7"
+  ],
+  [
+   "J-7",
+   "V-236"
+  ],
+  [
+   "V-236",
+   "VENT-3"
+  ],
+  [
+   "J-7",
+   "H-216"
+  ]
+ ],
+ "answer_field": "sources",
+ "expected": {
+  "sources": [
+   "H-213",
+   "H-216",
+   "K-205"
+  ]
+ },
+ "oracle": {
+  "sources": [
+   "H-213",
+   "H-216",
+   "K-205"
+  ]
+ }
+}

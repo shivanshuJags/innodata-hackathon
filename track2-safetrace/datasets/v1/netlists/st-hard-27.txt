@@ -1,0 +1,78 @@
+PLANT st-hard-27  (target equipment: F-511)
+
+EQUIPMENT AND VALVES:
+  CK-507: valve check
+  CK-508: valve check
+  CK-511: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-511: target filter
+  FV-520: valve control
+  H-508: source header, FROM CAUSTIC 25% HDR
+  H-510: source header, FROM FUEL GAS HDR
+  H-512: source header, FROM HOT WATER HDR
+  T-516: source tank, HYDROGEN
+  V-522: valve gate, drawn closed
+  V-525: valve gate, drawn open
+  V-527: valve gate, drawn open
+  V-528: valve gate, drawn closed
+  V-531: valve gate, drawn closed
+  V-533: valve globe, drawn closed
+  V-534: valve ball, drawn open
+  V-535: valve gate, drawn closed
+  V-538: valve globe, drawn open
+  V-539: valve gate, drawn closed
+  V-542: valve globe, drawn open
+  V-543: valve gate, drawn open
+  V-544: valve gate, drawn closed
+  V-547: valve ball, drawn closed
+  V-548: valve gate, drawn open
+  V-551: valve globe, drawn open
+  V-552: valve globe, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-511 -- V-522
+  V-522 -- DRAIN-1
+  F-511 -- V-525   [line 6"-FG-6729]
+  V-525 -- V-527   [line 6"-FG-6729]
+  V-527 -- J-1   [line 6"-FG-6729]
+  J-1 -- CK-507   [line 6"-FG-6729]
+  CK-507 -- J-2   [line 6"-FG-6729]
+  J-1 -- V-528   [line 6"-FG-6729]
+  V-528 -- J-2   [line 6"-FG-6729]
+  J-2 -- J-3   [line 6"-FG-6729]
+  J-3 -- V-531
+  V-531 -- VENT-2
+  J-3 -- J-4   [line 6"-FG-6729]
+  J-4 -- V-533   [line 4"-H-7812]
+  V-533 -- V-534   [line 4"-H-7812]
+  V-534 -- T-516   [line 4"-H-7812]
+  J-4 -- J-5   [line 6"-FG-6729]
+  J-5 -- V-535   [line 4"-CS-9461]
+  V-535 -- V-538   [line 4"-CS-9461]
+  V-538 -- H-508   [line 4"-CS-9461]
+  J-5 -- J-6   [line 6"-FG-6729]
+  J-6 -- CK-508   [line 6"-FG-6729]
+  CK-508 -- J-7   [line 6"-FG-6729]
+  J-6 -- V-539   [line 6"-FG-6729]
+  V-539 -- J-7   [line 6"-FG-6729]
+  J-7 -- H-510   [line 6"-FG-6729]
+  F-511 -- V-542   [line 2"-HW-5947]
+  V-542 -- V-543   [line 2"-HW-5947]
+  V-543 -- J-8   [line 2"-HW-5947]
+  J-8 -- CK-511   [line 2"-HW-5947]
+  CK-511 -- J-9   [line 2"-HW-5947]
+  J-8 -- V-544   [line 2"-HW-5947]
+  V-544 -- J-9   [line 2"-HW-5947]
+  J-9 -- J-10   [line 2"-HW-5947]
+  J-10 -- V-547
+  V-547 -- DRAIN-3
+  J-10 -- J-11   [line 2"-HW-5947]
+  J-11 -- V-548   [line 2"-HW-5947]
+  V-548 -- FV-520   [line 2"-HW-5947]
+  FV-520 -- V-551   [line 2"-HW-5947]
+  V-551 -- J-12   [line 2"-HW-5947]
+  J-11 -- V-552   [line 2"-HW-5947]
+  V-552 -- J-12   [line 2"-HW-5947]
+  J-12 -- H-512   [line 2"-HW-5947]

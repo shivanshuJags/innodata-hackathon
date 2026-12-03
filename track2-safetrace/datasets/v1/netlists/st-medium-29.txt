@@ -1,0 +1,52 @@
+PLANT st-medium-29  (target equipment: P-623)
+
+EQUIPMENT AND VALVES:
+  CK-602: valve check
+  CK-603: valve check
+  CK-604: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-608: source header, FROM SOUR WATER HDR
+  H-610: source header, FROM CRUDE OIL HDR
+  P-623: target pump
+  T-605: source tank, LP STEAM
+  V-618: valve gate, drawn closed
+  V-620: valve ball, drawn closed
+  V-622: valve ball, drawn open
+  V-624: valve globe, drawn open
+  V-627: valve gate, drawn open
+  V-628: valve ball, drawn open
+  V-631: valve globe, drawn open
+  V-633: valve gate, drawn closed
+  V-634: valve gate, drawn closed
+  V-635: valve ball, drawn open
+  V-636: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-623 -- V-618
+  V-618 -- DRAIN-1
+  P-623 -- J-1   [line 3"-SW-4595]
+  J-1 -- V-620
+  V-620 -- DRAIN-2
+  J-1 -- V-622   [line 3"-SW-4595]
+  V-622 -- V-624   [line 3"-SW-4595]
+  V-624 -- V-627   [line 3"-SW-4595]
+  V-627 -- V-628   [line 3"-SW-4595]
+  V-628 -- H-608   [line 3"-SW-4595]
+  P-623 -- CK-602   [line 2"-PC-7518]
+  CK-602 -- V-631   [line 2"-PC-7518]
+  V-631 -- J-2   [line 2"-PC-7518]
+  J-2 -- CK-603   [line 2"-PC-7518]
+  CK-603 -- J-3   [line 2"-PC-7518]
+  J-2 -- V-633   [line 2"-PC-7518]
+  V-633 -- J-3   [line 2"-PC-7518]
+  J-3 -- J-4   [line 2"-PC-7518]
+  J-4 -- V-634   [line 2"-LS-6043]
+  V-634 -- CK-604   [line 2"-LS-6043]
+  CK-604 -- T-605   [line 2"-LS-6043]
+  J-4 -- V-635   [line 2"-PC-7518]
+  V-635 -- J-5   [line 2"-PC-7518]
+  J-5 -- V-636
+  V-636 -- DRAIN-3
+  J-5 -- H-610   [line 2"-PC-7518]

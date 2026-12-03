@@ -1,0 +1,379 @@
+{
+ "plant": "st-hard-1",
+ "level": "L1",
+ "target": "E-210",
+ "nodes": {
+  "E-210": {
+   "category": "target",
+   "kind": "exchanger",
+   "role": "",
+   "state": "open"
+  },
+  "V-211": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-1": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "V-213": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-215": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-1": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-216": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "vent",
+   "state": "closed"
+  },
+  "VENT-2": {
+   "category": "terminal",
+   "kind": "vent",
+   "role": "",
+   "state": "open"
+  },
+  "V-217": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-2": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-214": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-3": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-220": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "open"
+  },
+  "J-4": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "H-220": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  },
+  "V-223": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "branch",
+   "state": "open"
+  },
+  "V-225": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "branch",
+   "state": "open"
+  },
+  "T-215": {
+   "category": "source",
+   "kind": "tank",
+   "role": "",
+   "state": "open"
+  },
+  "J-5": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-217": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-6": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-226": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "V-229": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-7": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-230": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "FV-218": {
+   "category": "valve",
+   "kind": "control",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-231": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-8": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-234": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "V-237": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "inline",
+   "state": "closed"
+  },
+  "J-9": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-239": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "vent",
+   "state": "closed"
+  },
+  "VENT-3": {
+   "category": "terminal",
+   "kind": "vent",
+   "role": "",
+   "state": "open"
+  },
+  "K-221": {
+   "category": "source",
+   "kind": "compressor",
+   "role": "",
+   "state": "open"
+  }
+ },
+ "edges": [
+  [
+   "E-210",
+   "V-211"
+  ],
+  [
+   "V-211",
+   "DRAIN-1"
+  ],
+  [
+   "E-210",
+   "V-213"
+  ],
+  [
+   "V-213",
+   "V-215"
+  ],
+  [
+   "V-215",
+   "J-1"
+  ],
+  [
+   "J-1",
+   "V-216"
+  ],
+  [
+   "V-216",
+   "VENT-2"
+  ],
+  [
+   "J-1",
+   "V-217"
+  ],
+  [
+   "V-217",
+   "J-2"
+  ],
+  [
+   "J-2",
+   "CK-214"
+  ],
+  [
+   "CK-214",
+   "J-3"
+  ],
+  [
+   "J-2",
+   "V-220"
+  ],
+  [
+   "V-220",
+   "J-3"
+  ],
+  [
+   "J-3",
+   "J-4"
+  ],
+  [
+   "J-4",
+   "V-223"
+  ],
+  [
+   "V-223",
+   "V-225"
+  ],
+  [
+   "V-225",
+   "H-220"
+  ],
+  [
+   "J-4",
+   "T-215"
+  ],
+  [
+   "E-210",
+   "J-5"
+  ],
+  [
+   "J-5",
+   "CK-217"
+  ],
+  [
+   "CK-217",
+   "J-6"
+  ],
+  [
+   "J-5",
+   "V-226"
+  ],
+  [
+   "V-226",
+   "J-6"
+  ],
+  [
+   "J-6",
+   "V-229"
+  ],
+  [
+   "V-229",
+   "J-7"
+  ],
+  [
+   "J-7",
+   "V-230"
+  ],
+  [
+   "V-230",
+   "FV-218"
+  ],
+  [
+   "FV-218",
+   "V-231"
+  ],
+  [
+   "V-231",
+   "J-8"
+  ],
+  [
+   "J-7",
+   "V-234"
+  ],
+  [
+   "V-234",
+   "J-8"
+  ],
+  [
+   "J-8",
+   "V-237"
+  ],
+  [
+   "V-237",
+   "J-9"
+  ],
+  [
+   "J-9",
+   "V-239"
+  ],
+  [
+   "V-239",
+   "VENT-3"
+  ],
+  [
+   "J-9",
+   "K-221"
+  ]
+ ],
+ "variant": "closed",
+ "answer_field": "valves",
+ "expected": {
+  "valves": [
+   "V-211",
+   "V-216",
+   "V-226",
+   "V-234",
+   "V-237",
+   "V-239"
+  ]
+ },
+ "oracle": {
+  "valves": [
+   "V-211",
+   "V-216",
+   "V-226",
+   "V-234",
+   "V-237",
+   "V-239"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+PLANT st-medium-22  (target equipment: E-404)
+
+EQUIPMENT AND VALVES:
+  CK-417: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  E-404: target exchanger
+  H-420: source header, FROM CRUDE OIL HDR
+  K-413: source compressor, HOT WATER
+  K-414: source compressor, HYDROGEN
+  V-421: valve gate, drawn closed
+  V-423: valve gate, drawn open
+  V-425: valve gate, drawn closed
+  V-427: valve gate, drawn open
+  V-430: valve ball, drawn open
+  V-432: valve ball, drawn closed
+  V-434: valve gate, drawn closed
+  V-437: valve gate, drawn closed
+  V-438: valve gate, drawn open
+  V-439: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-404 -- V-421
+  V-421 -- DRAIN-1
+  E-404 -- J-1   [line 3"-H-2827]
+  J-1 -- V-423   [line 3"-HW-7441]
+  V-423 -- K-413   [line 3"-HW-7441]
+  J-1 -- V-425   [line 3"-H-2827]
+  V-425 -- V-427   [line 3"-H-2827]
+  V-427 -- V-430   [line 3"-H-2827]
+  V-430 -- J-2   [line 3"-H-2827]
+  J-2 -- V-432
+  V-432 -- VENT-2
+  J-2 -- K-414   [line 3"-H-2827]
+  E-404 -- J-3   [line 8"-PC-7123]
+  J-3 -- CK-417   [line 8"-PC-7123]
+  CK-417 -- J-4   [line 8"-PC-7123]
+  J-3 -- V-434   [line 8"-PC-7123]
+  V-434 -- J-4   [line 8"-PC-7123]
+  J-4 -- V-437   [line 8"-PC-7123]
+  V-437 -- V-438   [line 8"-PC-7123]
+  V-438 -- J-5   [line 8"-PC-7123]
+  J-5 -- V-439
+  V-439 -- VENT-3
+  J-5 -- H-420   [line 8"-PC-7123]

@@ -1,0 +1,36 @@
+id = "click-option-help-groups"
+title = "Add help groups for organizing options in help output"
+summary = "Allow options to be assigned to custom named help groups so help pages display categorized option sections."
+category = "help-formatting"
+difficulty = "medium"
+keywords = ["option", "help", "help_group", "grouping", "formatting"]
+feature_test_path = "tests/test_task_option_help_groups.py"
+generated_by = "gemini:gemini-3.5-flash"
+
+[[mutants]]
+name = "ignore-help-group-ordering"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "        for group_name, opts in groups.items():"
+new = "        for group_name, opts in sorted(groups.items(), key=lambda x: (x[0] is None, x[0] or \"\")):"
+
+[[mutants]]
+name = "default-help-group-heading-wrong"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "                section_title = _(\"Options\") if group_name is None else group_name"
+new = "                section_title = \"Ungrouped Options\" if group_name is None else group_name"
+
+[[mutants]]
+name = "help-group-attribute-not-saved"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "        self.help_group = help_group"
+new = "        self.help_group = None"
+
+[[mutants]]
+name = "format-options-combines-all-groups"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "                help_group = getattr(param, \"help_group\", None)"
+new = "                help_group = None"

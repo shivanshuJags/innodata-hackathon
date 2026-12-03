@@ -1,0 +1,41 @@
+PLANT st-easy-33  (target equipment: E-411)
+
+EQUIPMENT AND VALVES:
+  CK-408: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-411: target exchanger
+  H-420: source header, FROM INSTRUMENT AIR HDR
+  H-421: source header, FROM CAUSTIC 25% HDR
+  K-419: source compressor, HP STEAM
+  V-413: valve ball, drawn closed
+  V-415: valve ball, drawn closed
+  V-418: valve gate, drawn open
+  V-419: valve ball, drawn open
+  V-420: valve ball, drawn open
+  V-421: valve ball, drawn closed
+  V-423: valve globe, drawn open
+  V-425: valve ball, drawn closed
+  V-427: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-411 -- V-413
+  V-413 -- DRAIN-1
+  E-411 -- J-1   [line 4"-IA-6234]
+  J-1 -- V-415
+  V-415 -- DRAIN-2
+  J-1 -- V-418   [line 4"-IA-6234]
+  V-418 -- V-419   [line 4"-IA-6234]
+  V-419 -- V-420   [line 4"-IA-6234]
+  V-420 -- H-420   [line 4"-IA-6234]
+  E-411 -- J-2   [line 8"-CS-7458]
+  J-2 -- V-421   [line 2"-HS-3440]
+  V-421 -- CK-408   [line 2"-HS-3440]
+  CK-408 -- K-419   [line 2"-HS-3440]
+  J-2 -- V-423   [line 8"-CS-7458]
+  V-423 -- J-3   [line 8"-CS-7458]
+  J-3 -- V-425
+  V-425 -- DRAIN-3
+  J-3 -- V-427   [line 8"-CS-7458]
+  V-427 -- H-421   [line 8"-CS-7458]

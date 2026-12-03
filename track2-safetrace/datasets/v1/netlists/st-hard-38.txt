@@ -1,0 +1,68 @@
+PLANT st-hard-38  (target equipment: F-705)
+
+EQUIPMENT AND VALVES:
+  CK-707: valve check
+  CK-710: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-705: target filter
+  FV-718: valve control
+  H-702: source header, FROM NITROGEN HDR
+  H-704: source header, FROM HP STEAM HDR
+  K-702: source compressor, SULFURIC ACID
+  V-721: valve ball, drawn closed
+  V-724: valve gate, drawn closed
+  V-726: valve gate, drawn closed
+  V-728: valve gate, drawn open
+  V-730: valve globe, drawn open
+  V-731: valve ball, drawn open
+  V-734: valve globe, drawn closed
+  V-737: valve gate, drawn closed
+  V-740: valve gate, drawn open
+  V-742: valve gate, drawn open
+  V-743: valve gate, drawn open
+  V-746: valve gate, drawn closed
+  V-747: valve ball, drawn open
+  V-750: valve ball, drawn open
+  V-751: valve gate, drawn closed
+  V-753: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-705 -- V-721
+  V-721 -- DRAIN-1
+  F-705 -- V-724   [line 6"-SA-3307]
+  V-724 -- J-1   [line 6"-SA-3307]
+  J-1 -- CK-707   [line 6"-SA-3307]
+  CK-707 -- J-2   [line 6"-SA-3307]
+  J-1 -- V-726   [line 6"-SA-3307]
+  V-726 -- J-2   [line 6"-SA-3307]
+  J-2 -- V-728   [line 6"-SA-3307]
+  V-728 -- J-3   [line 6"-SA-3307]
+  J-3 -- V-730   [line 6"-SA-3307]
+  V-730 -- FV-718   [line 6"-SA-3307]
+  FV-718 -- V-731   [line 6"-SA-3307]
+  V-731 -- J-4   [line 6"-SA-3307]
+  J-3 -- V-734   [line 6"-SA-3307]
+  V-734 -- J-4   [line 6"-SA-3307]
+  J-4 -- J-5   [line 6"-SA-3307]
+  J-5 -- V-737
+  V-737 -- VENT-2
+  J-5 -- V-740   [line 6"-SA-3307]
+  V-740 -- V-742   [line 6"-SA-3307]
+  V-742 -- K-702   [line 6"-SA-3307]
+  F-705 -- V-743   [line 3"-HS-6964]
+  V-743 -- J-6   [line 3"-HS-6964]
+  J-6 -- V-746
+  V-746 -- DRAIN-3
+  J-6 -- J-7   [line 3"-HS-6964]
+  J-7 -- V-747   [line 6"-N-3302]
+  V-747 -- V-750   [line 6"-N-3302]
+  V-750 -- H-702   [line 6"-N-3302]
+  J-7 -- J-8   [line 3"-HS-6964]
+  J-8 -- CK-710   [line 3"-HS-6964]
+  CK-710 -- J-9   [line 3"-HS-6964]
+  J-8 -- V-751   [line 3"-HS-6964]
+  V-751 -- J-9   [line 3"-HS-6964]
+  J-9 -- V-753   [line 3"-HS-6964]
+  V-753 -- H-704   [line 3"-HS-6964]

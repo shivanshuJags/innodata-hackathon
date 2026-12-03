@@ -1,0 +1,32 @@
+PLANT st-easy-28  (target equipment: P-321)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-320: source header, FROM INSTRUMENT AIR HDR
+  P-321: target pump
+  T-321: source tank, CRUDE OIL
+  V-315: valve gate, drawn closed
+  V-316: valve globe, drawn open
+  V-319: valve ball, drawn open
+  V-320: valve ball, drawn closed
+  V-323: valve ball, drawn open
+  V-324: valve ball, drawn open
+  V-326: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-321 -- V-315
+  V-315 -- DRAIN-1
+  P-321 -- V-316   [line 4"-PC-3120]
+  V-316 -- V-319   [line 4"-PC-3120]
+  V-319 -- J-1   [line 4"-PC-3120]
+  J-1 -- V-320
+  V-320 -- DRAIN-2
+  J-1 -- V-323   [line 4"-PC-3120]
+  V-323 -- T-321   [line 4"-PC-3120]
+  P-321 -- V-324   [line 3"-IA-7031]
+  V-324 -- J-2   [line 3"-IA-7031]
+  J-2 -- V-326
+  V-326 -- DRAIN-3
+  J-2 -- H-320   [line 3"-IA-7031]

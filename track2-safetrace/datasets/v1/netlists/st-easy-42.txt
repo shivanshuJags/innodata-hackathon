@@ -1,0 +1,37 @@
+PLANT st-easy-42  (target equipment: P-110)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  H-119: source header, FROM NITROGEN HDR
+  H-122: source header, FROM CRUDE OIL HDR
+  K-109: source compressor, SOUR WATER
+  P-110: target pump
+  V-110: valve ball, drawn closed
+  V-111: valve gate, drawn closed
+  V-113: valve ball, drawn open
+  V-116: valve gate, drawn open
+  V-118: valve gate, drawn closed
+  V-119: valve gate, drawn open
+  V-121: valve ball, drawn closed
+  V-124: valve gate, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-110 -- V-110
+  V-110 -- DRAIN-1
+  P-110 -- J-1   [line 6"-N-6574]
+  J-1 -- V-111
+  V-111 -- DRAIN-2
+  J-1 -- V-113   [line 6"-N-6574]
+  V-113 -- V-116   [line 6"-N-6574]
+  V-116 -- H-119   [line 6"-N-6574]
+  P-110 -- V-118   [line 2"-SW-5803]
+  V-118 -- V-119   [line 2"-SW-5803]
+  V-119 -- J-2   [line 2"-SW-5803]
+  J-2 -- V-121
+  V-121 -- VENT-3
+  J-2 -- J-3   [line 2"-SW-5803]
+  J-3 -- V-124   [line 4"-PC-3664]
+  V-124 -- H-122   [line 4"-PC-3664]
+  J-3 -- K-109   [line 2"-SW-5803]

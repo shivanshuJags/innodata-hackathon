@@ -1,0 +1,53 @@
+PLANT st-medium-39  (target equipment: E-514)
+
+EQUIPMENT AND VALVES:
+  CK-508: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-514: target exchanger
+  FV-510: valve control
+  H-511: source header, FROM HOT WATER HDR
+  K-514: source compressor, SOUR WATER
+  K-516: source compressor, INSTRUMENT AIR
+  V-506: valve gate, drawn closed
+  V-509: valve gate, drawn open
+  V-512: valve globe, drawn open
+  V-514: valve globe, drawn open
+  V-516: valve ball, drawn open
+  V-518: valve gate, drawn open
+  V-521: valve gate, drawn closed
+  V-523: valve gate, drawn open
+  V-526: valve gate, drawn open
+  V-529: valve gate, drawn open
+  V-532: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-514 -- V-506
+  V-506 -- DRAIN-1
+  E-514 -- J-1   [line 6"-IA-9410]
+  J-1 -- V-509   [line 6"-IA-9410]
+  V-509 -- FV-510   [line 6"-IA-9410]
+  FV-510 -- V-512   [line 6"-IA-9410]
+  V-512 -- J-2   [line 6"-IA-9410]
+  J-1 -- V-514   [line 6"-IA-9410]
+  V-514 -- J-2   [line 6"-IA-9410]
+  J-2 -- V-516   [line 6"-IA-9410]
+  V-516 -- J-3   [line 6"-IA-9410]
+  J-3 -- V-518   [line 3"-SW-9695]
+  V-518 -- K-514   [line 3"-SW-9695]
+  J-3 -- J-4   [line 6"-IA-9410]
+  J-4 -- V-521
+  V-521 -- DRAIN-2
+  J-4 -- V-523   [line 6"-IA-9410]
+  V-523 -- K-516   [line 6"-IA-9410]
+  E-514 -- J-5   [line 6"-HW-1554]
+  J-5 -- CK-508   [line 6"-HW-1554]
+  CK-508 -- J-6   [line 6"-HW-1554]
+  J-5 -- V-526   [line 6"-HW-1554]
+  V-526 -- J-6   [line 6"-HW-1554]
+  J-6 -- V-529   [line 6"-HW-1554]
+  V-529 -- J-7   [line 6"-HW-1554]
+  J-7 -- V-532
+  V-532 -- DRAIN-3
+  J-7 -- H-511   [line 6"-HW-1554]

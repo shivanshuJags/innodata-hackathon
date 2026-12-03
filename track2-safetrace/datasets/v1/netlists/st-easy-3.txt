@@ -1,0 +1,30 @@
+PLANT st-easy-3  (target equipment: E-907)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-907: target exchanger
+  H-921: source header, FROM NITROGEN HDR
+  K-921: source compressor, SULFURIC ACID
+  V-906: valve ball, drawn closed
+  V-908: valve gate, drawn open
+  V-911: valve globe, drawn open
+  V-913: valve ball, drawn closed
+  V-916: valve globe, drawn open
+  V-918: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-907 -- V-906
+  V-906 -- DRAIN-1
+  E-907 -- V-908   [line 2"-SA-3611]
+  V-908 -- V-911   [line 2"-SA-3611]
+  V-911 -- J-1   [line 2"-SA-3611]
+  J-1 -- V-913
+  V-913 -- VENT-2
+  J-1 -- K-921   [line 2"-SA-3611]
+  E-907 -- V-916   [line 4"-N-2596]
+  V-916 -- J-2   [line 4"-N-2596]
+  J-2 -- V-918
+  V-918 -- DRAIN-3
+  J-2 -- H-921   [line 4"-N-2596]

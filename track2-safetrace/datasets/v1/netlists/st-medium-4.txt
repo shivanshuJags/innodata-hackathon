@@ -1,0 +1,55 @@
+PLANT st-medium-4  (target equipment: E-507)
+
+EQUIPMENT AND VALVES:
+  CK-513: valve check
+  CK-515: valve check
+  CK-518: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  E-507: target exchanger
+  H-522: source header, FROM AMMONIA HDR
+  H-523: source header, FROM FUEL GAS HDR
+  H-525: source header, FROM SULFURIC ACID HDR
+  V-506: valve gate, drawn closed
+  V-507: valve gate, drawn open
+  V-508: valve ball, drawn open
+  V-509: valve ball, drawn closed
+  V-511: valve gate, drawn open
+  V-513: valve gate, drawn open
+  V-516: valve ball, drawn open
+  V-519: valve globe, drawn open
+  V-522: valve gate, drawn open
+  V-525: valve ball, drawn closed
+  V-528: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-507 -- V-506
+  V-506 -- DRAIN-1
+  E-507 -- V-507   [line 4"-AM-4169]
+  V-507 -- V-508   [line 4"-AM-4169]
+  V-508 -- J-1   [line 4"-AM-4169]
+  J-1 -- V-509
+  V-509 -- VENT-2
+  J-1 -- J-2   [line 4"-AM-4169]
+  J-2 -- CK-513   [line 4"-AM-4169]
+  CK-513 -- J-3   [line 4"-AM-4169]
+  J-2 -- V-511   [line 4"-AM-4169]
+  V-511 -- J-3   [line 4"-AM-4169]
+  J-3 -- V-513   [line 4"-AM-4169]
+  V-513 -- H-522   [line 4"-AM-4169]
+  E-507 -- V-516   [line 6"-SA-3643]
+  V-516 -- V-519   [line 6"-SA-3643]
+  V-519 -- J-4   [line 6"-SA-3643]
+  J-4 -- V-522   [line 3"-FG-2088]
+  V-522 -- CK-515   [line 3"-FG-2088]
+  CK-515 -- H-523   [line 3"-FG-2088]
+  J-4 -- J-5   [line 6"-SA-3643]
+  J-5 -- V-525
+  V-525 -- VENT-3
+  J-5 -- J-6   [line 6"-SA-3643]
+  J-6 -- CK-518   [line 6"-SA-3643]
+  CK-518 -- J-7   [line 6"-SA-3643]
+  J-6 -- V-528   [line 6"-SA-3643]
+  V-528 -- J-7   [line 6"-SA-3643]
+  J-7 -- H-525   [line 6"-SA-3643]

@@ -1,0 +1,34 @@
+PLANT st-easy-47  (target equipment: D-217)
+
+EQUIPMENT AND VALVES:
+  D-217: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  H-206: source header, FROM HP STEAM HDR
+  H-208: source header, FROM INSTRUMENT AIR HDR
+  V-211: valve gate, drawn closed
+  V-214: valve gate, drawn closed
+  V-217: valve ball, drawn open
+  V-218: valve gate, drawn open
+  V-219: valve gate, drawn open
+  V-220: valve ball, drawn open
+  V-223: valve ball, drawn closed
+  V-226: valve globe, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-217 -- V-211
+  V-211 -- DRAIN-1
+  D-217 -- J-1   [line 3"-HS-4895]
+  J-1 -- V-214
+  V-214 -- DRAIN-2
+  J-1 -- V-217   [line 3"-HS-4895]
+  V-217 -- V-218   [line 3"-HS-4895]
+  V-218 -- V-219   [line 3"-HS-4895]
+  V-219 -- H-206   [line 3"-HS-4895]
+  D-217 -- V-220   [line 8"-IA-9849]
+  V-220 -- J-2   [line 8"-IA-9849]
+  J-2 -- V-223
+  V-223 -- VENT-3
+  J-2 -- V-226   [line 8"-IA-9849]
+  V-226 -- H-208   [line 8"-IA-9849]

@@ -1,0 +1,78 @@
+PLANT st-hard-36  (target equipment: D-103)
+
+EQUIPMENT AND VALVES:
+  CK-106: valve check
+  CK-108: valve check
+  CK-109: valve check
+  D-103: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-105: valve control
+  H-107: source header, FROM HOT WATER HDR
+  K-119: source compressor, HP STEAM
+  K-122: source compressor, HYDROGEN
+  T-114: source tank, SOUR WATER
+  V-118: valve ball, drawn closed
+  V-120: valve globe, drawn closed
+  V-122: valve gate, drawn closed
+  V-125: valve globe, drawn open
+  V-126: valve gate, drawn closed
+  V-127: valve gate, drawn open
+  V-128: valve gate, drawn open
+  V-131: valve gate, drawn closed
+  V-132: valve gate, drawn open
+  V-134: valve ball, drawn open
+  V-137: valve ball, drawn open
+  V-139: valve gate, drawn open
+  V-141: valve gate, drawn open
+  V-143: valve gate, drawn open
+  V-144: valve globe, drawn closed
+  V-145: valve gate, drawn open
+  V-147: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-103 -- V-118
+  V-118 -- DRAIN-1
+  D-103 -- V-120   [line 6"-SW-3746]
+  V-120 -- J-1   [line 6"-SW-3746]
+  J-1 -- CK-106   [line 6"-SW-3746]
+  CK-106 -- J-2   [line 6"-SW-3746]
+  J-1 -- V-122   [line 6"-SW-3746]
+  V-122 -- J-2   [line 6"-SW-3746]
+  J-2 -- V-125   [line 6"-SW-3746]
+  V-125 -- J-3   [line 6"-SW-3746]
+  J-3 -- CK-108   [line 6"-SW-3746]
+  CK-108 -- J-4   [line 6"-SW-3746]
+  J-3 -- V-126   [line 6"-SW-3746]
+  V-126 -- J-4   [line 6"-SW-3746]
+  J-4 -- J-5   [line 6"-SW-3746]
+  J-5 -- V-127   [line 8"-HS-5849]
+  V-127 -- V-128   [line 8"-HS-5849]
+  V-128 -- K-119   [line 8"-HS-5849]
+  J-5 -- J-6   [line 6"-SW-3746]
+  J-6 -- V-131
+  V-131 -- DRAIN-2
+  J-6 -- T-114   [line 6"-SW-3746]
+  D-103 -- J-7   [line 8"-HW-1265]
+  J-7 -- CK-109   [line 8"-HW-1265]
+  CK-109 -- J-8   [line 8"-HW-1265]
+  J-7 -- V-132   [line 8"-HW-1265]
+  V-132 -- J-8   [line 8"-HW-1265]
+  J-8 -- J-9   [line 8"-HW-1265]
+  J-9 -- V-134   [line 2"-H-8763]
+  V-134 -- V-137   [line 2"-H-8763]
+  V-137 -- K-122   [line 2"-H-8763]
+  J-9 -- V-139   [line 8"-HW-1265]
+  V-139 -- J-10   [line 8"-HW-1265]
+  J-10 -- V-141   [line 8"-HW-1265]
+  V-141 -- FV-105   [line 8"-HW-1265]
+  FV-105 -- V-143   [line 8"-HW-1265]
+  V-143 -- J-11   [line 8"-HW-1265]
+  J-10 -- V-144   [line 8"-HW-1265]
+  V-144 -- J-11   [line 8"-HW-1265]
+  J-11 -- V-145   [line 8"-HW-1265]
+  V-145 -- J-12   [line 8"-HW-1265]
+  J-12 -- V-147
+  V-147 -- DRAIN-3
+  J-12 -- H-107   [line 8"-HW-1265]

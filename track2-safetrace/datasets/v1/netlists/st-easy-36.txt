@@ -1,0 +1,37 @@
+PLANT st-easy-36  (target equipment: D-103)
+
+EQUIPMENT AND VALVES:
+  CK-113: valve check
+  D-103: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  H-121: source header, FROM SOUR WATER HDR
+  K-107: source compressor, HP STEAM
+  T-106: source tank, HOT WATER
+  V-118: valve ball, drawn closed
+  V-120: valve gate, drawn open
+  V-123: valve ball, drawn open
+  V-124: valve globe, drawn open
+  V-127: valve ball, drawn closed
+  V-128: valve gate, drawn open
+  V-129: valve ball, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-103 -- V-118
+  V-118 -- DRAIN-1
+  D-103 -- V-120   [line 6"-SW-3746]
+  V-120 -- V-123   [line 6"-SW-3746]
+  V-123 -- J-1   [line 6"-SW-3746]
+  J-1 -- V-124   [line 8"-HS-7315]
+  V-124 -- CK-113   [line 8"-HS-7315]
+  CK-113 -- K-107   [line 8"-HS-7315]
+  J-1 -- J-2   [line 6"-SW-3746]
+  J-2 -- V-127
+  V-127 -- DRAIN-2
+  J-2 -- H-121   [line 6"-SW-3746]
+  D-103 -- V-128   [line 8"-HW-8574]
+  V-128 -- J-3   [line 8"-HW-8574]
+  J-3 -- V-129
+  V-129 -- VENT-3
+  J-3 -- T-106   [line 8"-HW-8574]

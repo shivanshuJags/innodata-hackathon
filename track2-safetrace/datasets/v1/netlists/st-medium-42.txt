@@ -1,0 +1,50 @@
+PLANT st-medium-42  (target equipment: P-110)
+
+EQUIPMENT AND VALVES:
+  CK-113: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-106: valve control
+  H-115: source header, FROM CRUDE OIL HDR
+  H-118: source header, FROM SOUR WATER HDR
+  P-110: target pump
+  T-104: source tank, NITROGEN
+  V-110: valve ball, drawn closed
+  V-112: valve ball, drawn open
+  V-113: valve ball, drawn closed
+  V-116: valve globe, drawn open
+  V-119: valve gate, drawn open
+  V-122: valve globe, drawn closed
+  V-125: valve ball, drawn open
+  V-128: valve gate, drawn open
+  V-129: valve gate, drawn open
+  V-130: valve gate, drawn open
+  V-132: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-110 -- V-110
+  V-110 -- DRAIN-1
+  P-110 -- V-112   [line 6"-N-6574]
+  V-112 -- J-1   [line 6"-N-6574]
+  J-1 -- V-113
+  V-113 -- VENT-2
+  J-1 -- J-2   [line 6"-N-6574]
+  J-2 -- V-116   [line 6"-N-6574]
+  V-116 -- FV-106   [line 6"-N-6574]
+  FV-106 -- V-119   [line 6"-N-6574]
+  V-119 -- J-3   [line 6"-N-6574]
+  J-2 -- V-122   [line 6"-N-6574]
+  V-122 -- J-3   [line 6"-N-6574]
+  J-3 -- V-125   [line 6"-N-6574]
+  V-125 -- T-104   [line 6"-N-6574]
+  P-110 -- CK-113   [line 4"-SW-2307]
+  CK-113 -- V-128   [line 4"-SW-2307]
+  V-128 -- V-129   [line 4"-SW-2307]
+  V-129 -- J-4   [line 4"-SW-2307]
+  J-4 -- V-130   [line 8"-PC-4598]
+  V-130 -- H-115   [line 8"-PC-4598]
+  J-4 -- J-5   [line 4"-SW-2307]
+  J-5 -- V-132
+  V-132 -- DRAIN-3
+  J-5 -- H-118   [line 4"-SW-2307]

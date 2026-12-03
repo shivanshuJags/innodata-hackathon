@@ -1,0 +1,66 @@
+PLANT st-hard-9  (target equipment: F-610)
+
+EQUIPMENT AND VALVES:
+  CK-623: valve check
+  CK-624: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-610: target filter
+  FV-609: valve control
+  FV-611: valve control
+  H-602: source header, FROM NITROGEN HDR
+  H-605: source header, FROM FUEL GAS HDR
+  H-608: source header, FROM HP STEAM HDR
+  V-615: valve ball, drawn closed
+  V-617: valve gate, drawn open
+  V-619: valve ball, drawn open
+  V-620: valve globe, drawn open
+  V-622: valve gate, drawn open
+  V-624: valve gate, drawn open
+  V-625: valve gate, drawn open
+  V-628: valve globe, drawn closed
+  V-631: valve gate, drawn closed
+  V-632: valve gate, drawn closed
+  V-633: valve gate, drawn closed
+  V-634: valve gate, drawn open
+  V-635: valve gate, drawn open
+  V-638: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-610 -- V-615
+  V-615 -- DRAIN-1
+  F-610 -- J-1   [line 2"-N-3169]
+  J-1 -- V-617   [line 2"-N-3169]
+  V-617 -- FV-609   [line 2"-N-3169]
+  FV-609 -- V-619   [line 2"-N-3169]
+  V-619 -- J-2   [line 2"-N-3169]
+  J-1 -- V-620   [line 2"-N-3169]
+  V-620 -- J-2   [line 2"-N-3169]
+  J-2 -- V-622   [line 2"-N-3169]
+  V-622 -- J-3   [line 2"-N-3169]
+  J-3 -- V-624   [line 2"-N-3169]
+  V-624 -- FV-611   [line 2"-N-3169]
+  FV-611 -- V-625   [line 2"-N-3169]
+  V-625 -- J-4   [line 2"-N-3169]
+  J-3 -- V-628   [line 2"-N-3169]
+  V-628 -- J-4   [line 2"-N-3169]
+  J-4 -- J-5   [line 2"-N-3169]
+  J-5 -- V-631
+  V-631 -- VENT-2
+  J-5 -- V-632   [line 2"-N-3169]
+  V-632 -- H-602   [line 2"-N-3169]
+  F-610 -- J-6   [line 8"-HS-1286]
+  J-6 -- V-633
+  V-633 -- DRAIN-3
+  J-6 -- J-7   [line 8"-HS-1286]
+  J-7 -- CK-623   [line 8"-HS-1286]
+  CK-623 -- J-8   [line 8"-HS-1286]
+  J-7 -- V-634   [line 8"-HS-1286]
+  V-634 -- J-8   [line 8"-HS-1286]
+  J-8 -- J-9   [line 8"-HS-1286]
+  J-9 -- V-635   [line 8"-FG-3446]
+  V-635 -- CK-624   [line 8"-FG-3446]
+  CK-624 -- H-605   [line 8"-FG-3446]
+  J-9 -- V-638   [line 8"-HS-1286]
+  V-638 -- H-608   [line 8"-HS-1286]

@@ -1,0 +1,32 @@
+PLANT st-easy-1  (target equipment: E-210)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  E-210: target exchanger
+  H-219: source header, FROM AMMONIA HDR
+  T-210: source tank, INSTRUMENT AIR
+  V-211: valve ball, drawn closed
+  V-213: valve gate, drawn closed
+  V-215: valve gate, drawn open
+  V-217: valve gate, drawn open
+  V-218: valve ball, drawn open
+  V-221: valve globe, drawn open
+  V-223: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-210 -- V-211
+  V-211 -- DRAIN-1
+  E-210 -- J-1   [line 2"-IA-1416]
+  J-1 -- V-213
+  V-213 -- VENT-2
+  J-1 -- V-215   [line 2"-IA-1416]
+  V-215 -- V-217   [line 2"-IA-1416]
+  V-217 -- T-210   [line 2"-IA-1416]
+  E-210 -- V-218   [line 2"-AM-7818]
+  V-218 -- V-221   [line 2"-AM-7818]
+  V-221 -- J-2   [line 2"-AM-7818]
+  J-2 -- V-223
+  V-223 -- VENT-3
+  J-2 -- H-219   [line 2"-AM-7818]

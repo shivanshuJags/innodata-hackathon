@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.0.2, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+collected 12 items
+
+tests/test_task_group_fallback_command.py ............                   [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_by_name
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_known_subcommand_preferred
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_instance
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_unregistered_instance
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_missing_string_raises_runtime_error
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_none_raises_no_such_command
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_retains_args
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_nested_group
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_invoked_subcommand
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_with_options
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_chain_mode
+PASSED tests/test_task_group_fallback_command.py::test_fallback_command_with_token_normalize_func
+============================== 12 passed in 0.05s ==============================

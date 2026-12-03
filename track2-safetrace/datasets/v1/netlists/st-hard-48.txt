@@ -1,0 +1,77 @@
+PLANT st-hard-48  (target equipment: D-321)
+
+EQUIPMENT AND VALVES:
+  CK-321: valve check
+  CK-324: valve check
+  D-321: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-310: valve control
+  FV-311: valve control
+  H-319: source header, FROM INSTRUMENT AIR HDR
+  H-322: source header, FROM HOT WATER HDR
+  H-325: source header, FROM SOUR WATER HDR
+  V-317: valve gate, drawn closed
+  V-320: valve gate, drawn open
+  V-322: valve gate, drawn open
+  V-323: valve gate, drawn open
+  V-326: valve globe, drawn open
+  V-327: valve ball, drawn open
+  V-329: valve globe, drawn closed
+  V-330: valve gate, drawn closed
+  V-331: valve gate, drawn closed
+  V-333: valve gate, drawn open
+  V-336: valve globe, drawn open
+  V-337: valve globe, drawn open
+  V-338: valve gate, drawn open
+  V-340: valve gate, drawn closed
+  V-343: valve ball, drawn closed
+  V-346: valve globe, drawn open
+  V-349: valve gate, drawn open
+  V-352: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-321 -- V-317
+  V-317 -- DRAIN-1
+  D-321 -- V-320   [line 2"-IA-3170]
+  V-320 -- V-322   [line 2"-IA-3170]
+  V-322 -- V-323   [line 2"-IA-3170]
+  V-323 -- J-1   [line 2"-IA-3170]
+  J-1 -- V-326   [line 2"-IA-3170]
+  V-326 -- FV-310   [line 2"-IA-3170]
+  FV-310 -- V-327   [line 2"-IA-3170]
+  V-327 -- J-2   [line 2"-IA-3170]
+  J-1 -- V-329   [line 2"-IA-3170]
+  V-329 -- J-2   [line 2"-IA-3170]
+  J-2 -- J-3   [line 2"-IA-3170]
+  J-3 -- CK-321   [line 2"-IA-3170]
+  CK-321 -- J-4   [line 2"-IA-3170]
+  J-3 -- V-330   [line 2"-IA-3170]
+  V-330 -- J-4   [line 2"-IA-3170]
+  J-4 -- J-5   [line 2"-IA-3170]
+  J-5 -- V-331
+  V-331 -- VENT-2
+  J-5 -- H-319   [line 2"-IA-3170]
+  D-321 -- J-6   [line 4"-SW-8051]
+  J-6 -- V-333   [line 4"-SW-8051]
+  V-333 -- FV-311   [line 4"-SW-8051]
+  FV-311 -- V-336   [line 4"-SW-8051]
+  V-336 -- J-7   [line 4"-SW-8051]
+  J-6 -- V-337   [line 4"-SW-8051]
+  V-337 -- J-7   [line 4"-SW-8051]
+  J-7 -- J-8   [line 4"-SW-8051]
+  J-8 -- CK-324   [line 4"-SW-8051]
+  CK-324 -- J-9   [line 4"-SW-8051]
+  J-8 -- V-338   [line 4"-SW-8051]
+  V-338 -- J-9   [line 4"-SW-8051]
+  J-9 -- V-340   [line 4"-SW-8051]
+  V-340 -- J-10   [line 4"-SW-8051]
+  J-10 -- V-343
+  V-343 -- DRAIN-3
+  J-10 -- V-346   [line 4"-SW-8051]
+  V-346 -- J-11   [line 4"-SW-8051]
+  J-11 -- V-349   [line 2"-HW-8445]
+  V-349 -- V-352   [line 2"-HW-8445]
+  V-352 -- H-322   [line 2"-HW-8445]
+  J-11 -- H-325   [line 4"-SW-8051]

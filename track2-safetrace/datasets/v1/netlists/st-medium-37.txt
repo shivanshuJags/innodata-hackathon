@@ -1,0 +1,63 @@
+PLANT st-medium-37  (target equipment: P-905)
+
+EQUIPMENT AND VALVES:
+  CK-916: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-913: valve control
+  FV-914: valve control
+  H-917: source header, FROM CAUSTIC 25% HDR
+  K-904: source compressor, LP STEAM
+  K-905: source compressor, HYDROGEN
+  P-905: target pump
+  V-906: valve ball, drawn closed
+  V-907: valve gate, drawn closed
+  V-908: valve gate, drawn open
+  V-909: valve gate, drawn open
+  V-912: valve gate, drawn open
+  V-914: valve globe, drawn closed
+  V-916: valve gate, drawn open
+  V-918: valve gate, drawn closed
+  V-920: valve gate, drawn open
+  V-922: valve ball, drawn closed
+  V-925: valve gate, drawn open
+  V-926: valve ball, drawn open
+  V-929: valve globe, drawn closed
+  V-931: valve gate, drawn closed
+  V-932: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-905 -- V-906
+  V-906 -- DRAIN-1
+  P-905 -- V-907   [line 8"-H-6999]
+  V-907 -- V-908   [line 8"-H-6999]
+  V-908 -- J-1   [line 8"-H-6999]
+  J-1 -- V-909   [line 8"-H-6999]
+  V-909 -- FV-913   [line 8"-H-6999]
+  FV-913 -- V-912   [line 8"-H-6999]
+  V-912 -- J-2   [line 8"-H-6999]
+  J-1 -- V-914   [line 8"-H-6999]
+  V-914 -- J-2   [line 8"-H-6999]
+  J-2 -- J-3   [line 8"-H-6999]
+  J-3 -- V-916   [line 4"-LS-4335]
+  V-916 -- CK-916   [line 4"-LS-4335]
+  CK-916 -- K-904   [line 4"-LS-4335]
+  J-3 -- J-4   [line 8"-H-6999]
+  J-4 -- V-918
+  V-918 -- DRAIN-2
+  J-4 -- V-920   [line 8"-H-6999]
+  V-920 -- K-905   [line 8"-H-6999]
+  P-905 -- J-5   [line 4"-CS-1482]
+  J-5 -- V-922
+  V-922 -- DRAIN-3
+  J-5 -- J-6   [line 4"-CS-1482]
+  J-6 -- V-925   [line 4"-CS-1482]
+  V-925 -- FV-914   [line 4"-CS-1482]
+  FV-914 -- V-926   [line 4"-CS-1482]
+  V-926 -- J-7   [line 4"-CS-1482]
+  J-6 -- V-929   [line 4"-CS-1482]
+  V-929 -- J-7   [line 4"-CS-1482]
+  J-7 -- V-931   [line 4"-CS-1482]
+  V-931 -- V-932   [line 4"-CS-1482]
+  V-932 -- H-917   [line 4"-CS-1482]

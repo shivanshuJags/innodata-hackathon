@@ -1,0 +1,55 @@
+PLANT st-medium-1  (target equipment: E-210)
+
+EQUIPMENT AND VALVES:
+  CK-217: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  E-210: target exchanger
+  FV-219: valve control
+  H-213: source header, FROM INSTRUMENT AIR HDR
+  H-216: source header, FROM LP STEAM HDR
+  K-205: source compressor, AMMONIA
+  V-211: valve ball, drawn closed
+  V-213: valve gate, drawn closed
+  V-216: valve gate, drawn closed
+  V-218: valve globe, drawn open
+  V-221: valve globe, drawn open
+  V-224: valve globe, drawn open
+  V-225: valve ball, drawn open
+  V-226: valve gate, drawn open
+  V-228: valve globe, drawn open
+  V-230: valve gate, drawn open
+  V-233: valve globe, drawn closed
+  V-236: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-210 -- V-211
+  V-211 -- DRAIN-1
+  E-210 -- J-1   [line 2"-IA-1416]
+  J-1 -- CK-217   [line 2"-IA-1416]
+  CK-217 -- J-2   [line 2"-IA-1416]
+  J-1 -- V-213   [line 2"-IA-1416]
+  V-213 -- J-2   [line 2"-IA-1416]
+  J-2 -- J-3   [line 2"-IA-1416]
+  J-3 -- V-216
+  V-216 -- VENT-2
+  J-3 -- V-218   [line 2"-IA-1416]
+  V-218 -- V-221   [line 2"-IA-1416]
+  V-221 -- J-4   [line 2"-IA-1416]
+  J-4 -- V-224   [line 4"-AM-2980]
+  V-224 -- K-205   [line 4"-AM-2980]
+  J-4 -- H-213   [line 2"-IA-1416]
+  E-210 -- V-225   [line 8"-LS-7444]
+  V-225 -- V-226   [line 8"-LS-7444]
+  V-226 -- J-5   [line 8"-LS-7444]
+  J-5 -- V-228   [line 8"-LS-7444]
+  V-228 -- FV-219   [line 8"-LS-7444]
+  FV-219 -- V-230   [line 8"-LS-7444]
+  V-230 -- J-6   [line 8"-LS-7444]
+  J-5 -- V-233   [line 8"-LS-7444]
+  V-233 -- J-6   [line 8"-LS-7444]
+  J-6 -- J-7   [line 8"-LS-7444]
+  J-7 -- V-236
+  V-236 -- VENT-3
+  J-7 -- H-216   [line 8"-LS-7444]

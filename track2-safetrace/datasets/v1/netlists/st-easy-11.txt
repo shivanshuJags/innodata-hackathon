@@ -1,0 +1,32 @@
+PLANT st-easy-11  (target equipment: F-917)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-917: target filter
+  H-917: source header, FROM INSTRUMENT AIR HDR
+  H-918: source header, FROM SOUR WATER HDR
+  V-921: valve gate, drawn closed
+  V-924: valve gate, drawn open
+  V-926: valve globe, drawn closed
+  V-929: valve ball, drawn closed
+  V-932: valve gate, drawn open
+  V-934: valve ball, drawn closed
+  V-935: valve ball, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-917 -- V-921
+  V-921 -- DRAIN-1
+  F-917 -- V-924   [line 8"-IA-3580]
+  V-924 -- V-926   [line 8"-IA-3580]
+  V-926 -- J-1   [line 8"-IA-3580]
+  J-1 -- V-929
+  V-929 -- VENT-2
+  J-1 -- V-932   [line 8"-IA-3580]
+  V-932 -- H-917   [line 8"-IA-3580]
+  F-917 -- J-2   [line 6"-SW-5557]
+  J-2 -- V-934
+  V-934 -- DRAIN-3
+  J-2 -- V-935   [line 6"-SW-5557]
+  V-935 -- H-918   [line 6"-SW-5557]

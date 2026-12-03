@@ -1,0 +1,57 @@
+PLANT st-medium-47  (target equipment: D-217)
+
+EQUIPMENT AND VALVES:
+  CK-216: valve check
+  D-217: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  FV-219: valve control
+  H-205: source header, FROM LP STEAM HDR
+  K-220: source compressor, HP STEAM
+  T-212: source tank, INSTRUMENT AIR
+  V-211: valve gate, drawn closed
+  V-212: valve gate, drawn open
+  V-215: valve ball, drawn open
+  V-217: valve gate, drawn closed
+  V-220: valve gate, drawn closed
+  V-223: valve ball, drawn open
+  V-225: valve ball, drawn open
+  V-228: valve ball, drawn open
+  V-229: valve globe, drawn open
+  V-232: valve globe, drawn open
+  V-233: valve gate, drawn open
+  V-236: valve ball, drawn closed
+  V-238: valve globe, drawn open
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-217 -- V-211
+  V-211 -- DRAIN-1
+  D-217 -- V-212   [line 3"-HS-4895]
+  V-212 -- V-215   [line 3"-HS-4895]
+  V-215 -- J-1   [line 3"-HS-4895]
+  J-1 -- CK-216   [line 3"-HS-4895]
+  CK-216 -- J-2   [line 3"-HS-4895]
+  J-1 -- V-217   [line 3"-HS-4895]
+  V-217 -- J-2   [line 3"-HS-4895]
+  J-2 -- J-3   [line 3"-HS-4895]
+  J-3 -- V-220
+  V-220 -- VENT-2
+  J-3 -- J-4   [line 3"-HS-4895]
+  J-4 -- V-223   [line 6"-IA-2804]
+  V-223 -- T-212   [line 6"-IA-2804]
+  J-4 -- V-225   [line 3"-HS-4895]
+  V-225 -- K-220   [line 3"-HS-4895]
+  D-217 -- J-5   [line 4"-LS-7479]
+  J-5 -- V-228   [line 4"-LS-7479]
+  V-228 -- FV-219   [line 4"-LS-7479]
+  FV-219 -- V-229   [line 4"-LS-7479]
+  V-229 -- J-6   [line 4"-LS-7479]
+  J-5 -- V-232   [line 4"-LS-7479]
+  V-232 -- J-6   [line 4"-LS-7479]
+  J-6 -- V-233   [line 4"-LS-7479]
+  V-233 -- J-7   [line 4"-LS-7479]
+  J-7 -- V-236
+  V-236 -- VENT-3
+  J-7 -- V-238   [line 4"-LS-7479]
+  V-238 -- H-205   [line 4"-LS-7479]

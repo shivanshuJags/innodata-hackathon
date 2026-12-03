@@ -1,0 +1,46 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "innodata-hackathon/click-argument-nargs-range"
+version = "1.0.0"
+description = "Add min_args and max_args parameters to Argument to validate positional argument count limits for variadic arguments."
+keywords = ["argument", "min_args", "max_args", "nargs", "validation", "BadArgumentUsage"]
+[[task.authors]]
+name = "Innodata Hackathon Team"
+
+[metadata]
+title = "Add min_args and max_args validation for Argument"
+repository = "https://github.com/pallets/click"
+base_tag = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+license = "BSD-3-Clause"
+language = "python"
+test_runner = "pytest"
+task_type = "feature"
+category = "argument-behaviour"
+difficulty = "easy"
+touched_files = ["CHANGES.md", "src/click/core.py"]
+feature_test_file = "tests/test_task_argument_nargs_range.py"
+generated_by = "gemini:gemini-3.5-flash"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+network_mode = "no-network"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

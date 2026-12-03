@@ -1,0 +1,463 @@
+{
+ "id": "st-easy-24",
+ "seed": 24,
+ "difficulty": "easy",
+ "target": "F-308",
+ "nodes": [
+  {
+   "id": "F-308",
+   "category": "target",
+   "kind": "filter",
+   "col": 0,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-319",
+   "category": "valve",
+   "kind": "gate",
+   "col": 0,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-1",
+   "category": "terminal",
+   "kind": "drain",
+   "col": 0,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "J-1",
+   "category": "junction",
+   "kind": "tee",
+   "col": -1,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "K-315",
+   "category": "source",
+   "kind": "compressor",
+   "col": -1,
+   "row": 3,
+   "role": "",
+   "state": "open",
+   "label": "FUEL GAS",
+   "orient": "h"
+  },
+  {
+   "id": "V-321",
+   "category": "valve",
+   "kind": "gate",
+   "col": -1,
+   "row": 1,
+   "role": "branch",
+   "state": "open",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "V-323",
+   "category": "valve",
+   "kind": "globe",
+   "col": -2,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-2",
+   "category": "junction",
+   "kind": "tee",
+   "col": -3,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-326",
+   "category": "valve",
+   "kind": "ball",
+   "col": -3,
+   "row": -1,
+   "role": "vent",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "VENT-2",
+   "category": "terminal",
+   "kind": "vent",
+   "col": -3,
+   "row": -2,
+   "role": "",
+   "state": "open",
+   "label": "VENT",
+   "orient": "h"
+  },
+  {
+   "id": "V-327",
+   "category": "valve",
+   "kind": "gate",
+   "col": -4,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-330",
+   "category": "valve",
+   "kind": "gate",
+   "col": -5,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "T-313",
+   "category": "source",
+   "kind": "tank",
+   "col": -6,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "HYDROGEN",
+   "orient": "h"
+  },
+  {
+   "id": "V-333",
+   "category": "valve",
+   "kind": "gate",
+   "col": 1,
+   "row": 0,
+   "role": "inline",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "J-3",
+   "category": "junction",
+   "kind": "tee",
+   "col": 2,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "",
+   "orient": "h"
+  },
+  {
+   "id": "V-334",
+   "category": "valve",
+   "kind": "gate",
+   "col": 2,
+   "row": 1,
+   "role": "drain",
+   "state": "closed",
+   "label": "",
+   "orient": "v"
+  },
+  {
+   "id": "DRAIN-3",
+   "category": "terminal",
+   "kind": "drain",
+   "col": 2,
+   "row": 2,
+   "role": "",
+   "state": "open",
+   "label": "TO DRAIN",
+   "orient": "h"
+  },
+  {
+   "id": "H-314",
+   "category": "source",
+   "kind": "header",
+   "col": 3,
+   "row": 0,
+   "role": "",
+   "state": "open",
+   "label": "FROM SULFURIC ACID HDR",
+   "orient": "h"
+  }
+ ],
+ "edges": [
+  {
+   "a": "F-308",
+   "b": "V-319",
+   "line": "",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-319",
+   "b": "DRAIN-1",
+   "line": "",
+   "route": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "F-308",
+   "b": "J-1",
+   "line": "2\"-H-5160",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     -1,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-1",
+   "b": "V-321",
+   "line": "2\"-FG-4501",
+   "route": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-321",
+   "b": "K-315",
+   "line": "2\"-FG-4501",
+   "route": [
+    [
+     -1,
+     1
+    ],
+    [
+     -1,
+     3
+    ]
+   ]
+  },
+  {
+   "a": "J-1",
+   "b": "V-323",
+   "line": "2\"-H-5160",
+   "route": [
+    [
+     -1,
+     0
+    ],
+    [
+     -2,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-323",
+   "b": "J-2",
+   "line": "2\"-H-5160",
+   "route": [
+    [
+     -2,
+     0
+    ],
+    [
+     -3,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-2",
+   "b": "V-326",
+   "line": "",
+   "route": [
+    [
+     -3,
+     0
+    ],
+    [
+     -3,
+     -1
+    ]
+   ]
+  },
+  {
+   "a": "V-326",
+   "b": "VENT-2",
+   "line": "",
+   "route": [
+    [
+     -3,
+     -1
+    ],
+    [
+     -3,
+     -2
+    ]
+   ]
+  },
+  {
+   "a": "J-2",
+   "b": "V-327",
+   "line": "2\"-H-5160",
+   "route": [
+    [
+     -3,
+     0
+    ],
+    [
+     -4,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-327",
+   "b": "V-330",
+   "line": "2\"-H-5160",
+   "route": [
+    [
+     -4,
+     0
+    ],
+    [
+     -5,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-330",
+   "b": "T-313",
+   "line": "2\"-H-5160",
+   "route": [
+    [
+     -5,
+     0
+    ],
+    [
+     -6,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "F-308",
+   "b": "V-333",
+   "line": "8\"-SA-3152",
+   "route": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "V-333",
+   "b": "J-3",
+   "line": "8\"-SA-3152",
+   "route": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "a": "J-3",
+   "b": "V-334",
+   "line": "",
+   "route": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "a": "V-334",
+   "b": "DRAIN-3",
+   "line": "",
+   "route": [
+    [
+     2,
+     1
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "a": "J-3",
+   "b": "H-314",
+   "line": "8\"-SA-3152",
+   "route": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  }
+ ]
+}

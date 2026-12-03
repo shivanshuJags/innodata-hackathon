@@ -1,0 +1,15 @@
+[
+ "tests/test_task_argument_nargs_range.py::test_invalid_nargs_default_raises_value_error",
+ "tests/test_task_argument_nargs_range.py::test_invalid_nargs_one_raises_value_error",
+ "tests/test_task_argument_nargs_range.py::test_invalid_nargs_zero_raises_value_error",
+ "tests/test_task_argument_nargs_range.py::test_max_args_failure_too_many",
+ "tests/test_task_argument_nargs_range.py::test_max_args_success",
+ "tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_overflow",
+ "tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_success",
+ "tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_underflow",
+ "tests/test_task_argument_nargs_range.py::test_min_args_failure_too_few",
+ "tests/test_task_argument_nargs_range.py::test_min_args_failure_zero",
+ "tests/test_task_argument_nargs_range.py::test_min_args_success",
+ "tests/test_task_argument_nargs_range.py::test_min_greater_than_max_raises_value_error",
+ "tests/test_task_argument_nargs_range.py::test_typed_variadic_argument"
+]

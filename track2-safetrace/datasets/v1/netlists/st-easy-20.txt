@@ -1,0 +1,37 @@
+PLANT st-easy-20  (target equipment: E-506)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  E-506: target exchanger
+  H-521: source header, FROM SOUR WATER HDR
+  K-509: source compressor, AMMONIA
+  K-511: source compressor, HYDROGEN
+  V-513: valve ball, drawn closed
+  V-514: valve gate, drawn closed
+  V-516: valve ball, drawn open
+  V-519: valve gate, drawn open
+  V-521: valve gate, drawn closed
+  V-524: valve ball, drawn open
+  V-525: valve globe, drawn open
+  V-528: valve gate, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-506 -- V-513
+  V-513 -- DRAIN-1
+  E-506 -- J-1   [line 6"-AM-2334]
+  J-1 -- V-514
+  V-514 -- DRAIN-2
+  J-1 -- V-516   [line 6"-AM-2334]
+  V-516 -- V-519   [line 6"-AM-2334]
+  V-519 -- V-521   [line 6"-AM-2334]
+  V-521 -- K-509   [line 6"-AM-2334]
+  E-506 -- V-524   [line 2"-SW-1212]
+  V-524 -- J-2   [line 2"-SW-1212]
+  J-2 -- V-525   [line 3"-H-5485]
+  V-525 -- K-511   [line 3"-H-5485]
+  J-2 -- J-3   [line 2"-SW-1212]
+  J-3 -- V-528
+  V-528 -- VENT-3
+  J-3 -- H-521   [line 2"-SW-1212]

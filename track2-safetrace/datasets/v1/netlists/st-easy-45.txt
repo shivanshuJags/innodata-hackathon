@@ -1,0 +1,34 @@
+PLANT st-easy-45  (target equipment: D-718)
+
+EQUIPMENT AND VALVES:
+  D-718: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-715: source header, FROM NITROGEN HDR
+  K-720: source compressor, SOUR WATER
+  V-712: valve gate, drawn closed
+  V-715: valve ball, drawn open
+  V-717: valve gate, drawn open
+  V-718: valve gate, drawn closed
+  V-720: valve ball, drawn open
+  V-721: valve ball, drawn closed
+  V-722: valve gate, drawn open
+  V-724: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-718 -- V-712
+  V-712 -- DRAIN-1
+  D-718 -- V-715   [line 2"-SW-7686]
+  V-715 -- V-717   [line 2"-SW-7686]
+  V-717 -- J-1   [line 2"-SW-7686]
+  J-1 -- V-718
+  V-718 -- DRAIN-2
+  J-1 -- V-720   [line 2"-SW-7686]
+  V-720 -- K-720   [line 2"-SW-7686]
+  D-718 -- J-2   [line 8"-N-1980]
+  J-2 -- V-721
+  V-721 -- DRAIN-3
+  J-2 -- V-722   [line 8"-N-1980]
+  V-722 -- V-724   [line 8"-N-1980]
+  V-724 -- H-715   [line 8"-N-1980]

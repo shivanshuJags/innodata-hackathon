@@ -1,0 +1,32 @@
+PLANT st-easy-48  (target equipment: D-321)
+
+EQUIPMENT AND VALVES:
+  D-321: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-305: source header, FROM SOUR WATER HDR
+  K-315: source compressor, INSTRUMENT AIR
+  V-317: valve gate, drawn closed
+  V-319: valve ball, drawn closed
+  V-320: valve gate, drawn open
+  V-323: valve gate, drawn open
+  V-325: valve gate, drawn open
+  V-328: valve ball, drawn closed
+  V-331: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-321 -- V-317
+  V-317 -- DRAIN-1
+  D-321 -- J-1   [line 2"-IA-3170]
+  J-1 -- V-319
+  V-319 -- DRAIN-2
+  J-1 -- V-320   [line 2"-IA-3170]
+  V-320 -- V-323   [line 2"-IA-3170]
+  V-323 -- V-325   [line 2"-IA-3170]
+  V-325 -- K-315   [line 2"-IA-3170]
+  D-321 -- J-2   [line 6"-SW-5542]
+  J-2 -- V-328
+  V-328 -- DRAIN-3
+  J-2 -- V-331   [line 6"-SW-5542]
+  V-331 -- H-305   [line 6"-SW-5542]

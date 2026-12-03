@@ -1,0 +1,36 @@
+PLANT st-easy-2  (target equipment: P-205)
+
+EQUIPMENT AND VALVES:
+  CK-210: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-219: source header, FROM AMMONIA HDR
+  K-217: source compressor, LP STEAM
+  P-205: target pump
+  V-219: valve ball, drawn closed
+  V-220: valve gate, drawn open
+  V-221: valve ball, drawn closed
+  V-224: valve ball, drawn closed
+  V-226: valve gate, drawn closed
+  V-229: valve globe, drawn open
+  V-232: valve ball, drawn closed
+  V-234: valve globe, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-205 -- V-219
+  V-219 -- DRAIN-1
+  P-205 -- V-220   [line 6"-AM-6217]
+  V-220 -- V-221   [line 6"-AM-6217]
+  V-221 -- V-224   [line 6"-AM-6217]
+  V-224 -- J-1   [line 6"-AM-6217]
+  J-1 -- V-226
+  V-226 -- VENT-2
+  J-1 -- H-219   [line 6"-AM-6217]
+  P-205 -- CK-210   [line 4"-LS-8303]
+  CK-210 -- V-229   [line 4"-LS-8303]
+  V-229 -- J-2   [line 4"-LS-8303]
+  J-2 -- V-232
+  V-232 -- DRAIN-3
+  J-2 -- V-234   [line 4"-LS-8303]
+  V-234 -- K-217   [line 4"-LS-8303]

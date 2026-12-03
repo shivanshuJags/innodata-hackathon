@@ -1,0 +1,15 @@
+{
+ "tests/test_task_option_help_groups.py::test_help_group_empty_when_all_hidden": "failed",
+ "tests/test_task_option_help_groups.py::test_help_group_multiple_options_same_group": "failed",
+ "tests/test_task_option_help_groups.py::test_help_group_no_ungrouped_options": "failed",
+ "tests/test_task_option_help_groups.py::test_help_output_group_command": "failed",
+ "tests/test_task_option_help_groups.py::test_help_output_grouped_first_help_option_ungrouped": "failed",
+ "tests/test_task_option_help_groups.py::test_help_output_hidden_options_in_group": "failed",
+ "tests/test_task_option_help_groups.py::test_help_output_mixed_grouped_and_ungrouped": "failed",
+ "tests/test_task_option_help_groups.py::test_help_output_multiple_groups_ordering": "failed",
+ "tests/test_task_option_help_groups.py::test_help_output_single_group": "failed",
+ "tests/test_task_option_help_groups.py::test_help_output_ungrouped_first": "failed",
+ "tests/test_task_option_help_groups.py::test_option_help_group_default_none": "failed",
+ "tests/test_task_option_help_groups.py::test_option_help_group_explicit": "failed",
+ "tests/test_task_option_help_groups.py::test_option_help_group_via_decorator": "failed"
+}

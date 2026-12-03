@@ -1,0 +1,1 @@
+{"reward": 1.0, "verdict": "correct", "closed": 4, "min_size": 4}

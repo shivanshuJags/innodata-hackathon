@@ -1,0 +1,41 @@
+PLANT st-medium-7  (target equipment: D-316)
+
+EQUIPMENT AND VALVES:
+  D-316: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-314: source header, FROM LP STEAM HDR
+  T-321: source tank, NITROGEN
+  T-324: source tank, INSTRUMENT AIR
+  V-306: valve gate, drawn closed
+  V-309: valve gate, drawn closed
+  V-310: valve gate, drawn open
+  V-312: valve gate, drawn closed
+  V-315: valve gate, drawn closed
+  V-318: valve ball, drawn open
+  V-319: valve globe, drawn closed
+  V-321: valve gate, drawn open
+  V-322: valve ball, drawn closed
+  V-325: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-316 -- V-306
+  V-306 -- DRAIN-1
+  D-316 -- V-309   [line 3"-N-2013]
+  V-309 -- V-310   [line 3"-N-2013]
+  V-310 -- J-1   [line 3"-N-2013]
+  J-1 -- V-312
+  V-312 -- DRAIN-2
+  J-1 -- V-315   [line 3"-N-2013]
+  V-315 -- T-321   [line 3"-N-2013]
+  D-316 -- J-2   [line 8"-LS-8005]
+  J-2 -- V-318   [line 4"-IA-9604]
+  V-318 -- T-324   [line 4"-IA-9604]
+  J-2 -- V-319   [line 8"-LS-8005]
+  V-319 -- V-321   [line 8"-LS-8005]
+  V-321 -- J-3   [line 8"-LS-8005]
+  J-3 -- V-322
+  V-322 -- DRAIN-3
+  J-3 -- V-325   [line 8"-LS-8005]
+  V-325 -- H-314   [line 8"-LS-8005]

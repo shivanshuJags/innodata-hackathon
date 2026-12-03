@@ -1,0 +1,57 @@
+PLANT st-hard-30  (target equipment: D-123)
+
+EQUIPMENT AND VALVES:
+  CK-114: valve check
+  CK-116: valve check
+  CK-119: valve check
+  D-123: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-121: source header, FROM AMMONIA HDR
+  T-112: source tank, HOT WATER
+  T-114: source tank, SOUR WATER
+  V-115: valve ball, drawn closed
+  V-116: valve gate, drawn open
+  V-117: valve ball, drawn open
+  V-120: valve ball, drawn closed
+  V-121: valve gate, drawn closed
+  V-123: valve gate, drawn closed
+  V-125: valve ball, drawn open
+  V-127: valve globe, drawn open
+  V-129: valve gate, drawn open
+  V-131: valve ball, drawn closed
+  V-133: valve gate, drawn open
+  V-134: valve ball, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-123 -- V-115
+  V-115 -- DRAIN-1
+  D-123 -- V-116   [line 3"-AM-5584]
+  V-116 -- J-1   [line 3"-AM-5584]
+  J-1 -- V-117   [line 2"-HW-7712]
+  V-117 -- CK-114   [line 2"-HW-7712]
+  CK-114 -- T-112   [line 2"-HW-7712]
+  J-1 -- J-2   [line 3"-AM-5584]
+  J-2 -- V-120
+  V-120 -- DRAIN-2
+  J-2 -- J-3   [line 3"-AM-5584]
+  J-3 -- CK-116   [line 3"-AM-5584]
+  CK-116 -- J-4   [line 3"-AM-5584]
+  J-3 -- V-121   [line 3"-AM-5584]
+  V-121 -- J-4   [line 3"-AM-5584]
+  J-4 -- V-123   [line 3"-AM-5584]
+  V-123 -- V-125   [line 3"-AM-5584]
+  V-125 -- H-121   [line 3"-AM-5584]
+  D-123 -- V-127   [line 3"-SW-4034]
+  V-127 -- J-5   [line 3"-SW-4034]
+  J-5 -- CK-119   [line 3"-SW-4034]
+  CK-119 -- J-6   [line 3"-SW-4034]
+  J-5 -- V-129   [line 3"-SW-4034]
+  V-129 -- J-6   [line 3"-SW-4034]
+  J-6 -- J-7   [line 3"-SW-4034]
+  J-7 -- V-131
+  V-131 -- DRAIN-3
+  J-7 -- V-133   [line 3"-SW-4034]
+  V-133 -- V-134   [line 3"-SW-4034]
+  V-134 -- T-114   [line 3"-SW-4034]

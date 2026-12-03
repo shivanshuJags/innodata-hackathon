@@ -1,0 +1,36 @@
+id = "click-option-depends-on"
+title = "Add depends_on requirement check for Option"
+summary = "Add a depends_on parameter to Option to enforce that specifying an option requires specified prerequisite options to also be present."
+category = "option-behaviour"
+difficulty = "medium"
+keywords = ["click", "option", "depends_on", "prerequisite", "validation"]
+feature_test_path = "tests/test_task_option_depends_on.py"
+generated_by = "gemini:gemini-3.5-flash"
+
+[[mutants]]
+name = "inverted_explicit_source_check"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "                if source is not None and source != ParameterSource.DEFAULT:"
+new = "                if source is not None and source == ParameterSource.DEFAULT:"
+
+[[mutants]]
+name = "accept_default_as_satisfying_dependency"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "                    if dep_source == ParameterSource.DEFAULT:"
+new = "                    if False:"
+
+[[mutants]]
+name = "do_not_normalize_str_depends_on"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "        self.depends_on: list[str] = (\n            [depends_on]\n            if isinstance(depends_on, str)\n            else list(depends_on)\n            if depends_on is not None\n            else []\n        )"
+new = "        self.depends_on: list[str] = list(depends_on) if depends_on is not None else []"
+
+[[mutants]]
+name = "ignore_unknown_option_in_depends_on"
+kind = "behaviour"
+path = "src/click/core.py"
+old = "                if dep_param is None:\n                    raise ValueError(\n                        f\"Option '{opt_name}' depends on unknown option '{dep_name}'.\"\n                    )"
+new = "                if dep_param is None:\n                    continue"

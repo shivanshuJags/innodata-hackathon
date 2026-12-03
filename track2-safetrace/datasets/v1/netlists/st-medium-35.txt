@@ -1,0 +1,57 @@
+PLANT st-medium-35  (target equipment: D-312)
+
+EQUIPMENT AND VALVES:
+  CK-318: valve check
+  D-312: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-318: valve control
+  T-321: source tank, NITROGEN
+  T-323: source tank, SOUR WATER
+  T-326: source tank, HP STEAM
+  V-318: valve gate, drawn closed
+  V-321: valve gate, drawn closed
+  V-324: valve gate, drawn closed
+  V-325: valve globe, drawn open
+  V-326: valve gate, drawn closed
+  V-329: valve gate, drawn open
+  V-330: valve globe, drawn open
+  V-331: valve gate, drawn closed
+  V-332: valve gate, drawn open
+  V-335: valve globe, drawn closed
+  V-338: valve gate, drawn open
+  V-341: valve gate, drawn open
+  V-343: valve globe, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-312 -- V-318
+  V-318 -- DRAIN-1
+  D-312 -- V-321   [line 2"-SW-1382]
+  V-321 -- J-1   [line 2"-SW-1382]
+  J-1 -- V-324
+  V-324 -- DRAIN-2
+  J-1 -- J-2   [line 2"-SW-1382]
+  J-2 -- V-325   [line 6"-N-9114]
+  V-325 -- T-321   [line 6"-N-9114]
+  J-2 -- J-3   [line 2"-SW-1382]
+  J-3 -- CK-318   [line 2"-SW-1382]
+  CK-318 -- J-4   [line 2"-SW-1382]
+  J-3 -- V-326   [line 2"-SW-1382]
+  V-326 -- J-4   [line 2"-SW-1382]
+  J-4 -- V-329   [line 2"-SW-1382]
+  V-329 -- V-330   [line 2"-SW-1382]
+  V-330 -- T-323   [line 2"-SW-1382]
+  D-312 -- J-5   [line 3"-HS-8244]
+  J-5 -- V-331
+  V-331 -- DRAIN-3
+  J-5 -- V-332   [line 3"-HS-8244]
+  V-332 -- V-335   [line 3"-HS-8244]
+  V-335 -- J-6   [line 3"-HS-8244]
+  J-6 -- V-338   [line 3"-HS-8244]
+  V-338 -- FV-318   [line 3"-HS-8244]
+  FV-318 -- V-341   [line 3"-HS-8244]
+  V-341 -- J-7   [line 3"-HS-8244]
+  J-6 -- V-343   [line 3"-HS-8244]
+  V-343 -- J-7   [line 3"-HS-8244]
+  J-7 -- T-326   [line 3"-HS-8244]

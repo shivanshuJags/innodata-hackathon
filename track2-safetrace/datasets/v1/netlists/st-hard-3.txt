@@ -1,0 +1,63 @@
+PLANT st-hard-3  (target equipment: E-907)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-907: target exchanger
+  FV-905: valve control
+  FV-907: valve control
+  H-904: source header, FROM FUEL GAS HDR
+  K-909: source compressor, NITROGEN
+  T-915: source tank, SULFURIC ACID
+  V-906: valve ball, drawn closed
+  V-908: valve gate, drawn open
+  V-910: valve gate, drawn open
+  V-913: valve globe, drawn closed
+  V-915: valve ball, drawn open
+  V-918: valve globe, drawn open
+  V-921: valve globe, drawn open
+  V-923: valve globe, drawn closed
+  V-925: valve gate, drawn open
+  V-928: valve gate, drawn open
+  V-930: valve ball, drawn closed
+  V-933: valve globe, drawn closed
+  V-935: valve gate, drawn open
+  V-938: valve ball, drawn open
+  V-941: valve ball, drawn open
+  V-942: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-907 -- V-906
+  V-906 -- DRAIN-1
+  E-907 -- J-1   [line 2"-SA-2049]
+  J-1 -- V-908   [line 2"-SA-2049]
+  V-908 -- FV-905   [line 2"-SA-2049]
+  FV-905 -- V-910   [line 2"-SA-2049]
+  V-910 -- J-2   [line 2"-SA-2049]
+  J-1 -- V-913   [line 2"-SA-2049]
+  V-913 -- J-2   [line 2"-SA-2049]
+  J-2 -- V-915   [line 2"-SA-2049]
+  V-915 -- J-3   [line 2"-SA-2049]
+  J-3 -- V-918   [line 2"-SA-2049]
+  V-918 -- FV-907   [line 2"-SA-2049]
+  FV-907 -- V-921   [line 2"-SA-2049]
+  V-921 -- J-4   [line 2"-SA-2049]
+  J-3 -- V-923   [line 2"-SA-2049]
+  V-923 -- J-4   [line 2"-SA-2049]
+  J-4 -- V-925   [line 2"-SA-2049]
+  V-925 -- J-5   [line 2"-SA-2049]
+  J-5 -- V-928   [line 4"-N-9876]
+  V-928 -- K-909   [line 4"-N-9876]
+  J-5 -- J-6   [line 2"-SA-2049]
+  J-6 -- V-930
+  V-930 -- VENT-2
+  J-6 -- V-933   [line 2"-SA-2049]
+  V-933 -- V-935   [line 2"-SA-2049]
+  V-935 -- T-915   [line 2"-SA-2049]
+  E-907 -- V-938   [line 4"-FG-7998]
+  V-938 -- V-941   [line 4"-FG-7998]
+  V-941 -- J-7   [line 4"-FG-7998]
+  J-7 -- V-942
+  V-942 -- DRAIN-3
+  J-7 -- H-904   [line 4"-FG-7998]

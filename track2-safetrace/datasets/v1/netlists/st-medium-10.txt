@@ -1,0 +1,61 @@
+PLANT st-medium-10  (target equipment: P-719)
+
+EQUIPMENT AND VALVES:
+  CK-709: valve check
+  CK-711: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-715: valve control
+  K-706: source compressor, AMMONIA
+  P-719: target pump
+  T-709: source tank, HP STEAM
+  T-710: source tank, FUEL GAS
+  V-715: valve gate, drawn closed
+  V-717: valve gate, drawn open
+  V-718: valve ball, drawn closed
+  V-720: valve globe, drawn open
+  V-723: valve ball, drawn open
+  V-724: valve gate, drawn open
+  V-725: valve gate, drawn open
+  V-728: valve globe, drawn closed
+  V-731: valve ball, drawn open
+  V-733: valve gate, drawn open
+  V-734: valve gate, drawn open
+  V-736: valve ball, drawn closed
+  V-737: valve gate, drawn closed
+  V-739: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-719 -- V-715
+  V-715 -- DRAIN-1
+  P-719 -- V-717   [line 4"-HS-5297]
+  V-717 -- J-1   [line 4"-HS-5297]
+  J-1 -- V-718
+  V-718 -- VENT-2
+  J-1 -- V-720   [line 4"-HS-5297]
+  V-720 -- V-723   [line 4"-HS-5297]
+  V-723 -- J-2   [line 4"-HS-5297]
+  J-2 -- V-724   [line 4"-HS-5297]
+  V-724 -- FV-715   [line 4"-HS-5297]
+  FV-715 -- V-725   [line 4"-HS-5297]
+  V-725 -- J-3   [line 4"-HS-5297]
+  J-2 -- V-728   [line 4"-HS-5297]
+  V-728 -- J-3   [line 4"-HS-5297]
+  J-3 -- J-4   [line 4"-HS-5297]
+  J-4 -- V-731   [line 2"-AM-3452]
+  V-731 -- V-733   [line 2"-AM-3452]
+  V-733 -- K-706   [line 2"-AM-3452]
+  J-4 -- T-709   [line 4"-HS-5297]
+  P-719 -- CK-709   [line 6"-FG-8300]
+  CK-709 -- V-734   [line 6"-FG-8300]
+  V-734 -- J-5   [line 6"-FG-8300]
+  J-5 -- V-736
+  V-736 -- DRAIN-3
+  J-5 -- J-6   [line 6"-FG-8300]
+  J-6 -- CK-711   [line 6"-FG-8300]
+  CK-711 -- J-7   [line 6"-FG-8300]
+  J-6 -- V-737   [line 6"-FG-8300]
+  V-737 -- J-7   [line 6"-FG-8300]
+  J-7 -- V-739   [line 6"-FG-8300]
+  V-739 -- T-710   [line 6"-FG-8300]

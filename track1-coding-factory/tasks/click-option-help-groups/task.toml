@@ -1,0 +1,46 @@
+schema_version = "1.4"
+artifacts = []
+
+[task]
+name = "innodata-hackathon/click-option-help-groups"
+version = "1.0.0"
+description = "Allow options to be assigned to custom named help groups so help pages display categorized option sections."
+keywords = ["option", "help", "help_group", "grouping", "formatting"]
+[[task.authors]]
+name = "Innodata Hackathon Team"
+
+[metadata]
+title = "Add help groups for organizing options in help output"
+repository = "https://github.com/pallets/click"
+base_tag = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+license = "BSD-3-Clause"
+language = "python"
+test_runner = "pytest"
+task_type = "feature"
+category = "help-formatting"
+difficulty = "medium"
+touched_files = ["CHANGES.md", "src/click/core.py"]
+feature_test_file = "tests/test_task_option_help_groups.py"
+generated_by = "gemini:gemini-3.5-flash"
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "shared"
+network_mode = "no-network"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 900.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

@@ -1,0 +1,50 @@
+PLANT st-medium-34  (target equipment: D-109)
+
+EQUIPMENT AND VALVES:
+  CK-109: valve check
+  D-109: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-108: source header, FROM LP STEAM HDR
+  H-110: source header, FROM HYDROGEN HDR
+  H-111: source header, FROM NITROGEN HDR
+  V-108: valve gate, drawn closed
+  V-111: valve gate, drawn closed
+  V-114: valve globe, drawn closed
+  V-117: valve gate, drawn open
+  V-119: valve gate, drawn open
+  V-122: valve gate, drawn open
+  V-123: valve ball, drawn closed
+  V-124: valve gate, drawn closed
+  V-127: valve gate, drawn open
+  V-128: valve globe, drawn open
+  V-129: valve globe, drawn open
+  V-131: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-109 -- V-108
+  V-108 -- DRAIN-1
+  D-109 -- J-1   [line 4"-LS-1978]
+  J-1 -- V-111
+  V-111 -- DRAIN-2
+  J-1 -- V-114   [line 4"-LS-1978]
+  V-114 -- V-117   [line 4"-LS-1978]
+  V-117 -- V-119   [line 4"-LS-1978]
+  V-119 -- V-122   [line 4"-LS-1978]
+  V-122 -- H-108   [line 4"-LS-1978]
+  D-109 -- J-2   [line 4"-N-8391]
+  J-2 -- V-123
+  V-123 -- DRAIN-3
+  J-2 -- J-3   [line 4"-N-8391]
+  J-3 -- CK-109   [line 4"-N-8391]
+  CK-109 -- J-4   [line 4"-N-8391]
+  J-3 -- V-124   [line 4"-N-8391]
+  V-124 -- J-4   [line 4"-N-8391]
+  J-4 -- V-127   [line 4"-N-8391]
+  V-127 -- V-128   [line 4"-N-8391]
+  V-128 -- J-5   [line 4"-N-8391]
+  J-5 -- V-129   [line 8"-H-6802]
+  V-129 -- V-131   [line 8"-H-6802]
+  V-131 -- H-110   [line 8"-H-6802]
+  J-5 -- H-111   [line 4"-N-8391]

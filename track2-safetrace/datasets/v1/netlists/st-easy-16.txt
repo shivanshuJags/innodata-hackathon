@@ -1,0 +1,34 @@
+PLANT st-easy-16  (target equipment: D-818)
+
+EQUIPMENT AND VALVES:
+  D-818: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-820: source header, FROM SOUR WATER HDR
+  H-822: source header, FROM LP STEAM HDR
+  V-822: valve gate, drawn closed
+  V-823: valve ball, drawn closed
+  V-825: valve ball, drawn open
+  V-827: valve gate, drawn open
+  V-830: valve gate, drawn open
+  V-832: valve gate, drawn closed
+  V-834: valve globe, drawn open
+  V-837: valve globe, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-818 -- V-822
+  V-822 -- DRAIN-1
+  D-818 -- J-1   [line 2"-SW-3522]
+  J-1 -- V-823
+  V-823 -- VENT-2
+  J-1 -- V-825   [line 2"-SW-3522]
+  V-825 -- V-827   [line 2"-SW-3522]
+  V-827 -- V-830   [line 2"-SW-3522]
+  V-830 -- H-820   [line 2"-SW-3522]
+  D-818 -- J-2   [line 2"-LS-1101]
+  J-2 -- V-832
+  V-832 -- DRAIN-3
+  J-2 -- V-834   [line 2"-LS-1101]
+  V-834 -- V-837   [line 2"-LS-1101]
+  V-837 -- H-822   [line 2"-LS-1101]

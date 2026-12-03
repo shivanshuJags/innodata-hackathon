@@ -1,0 +1,41 @@
+PLANT st-medium-9  (target equipment: F-610)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-610: target filter
+  H-610: source header, FROM HP STEAM HDR
+  K-602: source compressor, FUEL GAS
+  T-610: source tank, NITROGEN
+  V-615: valve ball, drawn closed
+  V-618: valve gate, drawn open
+  V-619: valve globe, drawn open
+  V-621: valve gate, drawn open
+  V-623: valve ball, drawn closed
+  V-625: valve gate, drawn open
+  V-626: valve gate, drawn open
+  V-629: valve gate, drawn open
+  V-632: valve gate, drawn closed
+  V-634: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-610 -- V-615
+  V-615 -- DRAIN-1
+  F-610 -- V-618   [line 2"-N-3169]
+  V-618 -- V-619   [line 2"-N-3169]
+  V-619 -- V-621   [line 2"-N-3169]
+  V-621 -- J-1   [line 2"-N-3169]
+  J-1 -- V-623
+  V-623 -- VENT-2
+  J-1 -- T-610   [line 2"-N-3169]
+  F-610 -- J-2   [line 6"-HS-1897]
+  J-2 -- V-625   [line 8"-FG-4238]
+  V-625 -- V-626   [line 8"-FG-4238]
+  V-626 -- K-602   [line 8"-FG-4238]
+  J-2 -- V-629   [line 6"-HS-1897]
+  V-629 -- J-3   [line 6"-HS-1897]
+  J-3 -- V-632
+  V-632 -- DRAIN-3
+  J-3 -- V-634   [line 6"-HS-1897]
+  V-634 -- H-610   [line 6"-HS-1897]

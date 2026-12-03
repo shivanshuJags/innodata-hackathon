@@ -1,0 +1,68 @@
+PLANT st-hard-19  (target equipment: P-907)
+
+EQUIPMENT AND VALVES:
+  CK-917: valve check
+  CK-920: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-915: valve control
+  FV-917: valve control
+  H-919: source header, FROM SOUR WATER HDR
+  H-920: source header, FROM HP STEAM HDR
+  H-921: source header, FROM NITROGEN HDR
+  P-907: target pump
+  V-913: valve gate, drawn closed
+  V-916: valve ball, drawn closed
+  V-919: valve gate, drawn open
+  V-920: valve gate, drawn open
+  V-921: valve globe, drawn closed
+  V-922: valve globe, drawn closed
+  V-923: valve globe, drawn open
+  V-926: valve gate, drawn closed
+  V-928: valve ball, drawn closed
+  V-931: valve ball, drawn open
+  V-933: valve gate, drawn open
+  V-935: valve ball, drawn open
+  V-936: valve globe, drawn closed
+  V-939: valve ball, drawn closed
+  V-942: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-907 -- V-913
+  V-913 -- DRAIN-1
+  P-907 -- J-1   [line 3"-SW-2865]
+  J-1 -- V-916
+  V-916 -- DRAIN-2
+  J-1 -- J-2   [line 3"-SW-2865]
+  J-2 -- V-919   [line 3"-SW-2865]
+  V-919 -- FV-915   [line 3"-SW-2865]
+  FV-915 -- V-920   [line 3"-SW-2865]
+  V-920 -- J-3   [line 3"-SW-2865]
+  J-2 -- V-921   [line 3"-SW-2865]
+  V-921 -- J-3   [line 3"-SW-2865]
+  J-3 -- V-922   [line 3"-SW-2865]
+  V-922 -- V-923   [line 3"-SW-2865]
+  V-923 -- J-4   [line 3"-SW-2865]
+  J-4 -- CK-917   [line 3"-SW-2865]
+  CK-917 -- J-5   [line 3"-SW-2865]
+  J-4 -- V-926   [line 3"-SW-2865]
+  V-926 -- J-5   [line 3"-SW-2865]
+  J-5 -- H-919   [line 3"-SW-2865]
+  P-907 -- J-6   [line 6"-N-9879]
+  J-6 -- V-928
+  V-928 -- DRAIN-3
+  J-6 -- V-931   [line 6"-N-9879]
+  V-931 -- J-7   [line 6"-N-9879]
+  J-7 -- V-933   [line 6"-N-9879]
+  V-933 -- FV-917   [line 6"-N-9879]
+  FV-917 -- V-935   [line 6"-N-9879]
+  V-935 -- J-8   [line 6"-N-9879]
+  J-7 -- V-936   [line 6"-N-9879]
+  V-936 -- J-8   [line 6"-N-9879]
+  J-8 -- V-939   [line 6"-N-9879]
+  V-939 -- J-9   [line 6"-N-9879]
+  J-9 -- V-942   [line 6"-HS-2089]
+  V-942 -- CK-920   [line 6"-HS-2089]
+  CK-920 -- H-920   [line 6"-HS-2089]
+  J-9 -- H-921   [line 6"-N-9879]

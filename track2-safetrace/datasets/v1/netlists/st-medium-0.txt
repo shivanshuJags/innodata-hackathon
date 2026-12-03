@@ -1,0 +1,48 @@
+PLANT st-medium-0  (target equipment: F-704)
+
+EQUIPMENT AND VALVES:
+  CK-720: valve check
+  CK-721: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-704: target filter
+  H-712: source header, FROM CAUSTIC 25% HDR
+  H-715: source header, FROM NITROGEN HDR
+  K-717: source compressor, LP STEAM
+  V-721: valve ball, drawn closed
+  V-722: valve gate, drawn closed
+  V-725: valve globe, drawn open
+  V-728: valve gate, drawn closed
+  V-729: valve gate, drawn closed
+  V-731: valve gate, drawn closed
+  V-733: valve ball, drawn closed
+  V-734: valve ball, drawn open
+  V-735: valve gate, drawn closed
+  V-737: valve ball, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-704 -- V-721
+  V-721 -- DRAIN-1
+  F-704 -- V-722   [line 2"-LS-6409]
+  V-722 -- V-725   [line 2"-LS-6409]
+  V-725 -- J-1   [line 2"-LS-6409]
+  J-1 -- V-728
+  V-728 -- DRAIN-2
+  J-1 -- J-2   [line 2"-LS-6409]
+  J-2 -- V-729   [line 4"-CS-2031]
+  V-729 -- CK-720   [line 4"-CS-2031]
+  CK-720 -- H-712   [line 4"-CS-2031]
+  J-2 -- J-3   [line 2"-LS-6409]
+  J-3 -- CK-721   [line 2"-LS-6409]
+  CK-721 -- J-4   [line 2"-LS-6409]
+  J-3 -- V-731   [line 2"-LS-6409]
+  V-731 -- J-4   [line 2"-LS-6409]
+  J-4 -- K-717   [line 2"-LS-6409]
+  F-704 -- J-5   [line 8"-N-5769]
+  J-5 -- V-733
+  V-733 -- DRAIN-3
+  J-5 -- V-734   [line 8"-N-5769]
+  V-734 -- V-735   [line 8"-N-5769]
+  V-735 -- V-737   [line 8"-N-5769]
+  V-737 -- H-715   [line 8"-N-5769]

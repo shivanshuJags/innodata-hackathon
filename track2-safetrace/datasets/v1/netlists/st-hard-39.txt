@@ -1,0 +1,69 @@
+PLANT st-hard-39  (target equipment: E-514)
+
+EQUIPMENT AND VALVES:
+  CK-512: valve check
+  CK-514: valve check
+  CK-516: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  E-514: target exchanger
+  H-507: source header, FROM HOT WATER HDR
+  K-511: source compressor, SOUR WATER
+  K-514: source compressor, INSTRUMENT AIR
+  T-507: source tank, SULFURIC ACID
+  V-506: valve gate, drawn closed
+  V-509: valve globe, drawn open
+  V-511: valve globe, drawn open
+  V-513: valve gate, drawn closed
+  V-516: valve gate, drawn closed
+  V-518: valve gate, drawn closed
+  V-521: valve globe, drawn open
+  V-522: valve gate, drawn open
+  V-525: valve gate, drawn open
+  V-528: valve gate, drawn closed
+  V-531: valve ball, drawn open
+  V-532: valve gate, drawn open
+  V-535: valve gate, drawn closed
+  V-536: valve gate, drawn open
+  V-537: valve gate, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-514 -- V-506
+  V-506 -- DRAIN-1
+  E-514 -- V-509   [line 6"-IA-9410]
+  V-509 -- V-511   [line 6"-IA-9410]
+  V-511 -- J-1   [line 6"-IA-9410]
+  J-1 -- CK-512   [line 6"-IA-9410]
+  CK-512 -- J-2   [line 6"-IA-9410]
+  J-1 -- V-513   [line 6"-IA-9410]
+  V-513 -- J-2   [line 6"-IA-9410]
+  J-2 -- J-3   [line 6"-IA-9410]
+  J-3 -- V-516
+  V-516 -- DRAIN-2
+  J-3 -- J-4   [line 6"-IA-9410]
+  J-4 -- CK-514   [line 6"-IA-9410]
+  CK-514 -- J-5   [line 6"-IA-9410]
+  J-4 -- V-518   [line 6"-IA-9410]
+  V-518 -- J-5   [line 6"-IA-9410]
+  J-5 -- J-6   [line 6"-IA-9410]
+  J-6 -- V-521   [line 2"-SW-7511]
+  V-521 -- V-522   [line 2"-SW-7511]
+  V-522 -- K-511   [line 2"-SW-7511]
+  J-6 -- K-514   [line 6"-IA-9410]
+  E-514 -- V-525   [line 6"-HW-1069]
+  V-525 -- V-528   [line 6"-HW-1069]
+  V-528 -- V-531   [line 6"-HW-1069]
+  V-531 -- J-7   [line 6"-HW-1069]
+  J-7 -- CK-516   [line 6"-HW-1069]
+  CK-516 -- J-8   [line 6"-HW-1069]
+  J-7 -- V-532   [line 6"-HW-1069]
+  V-532 -- J-8   [line 6"-HW-1069]
+  J-8 -- J-9   [line 6"-HW-1069]
+  J-9 -- V-535
+  V-535 -- VENT-3
+  J-9 -- J-10   [line 6"-HW-1069]
+  J-10 -- V-536   [line 4"-SA-6268]
+  V-536 -- V-537   [line 4"-SA-6268]
+  V-537 -- T-507   [line 4"-SA-6268]
+  J-10 -- H-507   [line 6"-HW-1069]

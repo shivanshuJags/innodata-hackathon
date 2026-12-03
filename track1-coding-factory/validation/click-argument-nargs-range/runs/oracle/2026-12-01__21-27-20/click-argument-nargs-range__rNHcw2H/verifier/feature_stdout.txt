@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.0.2, pluggy-1.7.0
+rootdir: /app
+configfile: pyproject.toml
+collected 13 items
+
+tests/test_task_argument_nargs_range.py .............                    [100%]
+
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_task_argument_nargs_range.py::test_min_args_success
+PASSED tests/test_task_argument_nargs_range.py::test_min_args_failure_too_few
+PASSED tests/test_task_argument_nargs_range.py::test_min_args_failure_zero
+PASSED tests/test_task_argument_nargs_range.py::test_max_args_success
+PASSED tests/test_task_argument_nargs_range.py::test_max_args_failure_too_many
+PASSED tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_success
+PASSED tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_underflow
+PASSED tests/test_task_argument_nargs_range.py::test_min_and_max_args_range_overflow
+PASSED tests/test_task_argument_nargs_range.py::test_invalid_nargs_default_raises_value_error
+PASSED tests/test_task_argument_nargs_range.py::test_invalid_nargs_one_raises_value_error
+PASSED tests/test_task_argument_nargs_range.py::test_invalid_nargs_zero_raises_value_error
+PASSED tests/test_task_argument_nargs_range.py::test_min_greater_than_max_raises_value_error
+PASSED tests/test_task_argument_nargs_range.py::test_typed_variadic_argument
+============================== 13 passed in 0.02s ==============================

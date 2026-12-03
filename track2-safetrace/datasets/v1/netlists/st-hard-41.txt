@@ -1,0 +1,69 @@
+PLANT st-hard-41  (target equipment: F-609)
+
+EQUIPMENT AND VALVES:
+  CK-607: valve check
+  CK-608: valve check
+  CK-611: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-609: target filter
+  FV-620: valve control
+  H-621: source header, FROM CAUSTIC 25% HDR
+  H-622: source header, FROM LP STEAM HDR
+  K-618: source compressor, HP STEAM
+  K-619: source compressor, NITROGEN
+  V-608: valve gate, drawn closed
+  V-609: valve gate, drawn closed
+  V-610: valve gate, drawn closed
+  V-611: valve gate, drawn open
+  V-614: valve gate, drawn open
+  V-617: valve gate, drawn open
+  V-618: valve globe, drawn open
+  V-619: valve globe, drawn closed
+  V-620: valve gate, drawn closed
+  V-622: valve globe, drawn open
+  V-623: valve gate, drawn closed
+  V-626: valve globe, drawn open
+  V-629: valve globe, drawn open
+  V-632: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-609 -- V-608
+  V-608 -- DRAIN-1
+  F-609 -- V-609   [line 8"-HS-1974]
+  V-609 -- J-1   [line 8"-HS-1974]
+  J-1 -- V-610
+  V-610 -- VENT-2
+  J-1 -- V-611   [line 8"-HS-1974]
+  V-611 -- V-614   [line 8"-HS-1974]
+  V-614 -- J-2   [line 8"-HS-1974]
+  J-2 -- V-617   [line 8"-HS-1974]
+  V-617 -- FV-620   [line 8"-HS-1974]
+  FV-620 -- V-618   [line 8"-HS-1974]
+  V-618 -- J-3   [line 8"-HS-1974]
+  J-2 -- V-619   [line 8"-HS-1974]
+  V-619 -- J-3   [line 8"-HS-1974]
+  J-3 -- J-4   [line 8"-HS-1974]
+  J-4 -- CK-607   [line 8"-HS-1974]
+  CK-607 -- J-5   [line 8"-HS-1974]
+  J-4 -- V-620   [line 8"-HS-1974]
+  V-620 -- J-5   [line 8"-HS-1974]
+  J-5 -- K-618   [line 8"-HS-1974]
+  F-609 -- V-622   [line 2"-LS-2407]
+  V-622 -- J-6   [line 2"-LS-2407]
+  J-6 -- CK-608   [line 2"-LS-2407]
+  CK-608 -- J-7   [line 2"-LS-2407]
+  J-6 -- V-623   [line 2"-LS-2407]
+  V-623 -- J-7   [line 2"-LS-2407]
+  J-7 -- J-8   [line 2"-LS-2407]
+  J-8 -- V-626   [line 2"-N-3091]
+  V-626 -- CK-611   [line 2"-N-3091]
+  CK-611 -- K-619   [line 2"-N-3091]
+  J-8 -- J-9   [line 2"-LS-2407]
+  J-9 -- V-629   [line 3"-CS-4614]
+  V-629 -- H-621   [line 3"-CS-4614]
+  J-9 -- J-10   [line 2"-LS-2407]
+  J-10 -- V-632
+  V-632 -- DRAIN-3
+  J-10 -- H-622   [line 2"-LS-2407]

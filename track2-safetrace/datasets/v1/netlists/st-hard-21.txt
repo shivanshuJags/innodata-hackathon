@@ -1,0 +1,66 @@
+PLANT st-hard-21  (target equipment: E-717)
+
+EQUIPMENT AND VALVES:
+  CK-722: valve check
+  CK-725: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-717: target exchanger
+  FV-704: valve control
+  H-708: source header, FROM HYDROGEN HDR
+  H-709: source header, FROM AMMONIA HDR
+  K-722: source compressor, INSTRUMENT AIR
+  V-706: valve gate, drawn closed
+  V-708: valve gate, drawn closed
+  V-710: valve ball, drawn closed
+  V-711: valve ball, drawn closed
+  V-714: valve gate, drawn open
+  V-715: valve gate, drawn open
+  V-716: valve globe, drawn open
+  V-719: valve gate, drawn closed
+  V-720: valve globe, drawn open
+  V-723: valve gate, drawn closed
+  V-724: valve gate, drawn open
+  V-727: valve gate, drawn closed
+  V-729: valve ball, drawn open
+  V-730: valve ball, drawn closed
+  V-731: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-717 -- V-706
+  V-706 -- DRAIN-1
+  E-717 -- V-708   [line 6"-H-8239]
+  V-708 -- V-710   [line 6"-H-8239]
+  V-710 -- J-1   [line 6"-H-8239]
+  J-1 -- V-711
+  V-711 -- VENT-2
+  J-1 -- J-2   [line 6"-H-8239]
+  J-2 -- V-714   [line 6"-H-8239]
+  V-714 -- FV-704   [line 6"-H-8239]
+  FV-704 -- V-715   [line 6"-H-8239]
+  V-715 -- J-3   [line 6"-H-8239]
+  J-2 -- V-716   [line 6"-H-8239]
+  V-716 -- J-3   [line 6"-H-8239]
+  J-3 -- J-4   [line 6"-H-8239]
+  J-4 -- CK-722   [line 6"-H-8239]
+  CK-722 -- J-5   [line 6"-H-8239]
+  J-4 -- V-719   [line 6"-H-8239]
+  V-719 -- J-5   [line 6"-H-8239]
+  J-5 -- V-720   [line 6"-H-8239]
+  V-720 -- H-708   [line 6"-H-8239]
+  E-717 -- V-723   [line 4"-AM-6983]
+  V-723 -- J-6   [line 4"-AM-6983]
+  J-6 -- CK-725   [line 4"-AM-6983]
+  CK-725 -- J-7   [line 4"-AM-6983]
+  J-6 -- V-724   [line 4"-AM-6983]
+  V-724 -- J-7   [line 4"-AM-6983]
+  J-7 -- J-8   [line 4"-AM-6983]
+  J-8 -- V-727   [line 8"-IA-2846]
+  V-727 -- V-729   [line 8"-IA-2846]
+  V-729 -- K-722   [line 8"-IA-2846]
+  J-8 -- J-9   [line 4"-AM-6983]
+  J-9 -- V-730
+  V-730 -- DRAIN-3
+  J-9 -- V-731   [line 4"-AM-6983]
+  V-731 -- H-709   [line 4"-AM-6983]

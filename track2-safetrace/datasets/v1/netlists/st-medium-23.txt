@@ -1,0 +1,50 @@
+PLANT st-medium-23  (target equipment: D-204)
+
+EQUIPMENT AND VALVES:
+  D-204: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-205: valve control
+  H-214: source header, FROM CRUDE OIL HDR
+  H-215: source header, FROM CAUSTIC 25% HDR
+  K-212: source compressor, INSTRUMENT AIR
+  V-205: valve gate, drawn closed
+  V-208: valve ball, drawn open
+  V-211: valve globe, drawn closed
+  V-214: valve gate, drawn closed
+  V-217: valve ball, drawn closed
+  V-220: valve gate, drawn open
+  V-222: valve gate, drawn open
+  V-224: valve globe, drawn closed
+  V-227: valve gate, drawn closed
+  V-228: valve globe, drawn open
+  V-231: valve ball, drawn closed
+  V-233: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-204 -- V-205
+  V-205 -- DRAIN-1
+  D-204 -- V-208   [line 8"-IA-8066]
+  V-208 -- J-1   [line 8"-IA-8066]
+  J-1 -- V-211   [line 2"-PC-8767]
+  V-211 -- H-214   [line 2"-PC-8767]
+  J-1 -- V-214   [line 8"-IA-8066]
+  V-214 -- J-2   [line 8"-IA-8066]
+  J-2 -- V-217
+  V-217 -- DRAIN-2
+  J-2 -- J-3   [line 8"-IA-8066]
+  J-3 -- V-220   [line 8"-IA-8066]
+  V-220 -- FV-205   [line 8"-IA-8066]
+  FV-205 -- V-222   [line 8"-IA-8066]
+  V-222 -- J-4   [line 8"-IA-8066]
+  J-3 -- V-224   [line 8"-IA-8066]
+  V-224 -- J-4   [line 8"-IA-8066]
+  J-4 -- K-212   [line 8"-IA-8066]
+  D-204 -- V-227   [line 2"-CS-7056]
+  V-227 -- V-228   [line 2"-CS-7056]
+  V-228 -- J-5   [line 2"-CS-7056]
+  J-5 -- V-231
+  V-231 -- DRAIN-3
+  J-5 -- V-233   [line 2"-CS-7056]
+  V-233 -- H-215   [line 2"-CS-7056]

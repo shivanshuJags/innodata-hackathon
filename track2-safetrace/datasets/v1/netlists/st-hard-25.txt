@@ -1,0 +1,70 @@
+PLANT st-hard-25  (target equipment: F-109)
+
+EQUIPMENT AND VALVES:
+  CK-110: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  F-109: target filter
+  FV-104: valve control
+  FV-106: valve control
+  H-104: source header, FROM NITROGEN HDR
+  K-113: source compressor, AMMONIA
+  T-109: source tank, LP STEAM
+  V-119: valve ball, drawn closed
+  V-122: valve gate, drawn closed
+  V-124: valve gate, drawn open
+  V-127: valve globe, drawn open
+  V-129: valve globe, drawn open
+  V-130: valve ball, drawn open
+  V-132: valve globe, drawn closed
+  V-135: valve globe, drawn open
+  V-137: valve gate, drawn open
+  V-140: valve globe, drawn open
+  V-142: valve ball, drawn open
+  V-144: valve globe, drawn open
+  V-147: valve ball, drawn closed
+  V-149: valve globe, drawn open
+  V-152: valve ball, drawn open
+  V-153: valve globe, drawn open
+  V-155: valve ball, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-109 -- V-119
+  V-119 -- DRAIN-1
+  F-109 -- J-1   [line 8"-AM-6837]
+  J-1 -- V-122
+  V-122 -- DRAIN-2
+  J-1 -- J-2   [line 8"-AM-6837]
+  J-2 -- CK-110   [line 8"-AM-6837]
+  CK-110 -- J-3   [line 8"-AM-6837]
+  J-2 -- V-124   [line 8"-AM-6837]
+  V-124 -- J-3   [line 8"-AM-6837]
+  J-3 -- V-127   [line 8"-AM-6837]
+  V-127 -- J-4   [line 8"-AM-6837]
+  J-4 -- V-129   [line 8"-AM-6837]
+  V-129 -- FV-104   [line 8"-AM-6837]
+  FV-104 -- V-130   [line 8"-AM-6837]
+  V-130 -- J-5   [line 8"-AM-6837]
+  J-4 -- V-132   [line 8"-AM-6837]
+  V-132 -- J-5   [line 8"-AM-6837]
+  J-5 -- V-135   [line 8"-AM-6837]
+  V-135 -- V-137   [line 8"-AM-6837]
+  V-137 -- V-140   [line 8"-AM-6837]
+  V-140 -- K-113   [line 8"-AM-6837]
+  F-109 -- J-6   [line 2"-N-2517]
+  J-6 -- V-142   [line 8"-LS-9859]
+  V-142 -- V-144   [line 8"-LS-9859]
+  V-144 -- T-109   [line 8"-LS-9859]
+  J-6 -- J-7   [line 2"-N-2517]
+  J-7 -- V-147
+  V-147 -- VENT-3
+  J-7 -- J-8   [line 2"-N-2517]
+  J-8 -- V-149   [line 2"-N-2517]
+  V-149 -- FV-106   [line 2"-N-2517]
+  FV-106 -- V-152   [line 2"-N-2517]
+  V-152 -- J-9   [line 2"-N-2517]
+  J-8 -- V-153   [line 2"-N-2517]
+  V-153 -- J-9   [line 2"-N-2517]
+  J-9 -- V-155   [line 2"-N-2517]
+  V-155 -- H-104   [line 2"-N-2517]

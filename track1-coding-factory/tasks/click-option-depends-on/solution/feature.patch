@@ -1,0 +1,107 @@
+diff --git a/CHANGES.md b/CHANGES.md
+index 9fdc700..6e77057 100644
+--- a/CHANGES.md
++++ b/CHANGES.md
+@@ -1,3 +1,9 @@
++## Version 8.6.0
++
++Unreleased
++
++- Add `depends_on` parameter to `Option` to enforce option prerequisites.
++
+ ## Version 8.5.1
+ 
+ Released 2026-11-09
+diff --git a/src/click/core.py b/src/click/core.py
+index e4b6b57..4a3d16c 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -27,6 +27,7 @@ from .exceptions import Abort
+ from .exceptions import BadParameter
+ from .exceptions import ClickException
+ from .exceptions import Exit
++from .exceptions import BadOptionUsage
+ from .exceptions import MissingParameter
+ from .exceptions import NoArgsIsHelpError
+ from .exceptions import NoSuchCommand
+@@ -2999,6 +3000,7 @@ class Option(Parameter):
+         show_choices: bool = True,
+         show_envvar: bool = False,
+         deprecated: bool | str = False,
++        depends_on: str | cabc.Sequence[str] | None = None,
+         **attrs: t.Any,
+     ) -> None:
+         super().__init__(
+@@ -3053,6 +3055,13 @@ class Option(Parameter):
+         self.show_default = show_default
+         self.show_choices = show_choices
+         self.show_envvar = show_envvar
++        self.depends_on: list[str] = (
++            [depends_on]
++            if isinstance(depends_on, str)
++            else list(depends_on)
++            if depends_on is not None
++            else []
++        )
+ 
+         # Phase 5: validate. Raises on illegal kwarg combinations.
+         self._validate(prompt, deprecated)
+@@ -3694,6 +3703,58 @@ class Option(Parameter):
+         # in the normal case, rely on Parameter.process_value
+         return super().process_value(ctx, value)
+ 
++    def handle_parse_result(
++        self, ctx: Context, opts: cabc.Mapping[str, t.Any], args: list[str]
++    ) -> tuple[t.Any, list[str]]:
++        rv, args = super().handle_parse_result(ctx, opts, args)
++
++        if self.depends_on:
++            opt_name = self.opts[0] if self.opts else self.name
++
++            for dep_name in self.depends_on:
++                dep_param = None
++                if ctx.command is not None:
++                    for param in ctx.command.get_params(ctx):
++                        if (
++                            param.name == dep_name
++                            or dep_name in param.opts
++                            or dep_name in param.secondary_opts
++                            or param.name == dep_name.lstrip("-").replace("-", "_")
++                        ):
++                            dep_param = param
++                            break
++
++                if dep_param is None:
++                    raise ValueError(
++                        f"Option '{opt_name}' depends on unknown option '{dep_name}'."
++                    )
++
++                source = ctx.get_parameter_source(self.name)
++                if source is not None and source != ParameterSource.DEFAULT:
++                    dep_source = ctx.get_parameter_source(dep_param.name)
++                    if dep_source is None:
++                        if (
++                            opts.get(dep_param.name, UNSET) is not UNSET
++                            or dep_param.resolve_envvar_value(ctx) is not None
++                            or ctx._default_map_has(dep_param.name)
++                        ):
++                            dep_source = ParameterSource.COMMANDLINE
++                        else:
++                            dep_source = ParameterSource.DEFAULT
++
++                    if dep_source == ParameterSource.DEFAULT:
++                        if not ctx.resilient_parsing:
++                            raise BadOptionUsage(
++                                opt_name,
++                                _(
++                                    "Option '{option}' requires option"
++                                    " '{missing}' to be specified."
++                                ).format(option=opt_name, missing=dep_name),
++                                ctx=ctx,
++                            )
++
++        return rv, args
++
+ 
+ class Argument(Parameter):
+     """Arguments are positional parameters to a command.  They generally

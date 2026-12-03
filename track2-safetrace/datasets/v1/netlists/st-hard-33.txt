@@ -1,0 +1,86 @@
+PLANT st-hard-33  (target equipment: E-411)
+
+EQUIPMENT AND VALVES:
+  CK-413: valve check
+  CK-415: valve check
+  CK-417: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-411: target exchanger
+  FV-406: valve control
+  FV-408: valve control
+  H-408: source header, FROM HP STEAM HDR
+  H-411: source header, FROM FUEL GAS HDR
+  K-415: source compressor, INSTRUMENT AIR
+  T-402: source tank, CAUSTIC 25%
+  V-413: valve ball, drawn closed
+  V-414: valve ball, drawn closed
+  V-415: valve ball, drawn open
+  V-418: valve ball, drawn closed
+  V-419: valve gate, drawn closed
+  V-421: valve gate, drawn open
+  V-422: valve gate, drawn open
+  V-424: valve gate, drawn open
+  V-426: valve globe, drawn closed
+  V-427: valve gate, drawn open
+  V-430: valve globe, drawn closed
+  V-433: valve gate, drawn closed
+  V-435: valve globe, drawn open
+  V-437: valve globe, drawn open
+  V-438: valve gate, drawn closed
+  V-441: valve ball, drawn open
+  V-444: valve gate, drawn open
+  V-446: valve globe, drawn open
+  V-448: valve ball, drawn closed
+  V-451: valve ball, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-411 -- V-413
+  V-413 -- DRAIN-1
+  E-411 -- V-414   [line 8"-IA-7981]
+  V-414 -- V-415   [line 8"-IA-7981]
+  V-415 -- J-1   [line 8"-IA-7981]
+  J-1 -- V-418
+  V-418 -- DRAIN-2
+  J-1 -- J-2   [line 8"-IA-7981]
+  J-2 -- CK-413   [line 8"-IA-7981]
+  CK-413 -- J-3   [line 8"-IA-7981]
+  J-2 -- V-419   [line 8"-IA-7981]
+  V-419 -- J-3   [line 8"-IA-7981]
+  J-3 -- V-421   [line 8"-IA-7981]
+  V-421 -- J-4   [line 8"-IA-7981]
+  J-4 -- V-422   [line 8"-IA-7981]
+  V-422 -- FV-406   [line 8"-IA-7981]
+  FV-406 -- V-424   [line 8"-IA-7981]
+  V-424 -- J-5   [line 8"-IA-7981]
+  J-4 -- V-426   [line 8"-IA-7981]
+  V-426 -- J-5   [line 8"-IA-7981]
+  J-5 -- V-427   [line 8"-IA-7981]
+  V-427 -- K-415   [line 8"-IA-7981]
+  E-411 -- V-430   [line 6"-CS-6866]
+  V-430 -- J-6   [line 6"-CS-6866]
+  J-6 -- V-433   [line 8"-HS-8919]
+  V-433 -- CK-415   [line 8"-HS-8919]
+  CK-415 -- H-408   [line 8"-HS-8919]
+  J-6 -- J-7   [line 6"-CS-6866]
+  J-7 -- V-435   [line 6"-FG-5269]
+  V-435 -- V-437   [line 6"-FG-5269]
+  V-437 -- H-411   [line 6"-FG-5269]
+  J-7 -- J-8   [line 6"-CS-6866]
+  J-8 -- CK-417   [line 6"-CS-6866]
+  CK-417 -- J-9   [line 6"-CS-6866]
+  J-8 -- V-438   [line 6"-CS-6866]
+  V-438 -- J-9   [line 6"-CS-6866]
+  J-9 -- J-10   [line 6"-CS-6866]
+  J-10 -- V-441   [line 6"-CS-6866]
+  V-441 -- FV-408   [line 6"-CS-6866]
+  FV-408 -- V-444   [line 6"-CS-6866]
+  V-444 -- J-11   [line 6"-CS-6866]
+  J-10 -- V-446   [line 6"-CS-6866]
+  V-446 -- J-11   [line 6"-CS-6866]
+  J-11 -- J-12   [line 6"-CS-6866]
+  J-12 -- V-448
+  V-448 -- DRAIN-3
+  J-12 -- V-451   [line 6"-CS-6866]
+  V-451 -- T-402   [line 6"-CS-6866]

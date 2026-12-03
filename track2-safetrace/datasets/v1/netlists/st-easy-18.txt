@@ -1,0 +1,32 @@
+PLANT st-easy-18  (target equipment: E-217)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-217: target exchanger
+  H-212: source header, FROM CAUSTIC 25% HDR
+  T-212: source tank, CRUDE OIL
+  V-209: valve gate, drawn closed
+  V-211: valve ball, drawn open
+  V-214: valve globe, drawn open
+  V-216: valve ball, drawn open
+  V-219: valve ball, drawn closed
+  V-222: valve globe, drawn closed
+  V-225: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-217 -- V-209
+  V-209 -- DRAIN-1
+  E-217 -- V-211   [line 8"-PC-9318]
+  V-211 -- V-214   [line 8"-PC-9318]
+  V-214 -- V-216   [line 8"-PC-9318]
+  V-216 -- J-1   [line 8"-PC-9318]
+  J-1 -- V-219
+  V-219 -- DRAIN-2
+  J-1 -- T-212   [line 8"-PC-9318]
+  E-217 -- V-222   [line 6"-CS-3625]
+  V-222 -- J-2   [line 6"-CS-3625]
+  J-2 -- V-225
+  V-225 -- DRAIN-3
+  J-2 -- H-212   [line 6"-CS-3625]

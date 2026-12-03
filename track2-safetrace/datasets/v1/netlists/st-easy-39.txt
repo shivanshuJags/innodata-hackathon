@@ -1,0 +1,39 @@
+PLANT st-easy-39  (target equipment: E-514)
+
+EQUIPMENT AND VALVES:
+  CK-519: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  E-514: target exchanger
+  K-522: source compressor, HOT WATER
+  T-523: source tank, SOUR WATER
+  T-524: source tank, INSTRUMENT AIR
+  V-506: valve gate, drawn closed
+  V-509: valve ball, drawn open
+  V-512: valve gate, drawn open
+  V-515: valve gate, drawn closed
+  V-517: valve ball, drawn open
+  V-520: valve globe, drawn open
+  V-521: valve gate, drawn closed
+  V-522: valve ball, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-514 -- V-506
+  V-506 -- DRAIN-1
+  E-514 -- V-509   [line 6"-IA-9410]
+  V-509 -- V-512   [line 6"-IA-9410]
+  V-512 -- J-1   [line 6"-IA-9410]
+  J-1 -- V-515
+  V-515 -- DRAIN-2
+  J-1 -- J-2   [line 6"-IA-9410]
+  J-2 -- V-517   [line 6"-SW-7241]
+  V-517 -- CK-519   [line 6"-SW-7241]
+  CK-519 -- T-523   [line 6"-SW-7241]
+  J-2 -- T-524   [line 6"-IA-9410]
+  E-514 -- V-520   [line 4"-HW-4858]
+  V-520 -- V-521   [line 4"-HW-4858]
+  V-521 -- J-3   [line 4"-HW-4858]
+  J-3 -- V-522
+  V-522 -- VENT-3
+  J-3 -- K-522   [line 4"-HW-4858]

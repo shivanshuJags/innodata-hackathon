@@ -1,0 +1,61 @@
+PLANT st-medium-20  (target equipment: E-506)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  E-506: target exchanger
+  FV-504: valve control
+  FV-505: valve control
+  H-523: source header, FROM AMMONIA HDR
+  K-515: source compressor, HYDROGEN
+  T-505: source tank, SOUR WATER
+  V-513: valve ball, drawn closed
+  V-515: valve ball, drawn open
+  V-518: valve gate, drawn open
+  V-520: valve gate, drawn closed
+  V-521: valve gate, drawn closed
+  V-522: valve gate, drawn open
+  V-524: valve ball, drawn open
+  V-527: valve globe, drawn closed
+  V-530: valve gate, drawn open
+  V-532: valve gate, drawn open
+  V-533: valve globe, drawn closed
+  V-535: valve gate, drawn open
+  V-538: valve ball, drawn closed
+  V-539: valve gate, drawn open
+  V-540: valve gate, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-506 -- V-513
+  V-513 -- DRAIN-1
+  E-506 -- V-515   [line 6"-AM-2334]
+  V-515 -- V-518   [line 6"-AM-2334]
+  V-518 -- V-520   [line 6"-AM-2334]
+  V-520 -- J-1   [line 6"-AM-2334]
+  J-1 -- V-521
+  V-521 -- DRAIN-2
+  J-1 -- J-2   [line 6"-AM-2334]
+  J-2 -- V-522   [line 6"-AM-2334]
+  V-522 -- FV-504   [line 6"-AM-2334]
+  FV-504 -- V-524   [line 6"-AM-2334]
+  V-524 -- J-3   [line 6"-AM-2334]
+  J-2 -- V-527   [line 6"-AM-2334]
+  V-527 -- J-3   [line 6"-AM-2334]
+  J-3 -- H-523   [line 6"-AM-2334]
+  E-506 -- J-4   [line 3"-SW-5485]
+  J-4 -- V-530   [line 3"-SW-5485]
+  V-530 -- FV-505   [line 3"-SW-5485]
+  FV-505 -- V-532   [line 3"-SW-5485]
+  V-532 -- J-5   [line 3"-SW-5485]
+  J-4 -- V-533   [line 3"-SW-5485]
+  V-533 -- J-5   [line 3"-SW-5485]
+  J-5 -- V-535   [line 3"-SW-5485]
+  V-535 -- V-538   [line 3"-SW-5485]
+  V-538 -- J-6   [line 3"-SW-5485]
+  J-6 -- V-539   [line 8"-H-1890]
+  V-539 -- K-515   [line 8"-H-1890]
+  J-6 -- J-7   [line 3"-SW-5485]
+  J-7 -- V-540
+  V-540 -- VENT-3
+  J-7 -- T-505   [line 3"-SW-5485]

@@ -1,0 +1,35 @@
+PLANT st-easy-44  (target equipment: F-921)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  F-921: target filter
+  H-904: source header, FROM SOUR WATER HDR
+  K-917: source compressor, INSTRUMENT AIR
+  K-920: source compressor, HYDROGEN
+  V-921: valve ball, drawn closed
+  V-923: valve ball, drawn open
+  V-926: valve gate, drawn closed
+  V-927: valve gate, drawn open
+  V-930: valve gate, drawn open
+  V-931: valve gate, drawn open
+  V-933: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-921 -- V-921
+  V-921 -- DRAIN-1
+  F-921 -- V-923   [line 4"-IA-5632]
+  V-923 -- J-1   [line 4"-IA-5632]
+  J-1 -- V-926
+  V-926 -- VENT-2
+  J-1 -- J-2   [line 4"-IA-5632]
+  J-2 -- V-927   [line 6"-SW-2569]
+  V-927 -- H-904   [line 6"-SW-2569]
+  J-2 -- V-930   [line 4"-IA-5632]
+  V-930 -- K-917   [line 4"-IA-5632]
+  F-921 -- V-931   [line 4"-H-7054]
+  V-931 -- J-3   [line 4"-H-7054]
+  J-3 -- V-933
+  V-933 -- VENT-3
+  J-3 -- K-920   [line 4"-H-7054]

@@ -1,0 +1,84 @@
+{
+ "task": "click-option-depends-on",
+ "base_commit": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+ "validated_at": "2026-12-01T16:00:30+00:00",
+ "lists": {
+  "fail_to_pass": 14,
+  "pass_to_pass": 2410,
+  "seconds": 10.6
+ },
+ "harbor": {
+  "nop": {
+   "agent": "nop",
+   "reward": 0.0,
+   "exit_code": 0,
+   "seconds": 40.7,
+   "feature_passed": 0,
+   "regression_failures": 0,
+   "log_tail": ""
+  },
+  "oracle": {
+   "agent": "oracle",
+   "reward": 1.0,
+   "exit_code": 0,
+   "seconds": 42.9,
+   "feature_passed": 14,
+   "regression_failures": 0,
+   "log_tail": ""
+  }
+ },
+ "mutation": {
+  "results": [
+   {
+    "name": "inverted_explicit_source_check",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.5,
+    "feature_passed": 7,
+    "feature_total": 14,
+    "regression_failures": 0
+   },
+   {
+    "name": "accept_default_as_satisfying_dependency",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.6428571428571429,
+    "feature_passed": 9,
+    "feature_total": 14,
+    "regression_failures": 0
+   },
+   {
+    "name": "do_not_normalize_str_depends_on",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.21428571428571427,
+    "feature_passed": 3,
+    "feature_total": 14,
+    "regression_failures": 0
+   },
+   {
+    "name": "ignore_unknown_option_in_depends_on",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.9285714285714286,
+    "feature_passed": 13,
+    "feature_total": 14,
+    "regression_failures": 0
+   },
+   {
+    "name": "auto_drop:src/click/core.py",
+    "kind": "behaviour",
+    "status": "ran",
+    "reward": 0.0,
+    "feature_passed": 0,
+    "feature_total": 14,
+    "regression_failures": 0
+   }
+  ],
+  "killed": 5,
+  "total": 5,
+  "seconds": 25.9
+ },
+ "problems": [],
+ "passed": true
+}

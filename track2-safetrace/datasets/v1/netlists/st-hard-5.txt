@@ -1,0 +1,82 @@
+PLANT st-hard-5  (target equipment: D-618)
+
+EQUIPMENT AND VALVES:
+  CK-604: valve check
+  CK-605: valve check
+  CK-607: valve check
+  D-618: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  FV-610: valve control
+  FV-613: valve control
+  H-616: source header, FROM FUEL GAS HDR
+  H-617: source header, FROM HYDROGEN HDR
+  K-614: source compressor, AMMONIA
+  T-612: source tank, CRUDE OIL
+  V-609: valve gate, drawn closed
+  V-612: valve gate, drawn open
+  V-613: valve gate, drawn open
+  V-615: valve gate, drawn closed
+  V-617: valve ball, drawn open
+  V-618: valve gate, drawn open
+  V-620: valve ball, drawn open
+  V-623: valve globe, drawn open
+  V-625: valve gate, drawn closed
+  V-628: valve gate, drawn closed
+  V-630: valve globe, drawn open
+  V-633: valve ball, drawn closed
+  V-634: valve gate, drawn open
+  V-635: valve gate, drawn open
+  V-636: valve ball, drawn open
+  V-638: valve ball, drawn open
+  V-640: valve gate, drawn open
+  V-642: valve globe, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-618 -- V-609
+  V-609 -- DRAIN-1
+  D-618 -- V-612   [line 3"-PC-2178]
+  V-612 -- V-613   [line 3"-PC-2178]
+  V-613 -- J-1   [line 3"-PC-2178]
+  J-1 -- V-615
+  V-615 -- VENT-2
+  J-1 -- V-617   [line 3"-PC-2178]
+  V-617 -- J-2   [line 3"-PC-2178]
+  J-2 -- V-618   [line 3"-PC-2178]
+  V-618 -- FV-610   [line 3"-PC-2178]
+  FV-610 -- V-620   [line 3"-PC-2178]
+  V-620 -- J-3   [line 3"-PC-2178]
+  J-2 -- V-623   [line 3"-PC-2178]
+  V-623 -- J-3   [line 3"-PC-2178]
+  J-3 -- J-4   [line 3"-PC-2178]
+  J-4 -- CK-604   [line 3"-PC-2178]
+  CK-604 -- J-5   [line 3"-PC-2178]
+  J-4 -- V-625   [line 3"-PC-2178]
+  V-625 -- J-5   [line 3"-PC-2178]
+  J-5 -- T-612   [line 3"-PC-2178]
+  D-618 -- J-6   [line 6"-H-6173]
+  J-6 -- V-628   [line 2"-FG-8419]
+  V-628 -- CK-605   [line 2"-FG-8419]
+  CK-605 -- H-616   [line 2"-FG-8419]
+  J-6 -- V-630   [line 6"-H-6173]
+  V-630 -- J-7   [line 6"-H-6173]
+  J-7 -- V-633
+  V-633 -- VENT-3
+  J-7 -- J-8   [line 6"-H-6173]
+  J-8 -- CK-607   [line 6"-H-6173]
+  CK-607 -- J-9   [line 6"-H-6173]
+  J-8 -- V-634   [line 6"-H-6173]
+  V-634 -- J-9   [line 6"-H-6173]
+  J-9 -- J-10   [line 6"-H-6173]
+  J-10 -- V-635   [line 2"-AM-8093]
+  V-635 -- V-636   [line 2"-AM-8093]
+  V-636 -- K-614   [line 2"-AM-8093]
+  J-10 -- J-11   [line 6"-H-6173]
+  J-11 -- V-638   [line 6"-H-6173]
+  V-638 -- FV-613   [line 6"-H-6173]
+  FV-613 -- V-640   [line 6"-H-6173]
+  V-640 -- J-12   [line 6"-H-6173]
+  J-11 -- V-642   [line 6"-H-6173]
+  V-642 -- J-12   [line 6"-H-6173]
+  J-12 -- H-617   [line 6"-H-6173]

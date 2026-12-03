@@ -1,0 +1,59 @@
+PLANT st-medium-17  (target equipment: F-514)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  F-514: target filter
+  FV-512: valve control
+  FV-514: valve control
+  H-504: source header, FROM HOT WATER HDR
+  H-506: source header, FROM FUEL GAS HDR
+  T-510: source tank, HYDROGEN
+  V-519: valve gate, drawn closed
+  V-522: valve gate, drawn closed
+  V-525: valve globe, drawn open
+  V-528: valve gate, drawn open
+  V-531: valve globe, drawn open
+  V-533: valve globe, drawn open
+  V-536: valve globe, drawn closed
+  V-538: valve gate, drawn open
+  V-539: valve ball, drawn open
+  V-542: valve gate, drawn open
+  V-544: valve globe, drawn closed
+  V-546: valve gate, drawn open
+  V-548: valve ball, drawn closed
+  V-551: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-514 -- V-519
+  V-519 -- DRAIN-1
+  F-514 -- J-1   [line 8"-HW-4440]
+  J-1 -- V-522
+  V-522 -- VENT-2
+  J-1 -- V-525   [line 8"-HW-4440]
+  V-525 -- V-528   [line 8"-HW-4440]
+  V-528 -- J-2   [line 8"-HW-4440]
+  J-2 -- V-531   [line 8"-HW-4440]
+  V-531 -- FV-512   [line 8"-HW-4440]
+  FV-512 -- V-533   [line 8"-HW-4440]
+  V-533 -- J-3   [line 8"-HW-4440]
+  J-2 -- V-536   [line 8"-HW-4440]
+  V-536 -- J-3   [line 8"-HW-4440]
+  J-3 -- H-504   [line 8"-HW-4440]
+  F-514 -- J-4   [line 8"-FG-1084]
+  J-4 -- V-538   [line 8"-H-9734]
+  V-538 -- T-510   [line 8"-H-9734]
+  J-4 -- J-5   [line 8"-FG-1084]
+  J-5 -- V-539   [line 8"-FG-1084]
+  V-539 -- FV-514   [line 8"-FG-1084]
+  FV-514 -- V-542   [line 8"-FG-1084]
+  V-542 -- J-6   [line 8"-FG-1084]
+  J-5 -- V-544   [line 8"-FG-1084]
+  V-544 -- J-6   [line 8"-FG-1084]
+  J-6 -- V-546   [line 8"-FG-1084]
+  V-546 -- V-548   [line 8"-FG-1084]
+  V-548 -- J-7   [line 8"-FG-1084]
+  J-7 -- V-551
+  V-551 -- VENT-3
+  J-7 -- H-506   [line 8"-FG-1084]

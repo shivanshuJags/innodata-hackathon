@@ -1,0 +1,84 @@
+PLANT st-hard-40  (target equipment: F-903)
+
+EQUIPMENT AND VALVES:
+  CK-904: valve check
+  CK-907: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-903: target filter
+  FV-909: valve control
+  FV-911: valve control
+  FV-912: valve control
+  H-907: source header, FROM CAUSTIC 25% HDR
+  K-902: source compressor, HP STEAM
+  K-903: source compressor, CRUDE OIL
+  T-903: source tank, FUEL GAS
+  V-923: valve gate, drawn closed
+  V-926: valve gate, drawn closed
+  V-928: valve gate, drawn open
+  V-931: valve ball, drawn open
+  V-933: valve globe, drawn open
+  V-936: valve gate, drawn open
+  V-939: valve globe, drawn closed
+  V-942: valve gate, drawn closed
+  V-943: valve globe, drawn closed
+  V-945: valve gate, drawn open
+  V-946: valve gate, drawn open
+  V-949: valve globe, drawn closed
+  V-950: valve gate, drawn open
+  V-952: valve ball, drawn open
+  V-953: valve globe, drawn closed
+  V-954: valve gate, drawn closed
+  V-956: valve globe, drawn open
+  V-957: valve gate, drawn open
+  V-958: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-903 -- V-923
+  V-923 -- DRAIN-1
+  F-903 -- J-1   [line 8"-HS-6131]
+  J-1 -- V-926
+  V-926 -- DRAIN-2
+  J-1 -- J-2   [line 8"-HS-6131]
+  J-2 -- V-928   [line 8"-HS-6131]
+  V-928 -- FV-909   [line 8"-HS-6131]
+  FV-909 -- V-931   [line 8"-HS-6131]
+  V-931 -- J-3   [line 8"-HS-6131]
+  J-2 -- V-933   [line 8"-HS-6131]
+  V-933 -- J-3   [line 8"-HS-6131]
+  J-3 -- V-936   [line 8"-HS-6131]
+  V-936 -- V-939   [line 8"-HS-6131]
+  V-939 -- J-4   [line 8"-HS-6131]
+  J-4 -- CK-904   [line 8"-HS-6131]
+  CK-904 -- J-5   [line 8"-HS-6131]
+  J-4 -- V-942   [line 8"-HS-6131]
+  V-942 -- J-5   [line 8"-HS-6131]
+  J-5 -- K-902   [line 8"-HS-6131]
+  F-903 -- J-6   [line 8"-PC-5968]
+  J-6 -- V-943   [line 8"-FG-7305]
+  V-943 -- CK-907   [line 8"-FG-7305]
+  CK-907 -- T-903   [line 8"-FG-7305]
+  J-6 -- J-7   [line 8"-PC-5968]
+  J-7 -- V-945   [line 8"-PC-5968]
+  V-945 -- FV-911   [line 8"-PC-5968]
+  FV-911 -- V-946   [line 8"-PC-5968]
+  V-946 -- J-8   [line 8"-PC-5968]
+  J-7 -- V-949   [line 8"-PC-5968]
+  V-949 -- J-8   [line 8"-PC-5968]
+  J-8 -- J-9   [line 8"-PC-5968]
+  J-9 -- V-950   [line 8"-PC-5968]
+  V-950 -- FV-912   [line 8"-PC-5968]
+  FV-912 -- V-952   [line 8"-PC-5968]
+  V-952 -- J-10   [line 8"-PC-5968]
+  J-9 -- V-953   [line 8"-PC-5968]
+  V-953 -- J-10   [line 8"-PC-5968]
+  J-10 -- J-11   [line 8"-PC-5968]
+  J-11 -- V-954   [line 2"-CS-4963]
+  V-954 -- V-956   [line 2"-CS-4963]
+  V-956 -- H-907   [line 2"-CS-4963]
+  J-11 -- V-957   [line 8"-PC-5968]
+  V-957 -- J-12   [line 8"-PC-5968]
+  J-12 -- V-958
+  V-958 -- DRAIN-3
+  J-12 -- K-903   [line 8"-PC-5968]

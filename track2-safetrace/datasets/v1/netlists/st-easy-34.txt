@@ -1,0 +1,32 @@
+PLANT st-easy-34  (target equipment: D-109)
+
+EQUIPMENT AND VALVES:
+  D-109: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-106: source header, FROM NITROGEN HDR
+  T-107: source tank, LP STEAM
+  V-108: valve gate, drawn closed
+  V-109: valve ball, drawn open
+  V-111: valve gate, drawn closed
+  V-114: valve gate, drawn open
+  V-115: valve globe, drawn open
+  V-116: valve gate, drawn open
+  V-118: valve ball, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-109 -- V-108
+  V-108 -- DRAIN-1
+  D-109 -- V-109   [line 4"-LS-1978]
+  V-109 -- J-1   [line 4"-LS-1978]
+  J-1 -- V-111
+  V-111 -- VENT-2
+  J-1 -- V-114   [line 4"-LS-1978]
+  V-114 -- V-115   [line 4"-LS-1978]
+  V-115 -- T-107   [line 4"-LS-1978]
+  D-109 -- V-116   [line 6"-N-5601]
+  V-116 -- J-2   [line 6"-N-5601]
+  J-2 -- V-118
+  V-118 -- DRAIN-3
+  J-2 -- H-106   [line 6"-N-5601]

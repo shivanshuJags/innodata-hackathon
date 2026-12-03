@@ -1,0 +1,92 @@
+PLANT st-hard-37  (target equipment: P-905)
+
+EQUIPMENT AND VALVES:
+  CK-906: valve check
+  CK-907: valve check
+  CK-910: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-906: valve control
+  FV-909: valve control
+  FV-911: valve control
+  H-922: source header, FROM CAUSTIC 25% HDR
+  K-913: source compressor, LP STEAM
+  K-914: source compressor, HYDROGEN
+  P-905: target pump
+  T-909: source tank, INSTRUMENT AIR
+  V-906: valve ball, drawn closed
+  V-907: valve gate, drawn open
+  V-910: valve gate, drawn open
+  V-913: valve ball, drawn open
+  V-916: valve ball, drawn open
+  V-918: valve gate, drawn open
+  V-921: valve ball, drawn open
+  V-923: valve globe, drawn closed
+  V-924: valve globe, drawn open
+  V-926: valve gate, drawn open
+  V-927: valve globe, drawn closed
+  V-930: valve ball, drawn closed
+  V-931: valve ball, drawn closed
+  V-932: valve gate, drawn closed
+  V-933: valve gate, drawn open
+  V-936: valve ball, drawn closed
+  V-939: valve gate, drawn closed
+  V-942: valve gate, drawn open
+  V-945: valve gate, drawn open
+  V-947: valve gate, drawn open
+  V-948: valve globe, drawn closed
+  V-949: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-905 -- V-906
+  V-906 -- DRAIN-1
+  P-905 -- V-907   [line 6"-H-6999]
+  V-907 -- V-910   [line 6"-H-6999]
+  V-910 -- J-1   [line 6"-H-6999]
+  J-1 -- V-913   [line 3"-LS-9367]
+  V-913 -- V-916   [line 3"-LS-9367]
+  V-916 -- K-913   [line 3"-LS-9367]
+  J-1 -- J-2   [line 6"-H-6999]
+  J-2 -- V-918   [line 6"-H-6999]
+  V-918 -- FV-906   [line 6"-H-6999]
+  FV-906 -- V-921   [line 6"-H-6999]
+  V-921 -- J-3   [line 6"-H-6999]
+  J-2 -- V-923   [line 6"-H-6999]
+  V-923 -- J-3   [line 6"-H-6999]
+  J-3 -- J-4   [line 6"-H-6999]
+  J-4 -- V-924   [line 6"-H-6999]
+  V-924 -- FV-909   [line 6"-H-6999]
+  FV-909 -- V-926   [line 6"-H-6999]
+  V-926 -- J-5   [line 6"-H-6999]
+  J-4 -- V-927   [line 6"-H-6999]
+  V-927 -- J-5   [line 6"-H-6999]
+  J-5 -- J-6   [line 6"-H-6999]
+  J-6 -- V-930
+  V-930 -- DRAIN-2
+  J-6 -- V-931   [line 6"-H-6999]
+  V-931 -- V-932   [line 6"-H-6999]
+  V-932 -- K-914   [line 6"-H-6999]
+  P-905 -- CK-906   [line 8"-CS-5015]
+  CK-906 -- J-7   [line 8"-CS-5015]
+  J-7 -- V-933   [line 6"-IA-8313]
+  V-933 -- CK-907   [line 6"-IA-8313]
+  CK-907 -- T-909   [line 6"-IA-8313]
+  J-7 -- J-8   [line 8"-CS-5015]
+  J-8 -- V-936
+  V-936 -- DRAIN-3
+  J-8 -- J-9   [line 8"-CS-5015]
+  J-9 -- CK-910   [line 8"-CS-5015]
+  CK-910 -- J-10   [line 8"-CS-5015]
+  J-9 -- V-939   [line 8"-CS-5015]
+  V-939 -- J-10   [line 8"-CS-5015]
+  J-10 -- V-942   [line 8"-CS-5015]
+  V-942 -- J-11   [line 8"-CS-5015]
+  J-11 -- V-945   [line 8"-CS-5015]
+  V-945 -- FV-911   [line 8"-CS-5015]
+  FV-911 -- V-947   [line 8"-CS-5015]
+  V-947 -- J-12   [line 8"-CS-5015]
+  J-11 -- V-948   [line 8"-CS-5015]
+  V-948 -- J-12   [line 8"-CS-5015]
+  J-12 -- V-949   [line 8"-CS-5015]
+  V-949 -- H-922   [line 8"-CS-5015]

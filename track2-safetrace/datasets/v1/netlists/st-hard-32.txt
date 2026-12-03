@@ -1,0 +1,73 @@
+PLANT st-hard-32  (target equipment: P-407)
+
+EQUIPMENT AND VALVES:
+  CK-420: valve check
+  CK-422: valve check
+  CK-423: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  FV-422: valve control
+  FV-424: valve control
+  H-412: source header, FROM FUEL GAS HDR
+  H-415: source header, FROM SULFURIC ACID HDR
+  K-411: source compressor, SOUR WATER
+  P-407: target pump
+  V-419: valve gate, drawn closed
+  V-420: valve gate, drawn closed
+  V-421: valve globe, drawn open
+  V-424: valve ball, drawn open
+  V-425: valve gate, drawn open
+  V-426: valve globe, drawn closed
+  V-428: valve ball, drawn open
+  V-429: valve gate, drawn open
+  V-432: valve gate, drawn open
+  V-433: valve globe, drawn open
+  V-434: valve ball, drawn closed
+  V-436: valve gate, drawn open
+  V-438: valve gate, drawn closed
+  V-441: valve gate, drawn open
+  V-444: valve gate, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-407 -- V-419
+  V-419 -- DRAIN-1
+  P-407 -- J-1   [line 6"-SW-2335]
+  J-1 -- V-420
+  V-420 -- DRAIN-2
+  J-1 -- V-421   [line 6"-SW-2335]
+  V-421 -- J-2   [line 6"-SW-2335]
+  J-2 -- V-424   [line 6"-SW-2335]
+  V-424 -- FV-422   [line 6"-SW-2335]
+  FV-422 -- V-425   [line 6"-SW-2335]
+  V-425 -- J-3   [line 6"-SW-2335]
+  J-2 -- V-426   [line 6"-SW-2335]
+  V-426 -- J-3   [line 6"-SW-2335]
+  J-3 -- J-4   [line 6"-SW-2335]
+  J-4 -- V-428   [line 3"-FG-7564]
+  V-428 -- H-412   [line 3"-FG-7564]
+  J-4 -- J-5   [line 6"-SW-2335]
+  J-5 -- V-429   [line 6"-SW-2335]
+  V-429 -- FV-424   [line 6"-SW-2335]
+  FV-424 -- V-432   [line 6"-SW-2335]
+  V-432 -- J-6   [line 6"-SW-2335]
+  J-5 -- V-433   [line 6"-SW-2335]
+  V-433 -- J-6   [line 6"-SW-2335]
+  J-6 -- V-434   [line 6"-SW-2335]
+  V-434 -- K-411   [line 6"-SW-2335]
+  P-407 -- CK-420   [line 2"-SA-4170]
+  CK-420 -- V-436   [line 2"-SA-4170]
+  V-436 -- J-7   [line 2"-SA-4170]
+  J-7 -- CK-422   [line 2"-SA-4170]
+  CK-422 -- J-8   [line 2"-SA-4170]
+  J-7 -- V-438   [line 2"-SA-4170]
+  V-438 -- J-8   [line 2"-SA-4170]
+  J-8 -- J-9   [line 2"-SA-4170]
+  J-9 -- CK-423   [line 2"-SA-4170]
+  CK-423 -- J-10   [line 2"-SA-4170]
+  J-9 -- V-441   [line 2"-SA-4170]
+  V-441 -- J-10   [line 2"-SA-4170]
+  J-10 -- J-11   [line 2"-SA-4170]
+  J-11 -- V-444
+  V-444 -- VENT-3
+  J-11 -- H-415   [line 2"-SA-4170]

@@ -1,0 +1,19 @@
+[project]
+name = "taskfactory"
+version = "0.1.0"
+description = "Generate and validate Harbor feature-development tasks from a real repository."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+taskfactory = "taskfactory.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["taskfactory*"]
+
+[tool.setuptools.package-data]
+taskfactory = ["templates/*", "container/*"]

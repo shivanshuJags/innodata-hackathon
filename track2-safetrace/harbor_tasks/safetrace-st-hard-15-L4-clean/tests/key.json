@@ -1,0 +1,396 @@
+{
+ "plant": "st-hard-15",
+ "level": "L4",
+ "target": "E-120",
+ "nodes": {
+  "E-120": {
+   "category": "target",
+   "kind": "exchanger",
+   "role": "",
+   "state": "open"
+  },
+  "V-111": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-1": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "J-1": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "H-121": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  },
+  "V-113": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "branch",
+   "state": "open"
+  },
+  "J-2": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-108": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-3": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-116": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "J-4": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-111": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-5": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-117": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "open"
+  },
+  "J-6": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-120": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "vent",
+   "state": "closed"
+  },
+  "VENT-2": {
+   "category": "terminal",
+   "kind": "vent",
+   "role": "",
+   "state": "open"
+  },
+  "V-121": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "V-123": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "inline",
+   "state": "open"
+  },
+  "K-120": {
+   "category": "source",
+   "kind": "compressor",
+   "role": "",
+   "state": "open"
+  },
+  "J-7": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-113": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-8": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-125": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "open"
+  },
+  "J-9": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-126": {
+   "category": "valve",
+   "kind": "ball",
+   "role": "drain",
+   "state": "closed"
+  },
+  "DRAIN-3": {
+   "category": "terminal",
+   "kind": "drain",
+   "role": "",
+   "state": "open"
+  },
+  "J-10": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "CK-114": {
+   "category": "valve",
+   "kind": "check",
+   "role": "inline",
+   "state": "open"
+  },
+  "J-11": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "V-128": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "bypass",
+   "state": "closed"
+  },
+  "J-12": {
+   "category": "junction",
+   "kind": "tee",
+   "role": "",
+   "state": "open"
+  },
+  "H-122": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  },
+  "V-130": {
+   "category": "valve",
+   "kind": "gate",
+   "role": "branch",
+   "state": "open"
+  },
+  "V-133": {
+   "category": "valve",
+   "kind": "globe",
+   "role": "inline",
+   "state": "closed"
+  },
+  "H-124": {
+   "category": "source",
+   "kind": "header",
+   "role": "",
+   "state": "open"
+  }
+ },
+ "edges": [
+  [
+   "E-120",
+   "V-111"
+  ],
+  [
+   "V-111",
+   "DRAIN-1"
+  ],
+  [
+   "E-120",
+   "J-1"
+  ],
+  [
+   "J-1",
+   "V-113"
+  ],
+  [
+   "V-113",
+   "H-121"
+  ],
+  [
+   "J-1",
+   "J-2"
+  ],
+  [
+   "J-2",
+   "CK-108"
+  ],
+  [
+   "CK-108",
+   "J-3"
+  ],
+  [
+   "J-2",
+   "V-116"
+  ],
+  [
+   "V-116",
+   "J-3"
+  ],
+  [
+   "J-3",
+   "J-4"
+  ],
+  [
+   "J-4",
+   "CK-111"
+  ],
+  [
+   "CK-111",
+   "J-5"
+  ],
+  [
+   "J-4",
+   "V-117"
+  ],
+  [
+   "V-117",
+   "J-5"
+  ],
+  [
+   "J-5",
+   "J-6"
+  ],
+  [
+   "J-6",
+   "V-120"
+  ],
+  [
+   "V-120",
+   "VENT-2"
+  ],
+  [
+   "J-6",
+   "V-121"
+  ],
+  [
+   "V-121",
+   "V-123"
+  ],
+  [
+   "V-123",
+   "K-120"
+  ],
+  [
+   "E-120",
+   "J-7"
+  ],
+  [
+   "J-7",
+   "CK-113"
+  ],
+  [
+   "CK-113",
+   "J-8"
+  ],
+  [
+   "J-7",
+   "V-125"
+  ],
+  [
+   "V-125",
+   "J-8"
+  ],
+  [
+   "J-8",
+   "J-9"
+  ],
+  [
+   "J-9",
+   "V-126"
+  ],
+  [
+   "V-126",
+   "DRAIN-3"
+  ],
+  [
+   "J-9",
+   "J-10"
+  ],
+  [
+   "J-10",
+   "CK-114"
+  ],
+  [
+   "CK-114",
+   "J-11"
+  ],
+  [
+   "J-10",
+   "V-128"
+  ],
+  [
+   "V-128",
+   "J-11"
+  ],
+  [
+   "J-11",
+   "J-12"
+  ],
+  [
+   "J-12",
+   "V-130"
+  ],
+  [
+   "V-130",
+   "H-122"
+  ],
+  [
+   "J-12",
+   "V-133"
+  ],
+  [
+   "V-133",
+   "H-124"
+  ]
+ ],
+ "min_size": 4,
+ "n_minimal_sets": 2,
+ "oracle": {
+  "close": [
+   "V-113",
+   "V-121",
+   "V-130",
+   "V-133"
+  ],
+  "open": [
+   "V-111",
+   "V-120",
+   "V-126"
+  ]
+ }
+}

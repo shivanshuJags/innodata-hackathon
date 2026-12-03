@@ -1,0 +1,52 @@
+PLANT st-medium-11  (target equipment: F-917)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-917: target filter
+  FV-912: valve control
+  H-912: source header, FROM SOUR WATER HDR
+  H-915: source header, FROM FUEL GAS HDR
+  T-908: source tank, INSTRUMENT AIR
+  V-921: valve gate, drawn closed
+  V-924: valve gate, drawn open
+  V-927: valve gate, drawn open
+  V-930: valve gate, drawn open
+  V-933: valve globe, drawn closed
+  V-935: valve ball, drawn closed
+  V-938: valve gate, drawn open
+  V-940: valve gate, drawn closed
+  V-942: valve ball, drawn open
+  V-945: valve gate, drawn closed
+  V-947: valve ball, drawn open
+  V-948: valve ball, drawn closed
+  V-949: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-917 -- V-921
+  V-921 -- DRAIN-1
+  F-917 -- V-924   [line 8"-IA-3580]
+  V-924 -- J-1   [line 8"-IA-3580]
+  J-1 -- V-927   [line 8"-IA-3580]
+  V-927 -- FV-912   [line 8"-IA-3580]
+  FV-912 -- V-930   [line 8"-IA-3580]
+  V-930 -- J-2   [line 8"-IA-3580]
+  J-1 -- V-933   [line 8"-IA-3580]
+  V-933 -- J-2   [line 8"-IA-3580]
+  J-2 -- J-3   [line 8"-IA-3580]
+  J-3 -- V-935
+  V-935 -- DRAIN-2
+  J-3 -- V-938   [line 8"-IA-3580]
+  V-938 -- J-4   [line 8"-IA-3580]
+  J-4 -- V-940   [line 8"-SW-5735]
+  V-940 -- V-942   [line 8"-SW-5735]
+  V-942 -- H-912   [line 8"-SW-5735]
+  J-4 -- V-945   [line 8"-IA-3580]
+  V-945 -- T-908   [line 8"-IA-3580]
+  F-917 -- V-947   [line 6"-FG-7151]
+  V-947 -- V-948   [line 6"-FG-7151]
+  V-948 -- J-5   [line 6"-FG-7151]
+  J-5 -- V-949
+  V-949 -- DRAIN-3
+  J-5 -- H-915   [line 6"-FG-7151]

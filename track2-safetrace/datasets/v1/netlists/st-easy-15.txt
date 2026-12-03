@@ -1,0 +1,39 @@
+PLANT st-easy-15  (target equipment: E-120)
+
+EQUIPMENT AND VALVES:
+  CK-105: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  E-120: target exchanger
+  H-105: source header, FROM INSTRUMENT AIR HDR
+  K-103: source compressor, CRUDE OIL
+  K-105: source compressor, SULFURIC ACID
+  V-111: valve ball, drawn closed
+  V-113: valve globe, drawn open
+  V-116: valve ball, drawn open
+  V-117: valve gate, drawn closed
+  V-120: valve gate, drawn closed
+  V-122: valve gate, drawn closed
+  V-124: valve ball, drawn open
+  V-125: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-120 -- V-111
+  V-111 -- DRAIN-1
+  E-120 -- V-113   [line 3"-PC-6819]
+  V-113 -- J-1   [line 3"-PC-6819]
+  J-1 -- V-116   [line 8"-IA-6897]
+  V-116 -- CK-105   [line 8"-IA-6897]
+  CK-105 -- H-105   [line 8"-IA-6897]
+  J-1 -- J-2   [line 3"-PC-6819]
+  J-2 -- V-117
+  V-117 -- VENT-2
+  J-2 -- V-120   [line 3"-PC-6819]
+  V-120 -- K-103   [line 3"-PC-6819]
+  E-120 -- J-3   [line 3"-SA-2636]
+  J-3 -- V-122
+  V-122 -- VENT-3
+  J-3 -- V-124   [line 3"-SA-2636]
+  V-124 -- V-125   [line 3"-SA-2636]
+  V-125 -- K-105   [line 3"-SA-2636]

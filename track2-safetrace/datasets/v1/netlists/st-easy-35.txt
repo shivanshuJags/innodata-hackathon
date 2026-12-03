@@ -1,0 +1,34 @@
+PLANT st-easy-35  (target equipment: D-312)
+
+EQUIPMENT AND VALVES:
+  D-312: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  H-316: source header, FROM SOUR WATER HDR
+  H-319: source header, FROM NITROGEN HDR
+  V-318: valve gate, drawn closed
+  V-320: valve gate, drawn open
+  V-321: valve ball, drawn closed
+  V-324: valve gate, drawn open
+  V-326: valve globe, drawn open
+  V-329: valve gate, drawn closed
+  V-330: valve globe, drawn open
+  V-331: valve globe, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-312 -- V-318
+  V-318 -- DRAIN-1
+  D-312 -- V-320   [line 2"-SW-1382]
+  V-320 -- J-1   [line 2"-SW-1382]
+  J-1 -- V-321
+  V-321 -- DRAIN-2
+  J-1 -- V-324   [line 2"-SW-1382]
+  V-324 -- V-326   [line 2"-SW-1382]
+  V-326 -- H-316   [line 2"-SW-1382]
+  D-312 -- J-2   [line 2"-N-5335]
+  J-2 -- V-329
+  V-329 -- VENT-3
+  J-2 -- V-330   [line 2"-N-5335]
+  V-330 -- V-331   [line 2"-N-5335]
+  V-331 -- H-319   [line 2"-N-5335]

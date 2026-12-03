@@ -1,0 +1,71 @@
+PLANT st-hard-29  (target equipment: P-623)
+
+EQUIPMENT AND VALVES:
+  CK-607: valve check
+  CK-608: valve check
+  CK-610: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-604: valve control
+  H-613: source header, FROM CRUDE OIL HDR
+  H-614: source header, FROM LP STEAM HDR
+  H-615: source header, FROM NITROGEN HDR
+  K-605: source compressor, SOUR WATER
+  P-623: target pump
+  V-618: valve gate, drawn closed
+  V-621: valve gate, drawn open
+  V-622: valve gate, drawn closed
+  V-624: valve gate, drawn open
+  V-626: valve ball, drawn closed
+  V-629: valve gate, drawn open
+  V-632: valve gate, drawn closed
+  V-634: valve gate, drawn open
+  V-635: valve gate, drawn open
+  V-636: valve ball, drawn open
+  V-638: valve gate, drawn open
+  V-639: valve globe, drawn closed
+  V-640: valve gate, drawn closed
+  V-641: valve ball, drawn closed
+  V-643: valve gate, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-623 -- V-618
+  V-618 -- DRAIN-1
+  P-623 -- J-1   [line 6"-SW-3792]
+  J-1 -- V-621   [line 6"-PC-7509]
+  V-621 -- CK-607   [line 6"-PC-7509]
+  CK-607 -- H-613   [line 6"-PC-7509]
+  J-1 -- J-2   [line 6"-SW-3792]
+  J-2 -- CK-608   [line 6"-SW-3792]
+  CK-608 -- J-3   [line 6"-SW-3792]
+  J-2 -- V-622   [line 6"-SW-3792]
+  V-622 -- J-3   [line 6"-SW-3792]
+  J-3 -- V-624   [line 6"-SW-3792]
+  V-624 -- J-4   [line 6"-SW-3792]
+  J-4 -- V-626
+  V-626 -- DRAIN-2
+  J-4 -- J-5   [line 6"-SW-3792]
+  J-5 -- CK-610   [line 6"-SW-3792]
+  CK-610 -- J-6   [line 6"-SW-3792]
+  J-5 -- V-629   [line 6"-SW-3792]
+  V-629 -- J-6   [line 6"-SW-3792]
+  J-6 -- V-632   [line 6"-SW-3792]
+  V-632 -- J-7   [line 6"-SW-3792]
+  J-7 -- V-634   [line 2"-LS-7529]
+  V-634 -- V-635   [line 2"-LS-7529]
+  V-635 -- H-614   [line 2"-LS-7529]
+  J-7 -- K-605   [line 6"-SW-3792]
+  P-623 -- J-8   [line 2"-N-1121]
+  J-8 -- V-636   [line 2"-N-1121]
+  V-636 -- FV-604   [line 2"-N-1121]
+  FV-604 -- V-638   [line 2"-N-1121]
+  V-638 -- J-9   [line 2"-N-1121]
+  J-8 -- V-639   [line 2"-N-1121]
+  V-639 -- J-9   [line 2"-N-1121]
+  J-9 -- V-640   [line 2"-N-1121]
+  V-640 -- J-10   [line 2"-N-1121]
+  J-10 -- V-641
+  V-641 -- DRAIN-3
+  J-10 -- V-643   [line 2"-N-1121]
+  V-643 -- H-615   [line 2"-N-1121]

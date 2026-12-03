@@ -1,0 +1,38 @@
+{
+    "schema_version": 2,
+    "task": {
+        "name": "safetrace-st-hard-1-L1-scan",
+        "version": "1.0.0",
+        "type": "local",
+        "digest": "sha256:236a82dd26eb8af91c6b133757f7f96194640b6a847679535ca5750c6afaf829",
+        "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\harbor_tasks\\safetrace-st-hard-1-L1-scan"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent": {
+        "name": "oracle",
+        "skip_model_parsing": false,
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {},
+        "mcp_servers": []
+    },
+    "bridge_inputs": {},
+    "skills": [],
+    "environment": {
+        "type": "docker",
+        "force_build": false,
+        "delete": true,
+        "stream": false,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "verifier": {
+        "disable": false,
+        "environment_mode": "shared"
+    }
+}

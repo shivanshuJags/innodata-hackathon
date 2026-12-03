@@ -1,0 +1,10 @@
+{
+    "job_name": "2026-12-02__14-07-26",
+    "jobs_dir": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\validation\\harbor\\safetrace-st-hard-40-L4-scan\\oracle",
+    "quiet": true,
+    "tasks": [
+        {
+            "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\harbor_tasks\\safetrace-st-hard-40-L4-scan"
+        }
+    ]
+}

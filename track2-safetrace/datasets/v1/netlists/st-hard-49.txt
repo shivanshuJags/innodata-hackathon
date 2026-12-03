@@ -1,0 +1,69 @@
+PLANT st-hard-49  (target equipment: P-615)
+
+EQUIPMENT AND VALVES:
+  CK-612: valve check
+  CK-613: valve check
+  CK-614: valve check
+  CK-617: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  H-604: source header, FROM HOT WATER HDR
+  H-607: source header, FROM AMMONIA HDR
+  P-615: target pump
+  T-621: source tank, LP STEAM
+  V-602: valve ball, drawn closed
+  V-603: valve ball, drawn open
+  V-604: valve ball, drawn closed
+  V-607: valve globe, drawn open
+  V-609: valve globe, drawn open
+  V-612: valve gate, drawn closed
+  V-613: valve gate, drawn closed
+  V-615: valve gate, drawn open
+  V-618: valve ball, drawn closed
+  V-621: valve gate, drawn open
+  V-622: valve ball, drawn open
+  V-623: valve gate, drawn open
+  V-626: valve ball, drawn closed
+  V-628: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-615 -- V-602
+  V-602 -- DRAIN-1
+  P-615 -- V-603   [line 6"-HW-6350]
+  V-603 -- J-1   [line 6"-HW-6350]
+  J-1 -- V-604
+  V-604 -- VENT-2
+  J-1 -- V-607   [line 6"-HW-6350]
+  V-607 -- V-609   [line 6"-HW-6350]
+  V-609 -- J-2   [line 6"-HW-6350]
+  J-2 -- CK-612   [line 6"-HW-6350]
+  CK-612 -- J-3   [line 6"-HW-6350]
+  J-2 -- V-612   [line 6"-HW-6350]
+  V-612 -- J-3   [line 6"-HW-6350]
+  J-3 -- J-4   [line 6"-HW-6350]
+  J-4 -- CK-613   [line 6"-HW-6350]
+  CK-613 -- J-5   [line 6"-HW-6350]
+  J-4 -- V-613   [line 6"-HW-6350]
+  V-613 -- J-5   [line 6"-HW-6350]
+  J-5 -- H-604   [line 6"-HW-6350]
+  P-615 -- J-6   [line 4"-AM-1953]
+  J-6 -- CK-614   [line 4"-AM-1953]
+  CK-614 -- J-7   [line 4"-AM-1953]
+  J-6 -- V-615   [line 4"-AM-1953]
+  V-615 -- J-7   [line 4"-AM-1953]
+  J-7 -- J-8   [line 4"-AM-1953]
+  J-8 -- V-618
+  V-618 -- DRAIN-3
+  J-8 -- J-9   [line 4"-AM-1953]
+  J-9 -- V-621   [line 3"-LS-4994]
+  V-621 -- V-622   [line 3"-LS-4994]
+  V-622 -- T-621   [line 3"-LS-4994]
+  J-9 -- J-10   [line 4"-AM-1953]
+  J-10 -- CK-617   [line 4"-AM-1953]
+  CK-617 -- J-11   [line 4"-AM-1953]
+  J-10 -- V-623   [line 4"-AM-1953]
+  V-623 -- J-11   [line 4"-AM-1953]
+  J-11 -- V-626   [line 4"-AM-1953]
+  V-626 -- V-628   [line 4"-AM-1953]
+  V-628 -- H-607   [line 4"-AM-1953]

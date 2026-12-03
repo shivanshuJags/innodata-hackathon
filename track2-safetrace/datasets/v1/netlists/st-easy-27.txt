@@ -1,0 +1,41 @@
+PLANT st-easy-27  (target equipment: F-511)
+
+EQUIPMENT AND VALVES:
+  CK-510: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  F-511: target filter
+  H-510: source header, FROM HYDROGEN HDR
+  K-504: source compressor, FUEL GAS
+  K-507: source compressor, CAUSTIC 25%
+  V-522: valve gate, drawn closed
+  V-525: valve ball, drawn open
+  V-526: valve gate, drawn open
+  V-529: valve ball, drawn open
+  V-532: valve gate, drawn closed
+  V-534: valve gate, drawn open
+  V-536: valve globe, drawn open
+  V-538: valve ball, drawn closed
+  V-541: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  F-511 -- V-522
+  V-522 -- DRAIN-1
+  F-511 -- V-525   [line 4"-FG-1198]
+  V-525 -- V-526   [line 4"-FG-1198]
+  V-526 -- V-529   [line 4"-FG-1198]
+  V-529 -- J-1   [line 4"-FG-1198]
+  J-1 -- V-532
+  V-532 -- VENT-2
+  J-1 -- K-504   [line 4"-FG-1198]
+  F-511 -- V-534   [line 3"-H-5342]
+  V-534 -- J-2   [line 3"-H-5342]
+  J-2 -- V-536   [line 6"-CS-2064]
+  V-536 -- CK-510   [line 6"-CS-2064]
+  CK-510 -- K-507   [line 6"-CS-2064]
+  J-2 -- J-3   [line 3"-H-5342]
+  J-3 -- V-538
+  V-538 -- DRAIN-3
+  J-3 -- V-541   [line 3"-H-5342]
+  V-541 -- H-510   [line 3"-H-5342]

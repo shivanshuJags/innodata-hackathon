@@ -1,0 +1,41 @@
+PLANT st-easy-6  (target equipment: P-810)
+
+EQUIPMENT AND VALVES:
+  CK-806: valve check
+  CK-807: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  H-814: source header, FROM HP STEAM HDR
+  K-809: source compressor, SULFURIC ACID
+  P-810: target pump
+  T-820: source tank, CRUDE OIL
+  V-822: valve gate, drawn closed
+  V-825: valve gate, drawn open
+  V-826: valve ball, drawn open
+  V-829: valve gate, drawn open
+  V-831: valve ball, drawn closed
+  V-832: valve gate, drawn open
+  V-834: valve ball, drawn closed
+  V-837: valve gate, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-810 -- V-822
+  V-822 -- DRAIN-1
+  P-810 -- V-825   [line 4"-PC-2525]
+  V-825 -- V-826   [line 4"-PC-2525]
+  V-826 -- V-829   [line 4"-PC-2525]
+  V-829 -- J-1   [line 4"-PC-2525]
+  J-1 -- V-831
+  V-831 -- DRAIN-2
+  J-1 -- T-820   [line 4"-PC-2525]
+  P-810 -- CK-806   [line 4"-HS-5012]
+  CK-806 -- V-832   [line 4"-HS-5012]
+  V-832 -- J-2   [line 4"-HS-5012]
+  J-2 -- V-834
+  V-834 -- VENT-3
+  J-2 -- J-3   [line 4"-HS-5012]
+  J-3 -- V-837   [line 6"-SA-4649]
+  V-837 -- CK-807   [line 6"-SA-4649]
+  CK-807 -- K-809   [line 6"-SA-4649]
+  J-3 -- H-814   [line 4"-HS-5012]

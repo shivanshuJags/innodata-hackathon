@@ -1,0 +1,88 @@
+PLANT st-hard-31  (target equipment: P-806)
+
+EQUIPMENT AND VALVES:
+  CK-806: valve check
+  CK-809: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-812: valve control
+  FV-813: valve control
+  FV-816: valve control
+  H-802: source header, FROM SOUR WATER HDR
+  P-806: target pump
+  T-809: source tank, HOT WATER
+  T-810: source tank, HYDROGEN
+  T-811: source tank, CRUDE OIL
+  V-821: valve gate, drawn closed
+  V-823: valve gate, drawn open
+  V-825: valve gate, drawn closed
+  V-828: valve globe, drawn closed
+  V-830: valve gate, drawn open
+  V-832: valve ball, drawn open
+  V-835: valve ball, drawn closed
+  V-837: valve globe, drawn open
+  V-839: valve gate, drawn open
+  V-842: valve globe, drawn open
+  V-843: valve ball, drawn open
+  V-846: valve gate, drawn open
+  V-849: valve ball, drawn open
+  V-851: valve gate, drawn open
+  V-854: valve globe, drawn open
+  V-856: valve globe, drawn open
+  V-859: valve globe, drawn open
+  V-860: valve gate, drawn closed
+  V-861: valve globe, drawn open
+  V-862: valve globe, drawn open
+  V-864: valve globe, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-806 -- V-821
+  V-821 -- DRAIN-1
+  P-806 -- V-823   [line 3"-PC-2525]
+  V-823 -- J-1   [line 3"-PC-2525]
+  J-1 -- CK-806   [line 3"-PC-2525]
+  CK-806 -- J-2   [line 3"-PC-2525]
+  J-1 -- V-825   [line 3"-PC-2525]
+  V-825 -- J-2   [line 3"-PC-2525]
+  J-2 -- V-828   [line 3"-PC-2525]
+  V-828 -- J-3   [line 3"-PC-2525]
+  J-3 -- V-830   [line 4"-HW-4175]
+  V-830 -- V-832   [line 4"-HW-4175]
+  V-832 -- T-809   [line 4"-HW-4175]
+  J-3 -- J-4   [line 3"-PC-2525]
+  J-4 -- V-835
+  V-835 -- DRAIN-2
+  J-4 -- J-5   [line 3"-PC-2525]
+  J-5 -- V-837   [line 3"-PC-2525]
+  V-837 -- FV-812   [line 3"-PC-2525]
+  FV-812 -- V-839   [line 3"-PC-2525]
+  V-839 -- J-6   [line 3"-PC-2525]
+  J-5 -- V-842   [line 3"-PC-2525]
+  V-842 -- J-6   [line 3"-PC-2525]
+  J-6 -- V-843   [line 3"-PC-2525]
+  V-843 -- J-7   [line 3"-PC-2525]
+  J-7 -- V-846   [line 2"-H-7139]
+  V-846 -- V-849   [line 2"-H-7139]
+  V-849 -- T-810   [line 2"-H-7139]
+  J-7 -- T-811   [line 3"-PC-2525]
+  P-806 -- CK-809   [line 3"-SW-6471]
+  CK-809 -- J-8   [line 3"-SW-6471]
+  J-8 -- V-851   [line 3"-SW-6471]
+  V-851 -- FV-813   [line 3"-SW-6471]
+  FV-813 -- V-854   [line 3"-SW-6471]
+  V-854 -- J-9   [line 3"-SW-6471]
+  J-8 -- V-856   [line 3"-SW-6471]
+  V-856 -- J-9   [line 3"-SW-6471]
+  J-9 -- V-859   [line 3"-SW-6471]
+  V-859 -- J-10   [line 3"-SW-6471]
+  J-10 -- V-860
+  V-860 -- DRAIN-3
+  J-10 -- J-11   [line 3"-SW-6471]
+  J-11 -- V-861   [line 3"-SW-6471]
+  V-861 -- FV-816   [line 3"-SW-6471]
+  FV-816 -- V-862   [line 3"-SW-6471]
+  V-862 -- J-12   [line 3"-SW-6471]
+  J-11 -- V-864   [line 3"-SW-6471]
+  V-864 -- J-12   [line 3"-SW-6471]
+  J-12 -- H-802   [line 3"-SW-6471]

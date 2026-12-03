@@ -1,0 +1,23 @@
+{
+ "reward": 0.0,
+ "feature_passed": 0,
+ "feature_total": 13,
+ "regression_failures": 0,
+ "regression_total": 2410,
+ "failed_feature_tests": [
+  "tests/test_task_option_help_groups.py::test_help_group_empty_when_all_hidden",
+  "tests/test_task_option_help_groups.py::test_help_group_multiple_options_same_group",
+  "tests/test_task_option_help_groups.py::test_help_group_no_ungrouped_options",
+  "tests/test_task_option_help_groups.py::test_help_output_group_command",
+  "tests/test_task_option_help_groups.py::test_help_output_grouped_first_help_option_ungrouped",
+  "tests/test_task_option_help_groups.py::test_help_output_hidden_options_in_group",
+  "tests/test_task_option_help_groups.py::test_help_output_mixed_grouped_and_ungrouped",
+  "tests/test_task_option_help_groups.py::test_help_output_multiple_groups_ordering",
+  "tests/test_task_option_help_groups.py::test_help_output_single_group",
+  "tests/test_task_option_help_groups.py::test_help_output_ungrouped_first",
+  "tests/test_task_option_help_groups.py::test_option_help_group_default_none",
+  "tests/test_task_option_help_groups.py::test_option_help_group_explicit",
+  "tests/test_task_option_help_groups.py::test_option_help_group_via_decorator"
+ ],
+ "failed_regression_tests": []
+}

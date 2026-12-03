@@ -1,0 +1,9 @@
+{
+    "jobs_dir": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\validation\\harbor\\safetrace-st-easy-0-L2-clean\\oracle",
+    "quiet": true,
+    "tasks": [
+        {
+            "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\harbor_tasks\\safetrace-st-easy-0-L2-clean"
+        }
+    ]
+}

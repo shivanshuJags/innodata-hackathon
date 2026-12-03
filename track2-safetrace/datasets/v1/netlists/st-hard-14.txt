@@ -1,0 +1,75 @@
+PLANT st-hard-14  (target equipment: P-910)
+
+EQUIPMENT AND VALVES:
+  CK-911: valve check
+  CK-913: valve check
+  CK-915: valve check
+  CK-916: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-907: valve control
+  H-905: source header, FROM SULFURIC ACID HDR
+  K-920: source compressor, LP STEAM
+  K-922: source compressor, INSTRUMENT AIR
+  P-910: target pump
+  V-911: valve ball, drawn closed
+  V-914: valve gate, drawn open
+  V-915: valve ball, drawn open
+  V-918: valve globe, drawn open
+  V-920: valve gate, drawn open
+  V-923: valve ball, drawn closed
+  V-926: valve ball, drawn closed
+  V-927: valve gate, drawn open
+  V-928: valve gate, drawn closed
+  V-931: valve gate, drawn open
+  V-934: valve ball, drawn open
+  V-936: valve globe, drawn open
+  V-938: valve ball, drawn closed
+  V-941: valve gate, drawn closed
+  V-944: valve gate, drawn closed
+  V-946: valve ball, drawn closed
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-910 -- V-911
+  V-911 -- DRAIN-1
+  P-910 -- J-1   [line 4"-LS-3702]
+  J-1 -- V-914   [line 4"-LS-3702]
+  V-914 -- FV-907   [line 4"-LS-3702]
+  FV-907 -- V-915   [line 4"-LS-3702]
+  V-915 -- J-2   [line 4"-LS-3702]
+  J-1 -- V-918   [line 4"-LS-3702]
+  V-918 -- J-2   [line 4"-LS-3702]
+  J-2 -- V-920   [line 4"-LS-3702]
+  V-920 -- J-3   [line 4"-LS-3702]
+  J-3 -- V-923
+  V-923 -- DRAIN-2
+  J-3 -- V-926   [line 4"-LS-3702]
+  V-926 -- V-927   [line 4"-LS-3702]
+  V-927 -- J-4   [line 4"-LS-3702]
+  J-4 -- CK-911   [line 4"-LS-3702]
+  CK-911 -- J-5   [line 4"-LS-3702]
+  J-4 -- V-928   [line 4"-LS-3702]
+  V-928 -- J-5   [line 4"-LS-3702]
+  J-5 -- V-931   [line 4"-LS-3702]
+  V-931 -- K-920   [line 4"-LS-3702]
+  P-910 -- CK-913   [line 6"-SA-3758]
+  CK-913 -- J-6   [line 6"-SA-3758]
+  J-6 -- V-934   [line 2"-IA-3347]
+  V-934 -- V-936   [line 2"-IA-3347]
+  V-936 -- K-922   [line 2"-IA-3347]
+  J-6 -- V-938   [line 6"-SA-3758]
+  V-938 -- J-7   [line 6"-SA-3758]
+  J-7 -- CK-915   [line 6"-SA-3758]
+  CK-915 -- J-8   [line 6"-SA-3758]
+  J-7 -- V-941   [line 6"-SA-3758]
+  V-941 -- J-8   [line 6"-SA-3758]
+  J-8 -- J-9   [line 6"-SA-3758]
+  J-9 -- CK-916   [line 6"-SA-3758]
+  CK-916 -- J-10   [line 6"-SA-3758]
+  J-9 -- V-944   [line 6"-SA-3758]
+  V-944 -- J-10   [line 6"-SA-3758]
+  J-10 -- J-11   [line 6"-SA-3758]
+  J-11 -- V-946
+  V-946 -- DRAIN-3
+  J-11 -- H-905   [line 6"-SA-3758]

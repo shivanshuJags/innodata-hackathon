@@ -1,0 +1,32 @@
+PLANT st-easy-21  (target equipment: E-717)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-717: target exchanger
+  H-706: source header, FROM HYDROGEN HDR
+  K-714: source compressor, AMMONIA
+  V-706: valve gate, drawn closed
+  V-707: valve ball, drawn open
+  V-708: valve gate, drawn open
+  V-710: valve gate, drawn closed
+  V-712: valve ball, drawn open
+  V-715: valve gate, drawn closed
+  V-716: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-717 -- V-706
+  V-706 -- DRAIN-1
+  E-717 -- V-707   [line 6"-H-8239]
+  V-707 -- V-708   [line 6"-H-8239]
+  V-708 -- J-1   [line 6"-H-8239]
+  J-1 -- V-710
+  V-710 -- DRAIN-2
+  J-1 -- V-712   [line 6"-H-8239]
+  V-712 -- H-706   [line 6"-H-8239]
+  E-717 -- J-2   [line 6"-AM-4848]
+  J-2 -- V-715
+  V-715 -- DRAIN-3
+  J-2 -- V-716   [line 6"-AM-4848]
+  V-716 -- K-714   [line 6"-AM-4848]

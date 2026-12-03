@@ -1,0 +1,73 @@
+PLANT st-hard-13  (target equipment: D-509)
+
+EQUIPMENT AND VALVES:
+  CK-511: valve check
+  CK-512: valve check
+  CK-514: valve check
+  D-509: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-508: valve control
+  H-519: source header, FROM AMMONIA HDR
+  T-507: source tank, HYDROGEN
+  T-508: source tank, FUEL GAS
+  V-510: valve gate, drawn closed
+  V-513: valve ball, drawn closed
+  V-515: valve gate, drawn open
+  V-518: valve globe, drawn open
+  V-519: valve gate, drawn open
+  V-521: valve globe, drawn closed
+  V-524: valve ball, drawn open
+  V-527: valve gate, drawn open
+  V-528: valve ball, drawn open
+  V-530: valve globe, drawn open
+  V-531: valve globe, drawn closed
+  V-534: valve gate, drawn open
+  V-537: valve gate, drawn closed
+  V-539: valve gate, drawn closed
+  V-540: valve ball, drawn open
+  V-543: valve gate, drawn closed
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-509 -- V-510
+  V-510 -- DRAIN-1
+  D-509 -- J-1   [line 6"-H-3285]
+  J-1 -- V-513
+  V-513 -- VENT-2
+  J-1 -- V-515   [line 6"-H-3285]
+  V-515 -- J-2   [line 6"-H-3285]
+  J-2 -- V-518   [line 6"-H-3285]
+  V-518 -- FV-508   [line 6"-H-3285]
+  FV-508 -- V-519   [line 6"-H-3285]
+  V-519 -- J-3   [line 6"-H-3285]
+  J-2 -- V-521   [line 6"-H-3285]
+  V-521 -- J-3   [line 6"-H-3285]
+  J-3 -- V-524   [line 6"-H-3285]
+  V-524 -- J-4   [line 6"-H-3285]
+  J-4 -- CK-511   [line 6"-H-3285]
+  CK-511 -- J-5   [line 6"-H-3285]
+  J-4 -- V-527   [line 6"-H-3285]
+  V-527 -- J-5   [line 6"-H-3285]
+  J-5 -- J-6   [line 6"-H-3285]
+  J-6 -- V-528   [line 8"-AM-4861]
+  V-528 -- V-530   [line 8"-AM-4861]
+  V-530 -- H-519   [line 8"-AM-4861]
+  J-6 -- V-531   [line 6"-H-3285]
+  V-531 -- T-507   [line 6"-H-3285]
+  D-509 -- V-534   [line 6"-FG-5156]
+  V-534 -- J-7   [line 6"-FG-5156]
+  J-7 -- CK-512   [line 6"-FG-5156]
+  CK-512 -- J-8   [line 6"-FG-5156]
+  J-7 -- V-537   [line 6"-FG-5156]
+  V-537 -- J-8   [line 6"-FG-5156]
+  J-8 -- J-9   [line 6"-FG-5156]
+  J-9 -- V-539
+  V-539 -- DRAIN-3
+  J-9 -- V-540   [line 6"-FG-5156]
+  V-540 -- J-10   [line 6"-FG-5156]
+  J-10 -- CK-514   [line 6"-FG-5156]
+  CK-514 -- J-11   [line 6"-FG-5156]
+  J-10 -- V-543   [line 6"-FG-5156]
+  V-543 -- J-11   [line 6"-FG-5156]
+  J-11 -- T-508   [line 6"-FG-5156]

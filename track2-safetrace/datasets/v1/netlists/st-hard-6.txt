@@ -1,0 +1,83 @@
+PLANT st-hard-6  (target equipment: P-810)
+
+EQUIPMENT AND VALVES:
+  CK-807: valve check
+  CK-810: valve check
+  CK-813: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  FV-822: valve control
+  FV-824: valve control
+  H-822: source header, FROM NITROGEN HDR
+  K-809: source compressor, HP STEAM
+  K-812: source compressor, SULFURIC ACID
+  P-810: target pump
+  T-817: source tank, CRUDE OIL
+  V-822: valve gate, drawn closed
+  V-824: valve ball, drawn open
+  V-827: valve gate, drawn open
+  V-830: valve gate, drawn open
+  V-831: valve ball, drawn open
+  V-833: valve ball, drawn open
+  V-834: valve globe, drawn closed
+  V-835: valve gate, drawn open
+  V-837: valve ball, drawn closed
+  V-840: valve gate, drawn closed
+  V-843: valve gate, drawn closed
+  V-845: valve globe, drawn open
+  V-846: valve globe, drawn open
+  V-847: valve gate, drawn open
+  V-849: valve ball, drawn open
+  V-850: valve gate, drawn open
+  V-851: valve globe, drawn closed
+  V-852: valve ball, drawn open
+  V-855: valve ball, drawn closed
+  V-857: valve ball, drawn open
+  VENT-2: terminal vent, VENT
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-810 -- V-822
+  V-822 -- DRAIN-1
+  P-810 -- V-824   [line 2"-PC-7958]
+  V-824 -- V-827   [line 2"-PC-7958]
+  V-827 -- V-830   [line 2"-PC-7958]
+  V-830 -- J-1   [line 2"-PC-7958]
+  J-1 -- V-831   [line 2"-PC-7958]
+  V-831 -- FV-822   [line 2"-PC-7958]
+  FV-822 -- V-833   [line 2"-PC-7958]
+  V-833 -- J-2   [line 2"-PC-7958]
+  J-1 -- V-834   [line 2"-PC-7958]
+  V-834 -- J-2   [line 2"-PC-7958]
+  J-2 -- V-835   [line 2"-PC-7958]
+  V-835 -- J-3   [line 2"-PC-7958]
+  J-3 -- V-837
+  V-837 -- VENT-2
+  J-3 -- J-4   [line 2"-PC-7958]
+  J-4 -- V-840   [line 6"-HS-4649]
+  V-840 -- CK-807   [line 6"-HS-4649]
+  CK-807 -- K-809   [line 6"-HS-4649]
+  J-4 -- J-5   [line 2"-PC-7958]
+  J-5 -- CK-810   [line 2"-PC-7958]
+  CK-810 -- J-6   [line 2"-PC-7958]
+  J-5 -- V-843   [line 2"-PC-7958]
+  V-843 -- J-6   [line 2"-PC-7958]
+  J-6 -- J-7   [line 2"-PC-7958]
+  J-7 -- V-845   [line 4"-SA-7137]
+  V-845 -- V-846   [line 4"-SA-7137]
+  V-846 -- K-812   [line 4"-SA-7137]
+  J-7 -- T-817   [line 2"-PC-7958]
+  P-810 -- CK-813   [line 6"-N-2572]
+  CK-813 -- V-847   [line 6"-N-2572]
+  V-847 -- J-8   [line 6"-N-2572]
+  J-8 -- V-849   [line 6"-N-2572]
+  V-849 -- FV-824   [line 6"-N-2572]
+  FV-824 -- V-850   [line 6"-N-2572]
+  V-850 -- J-9   [line 6"-N-2572]
+  J-8 -- V-851   [line 6"-N-2572]
+  V-851 -- J-9   [line 6"-N-2572]
+  J-9 -- V-852   [line 6"-N-2572]
+  V-852 -- J-10   [line 6"-N-2572]
+  J-10 -- V-855
+  V-855 -- VENT-3
+  J-10 -- V-857   [line 6"-N-2572]
+  V-857 -- H-822   [line 6"-N-2572]

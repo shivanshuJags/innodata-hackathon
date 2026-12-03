@@ -1,0 +1,37 @@
+PLANT st-easy-22  (target equipment: E-404)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-404: target exchanger
+  H-419: source header, FROM HYDROGEN HDR
+  H-421: source header, FROM CRUDE OIL HDR
+  K-418: source compressor, HOT WATER
+  V-421: valve gate, drawn closed
+  V-423: valve ball, drawn closed
+  V-425: valve globe, drawn open
+  V-427: valve gate, drawn open
+  V-430: valve ball, drawn closed
+  V-433: valve ball, drawn closed
+  V-436: valve globe, drawn open
+  V-437: valve globe, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-404 -- V-421
+  V-421 -- DRAIN-1
+  E-404 -- J-1   [line 3"-H-2827]
+  J-1 -- V-423
+  V-423 -- DRAIN-2
+  J-1 -- V-425   [line 3"-H-2827]
+  V-425 -- J-2   [line 3"-H-2827]
+  J-2 -- V-427   [line 4"-HW-5433]
+  V-427 -- K-418   [line 4"-HW-5433]
+  J-2 -- V-430   [line 3"-H-2827]
+  V-430 -- H-419   [line 3"-H-2827]
+  E-404 -- J-3   [line 3"-PC-6034]
+  J-3 -- V-433
+  V-433 -- DRAIN-3
+  J-3 -- V-436   [line 3"-PC-6034]
+  V-436 -- V-437   [line 3"-PC-6034]
+  V-437 -- H-421   [line 3"-PC-6034]

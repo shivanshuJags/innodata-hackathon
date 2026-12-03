@@ -1,0 +1,52 @@
+PLANT st-medium-2  (target equipment: P-205)
+
+EQUIPMENT AND VALVES:
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  FV-219: valve control
+  H-219: source header, FROM AMMONIA HDR
+  K-209: source compressor, HOT WATER
+  K-210: source compressor, LP STEAM
+  P-205: target pump
+  V-219: valve ball, drawn closed
+  V-222: valve ball, drawn closed
+  V-224: valve gate, drawn closed
+  V-227: valve globe, drawn open
+  V-229: valve ball, drawn open
+  V-231: valve globe, drawn open
+  V-234: valve globe, drawn closed
+  V-236: valve gate, drawn open
+  V-238: valve ball, drawn closed
+  V-240: valve globe, drawn open
+  V-242: valve gate, drawn open
+  V-243: valve gate, drawn closed
+  V-245: valve gate, drawn open
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-205 -- V-219
+  V-219 -- DRAIN-1
+  P-205 -- V-222   [line 6"-AM-6217]
+  V-222 -- J-1   [line 6"-AM-6217]
+  J-1 -- V-224
+  V-224 -- DRAIN-2
+  J-1 -- J-2   [line 6"-AM-6217]
+  J-2 -- V-227   [line 6"-AM-6217]
+  V-227 -- FV-219   [line 6"-AM-6217]
+  FV-219 -- V-229   [line 6"-AM-6217]
+  V-229 -- J-3   [line 6"-AM-6217]
+  J-2 -- V-231   [line 6"-AM-6217]
+  V-231 -- J-3   [line 6"-AM-6217]
+  J-3 -- V-234   [line 6"-AM-6217]
+  V-234 -- V-236   [line 6"-AM-6217]
+  V-236 -- H-219   [line 6"-AM-6217]
+  P-205 -- J-4   [line 6"-LS-8553]
+  J-4 -- V-238
+  V-238 -- DRAIN-3
+  J-4 -- V-240   [line 6"-LS-8553]
+  V-240 -- J-5   [line 6"-LS-8553]
+  J-5 -- V-242   [line 8"-HW-7006]
+  V-242 -- K-209   [line 8"-HW-7006]
+  J-5 -- V-243   [line 6"-LS-8553]
+  V-243 -- V-245   [line 6"-LS-8553]
+  V-245 -- K-210   [line 6"-LS-8553]

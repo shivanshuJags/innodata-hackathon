@@ -1,0 +1,82 @@
+PLANT st-hard-8  (target equipment: E-614)
+
+EQUIPMENT AND VALVES:
+  CK-608: valve check
+  CK-610: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-614: target exchanger
+  FV-621: valve control
+  FV-622: valve control
+  H-619: source header, FROM AMMONIA HDR
+  H-620: source header, FROM HOT WATER HDR
+  T-605: source tank, INSTRUMENT AIR
+  T-606: source tank, SULFURIC ACID
+  V-617: valve ball, drawn closed
+  V-618: valve globe, drawn open
+  V-620: valve gate, drawn closed
+  V-623: valve gate, drawn open
+  V-625: valve gate, drawn open
+  V-628: valve gate, drawn open
+  V-631: valve globe, drawn open
+  V-634: valve ball, drawn open
+  V-636: valve globe, drawn closed
+  V-639: valve ball, drawn open
+  V-642: valve globe, drawn open
+  V-643: valve ball, drawn open
+  V-646: valve ball, drawn open
+  V-647: valve ball, drawn closed
+  V-648: valve gate, drawn open
+  V-649: valve gate, drawn open
+  V-650: valve ball, drawn open
+  V-652: valve globe, drawn closed
+  V-655: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-614 -- V-617
+  V-617 -- DRAIN-1
+  E-614 -- V-618   [line 6"-AM-2467]
+  V-618 -- J-1   [line 6"-AM-2467]
+  J-1 -- V-620
+  V-620 -- VENT-2
+  J-1 -- J-2   [line 6"-AM-2467]
+  J-2 -- V-623   [line 8"-IA-4406]
+  V-623 -- V-625   [line 8"-IA-4406]
+  V-625 -- T-605   [line 8"-IA-4406]
+  J-2 -- J-3   [line 6"-AM-2467]
+  J-3 -- CK-608   [line 6"-AM-2467]
+  CK-608 -- J-4   [line 6"-AM-2467]
+  J-3 -- V-628   [line 6"-AM-2467]
+  V-628 -- J-4   [line 6"-AM-2467]
+  J-4 -- J-5   [line 6"-AM-2467]
+  J-5 -- V-631   [line 6"-AM-2467]
+  V-631 -- FV-621   [line 6"-AM-2467]
+  FV-621 -- V-634   [line 6"-AM-2467]
+  V-634 -- J-6   [line 6"-AM-2467]
+  J-5 -- V-636   [line 6"-AM-2467]
+  V-636 -- J-6   [line 6"-AM-2467]
+  J-6 -- J-7   [line 6"-AM-2467]
+  J-7 -- V-639   [line 8"-SA-2599]
+  V-639 -- V-642   [line 8"-SA-2599]
+  V-642 -- T-606   [line 8"-SA-2599]
+  J-7 -- V-643   [line 6"-AM-2467]
+  V-643 -- H-619   [line 6"-AM-2467]
+  E-614 -- V-646   [line 2"-HW-9313]
+  V-646 -- J-8   [line 2"-HW-9313]
+  J-8 -- V-647
+  V-647 -- DRAIN-3
+  J-8 -- V-648   [line 2"-HW-9313]
+  V-648 -- J-9   [line 2"-HW-9313]
+  J-9 -- V-649   [line 2"-HW-9313]
+  V-649 -- FV-622   [line 2"-HW-9313]
+  FV-622 -- V-650   [line 2"-HW-9313]
+  V-650 -- J-10   [line 2"-HW-9313]
+  J-9 -- V-652   [line 2"-HW-9313]
+  V-652 -- J-10   [line 2"-HW-9313]
+  J-10 -- J-11   [line 2"-HW-9313]
+  J-11 -- CK-610   [line 2"-HW-9313]
+  CK-610 -- J-12   [line 2"-HW-9313]
+  J-11 -- V-655   [line 2"-HW-9313]
+  V-655 -- J-12   [line 2"-HW-9313]
+  J-12 -- H-620   [line 2"-HW-9313]

@@ -1,0 +1,55 @@
+PLANT st-medium-16  (target equipment: D-818)
+
+EQUIPMENT AND VALVES:
+  CK-804: valve check
+  CK-807: valve check
+  D-818: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  H-807: source header, FROM SOUR WATER HDR
+  H-810: source header, FROM LP STEAM HDR
+  T-808: source tank, INSTRUMENT AIR
+  V-822: valve gate, drawn closed
+  V-824: valve gate, drawn open
+  V-826: valve ball, drawn closed
+  V-829: valve gate, drawn open
+  V-831: valve gate, drawn open
+  V-832: valve gate, drawn closed
+  V-835: valve globe, drawn open
+  V-837: valve gate, drawn closed
+  V-840: valve gate, drawn closed
+  V-843: valve gate, drawn open
+  V-846: valve globe, drawn open
+  V-847: valve gate, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-818 -- V-822
+  V-822 -- DRAIN-1
+  D-818 -- V-824   [line 2"-SW-3522]
+  V-824 -- J-1   [line 2"-SW-3522]
+  J-1 -- V-826
+  V-826 -- DRAIN-2
+  J-1 -- V-829   [line 2"-SW-3522]
+  V-829 -- V-831   [line 2"-SW-3522]
+  V-831 -- J-2   [line 2"-SW-3522]
+  J-2 -- CK-804   [line 2"-SW-3522]
+  CK-804 -- J-3   [line 2"-SW-3522]
+  J-2 -- V-832   [line 2"-SW-3522]
+  V-832 -- J-3   [line 2"-SW-3522]
+  J-3 -- H-807   [line 2"-SW-3522]
+  D-818 -- V-835   [line 4"-LS-8551]
+  V-835 -- J-4   [line 4"-LS-8551]
+  J-4 -- V-837
+  V-837 -- VENT-3
+  J-4 -- J-5   [line 4"-LS-8551]
+  J-5 -- CK-807   [line 4"-LS-8551]
+  CK-807 -- J-6   [line 4"-LS-8551]
+  J-5 -- V-840   [line 4"-LS-8551]
+  V-840 -- J-6   [line 4"-LS-8551]
+  J-6 -- J-7   [line 4"-LS-8551]
+  J-7 -- V-843   [line 3"-IA-7655]
+  V-843 -- V-846   [line 3"-IA-7655]
+  V-846 -- T-808   [line 3"-IA-7655]
+  J-7 -- V-847   [line 4"-LS-8551]
+  V-847 -- H-810   [line 4"-LS-8551]

@@ -1,0 +1,55 @@
+PLANT st-medium-5  (target equipment: D-618)
+
+EQUIPMENT AND VALVES:
+  CK-611: valve check
+  CK-612: valve check
+  CK-613: valve check
+  D-618: target vessel
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  H-616: source header, FROM FUEL GAS HDR
+  H-618: source header, FROM HYDROGEN HDR
+  T-610: source tank, CRUDE OIL
+  V-609: valve gate, drawn closed
+  V-610: valve gate, drawn open
+  V-613: valve gate, drawn open
+  V-614: valve gate, drawn open
+  V-616: valve gate, drawn closed
+  V-617: valve gate, drawn closed
+  V-620: valve ball, drawn closed
+  V-621: valve ball, drawn closed
+  V-623: valve ball, drawn open
+  V-625: valve gate, drawn closed
+  V-628: valve gate, drawn closed
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  D-618 -- V-609
+  V-609 -- DRAIN-1
+  D-618 -- V-610   [line 3"-PC-2178]
+  V-610 -- V-613   [line 3"-PC-2178]
+  V-613 -- V-614   [line 3"-PC-2178]
+  V-614 -- J-1   [line 3"-PC-2178]
+  J-1 -- V-616
+  V-616 -- DRAIN-2
+  J-1 -- J-2   [line 3"-PC-2178]
+  J-2 -- CK-611   [line 3"-PC-2178]
+  CK-611 -- J-3   [line 3"-PC-2178]
+  J-2 -- V-617   [line 3"-PC-2178]
+  V-617 -- J-3   [line 3"-PC-2178]
+  J-3 -- T-610   [line 3"-PC-2178]
+  D-618 -- J-4   [line 4"-H-1055]
+  J-4 -- V-620
+  V-620 -- VENT-3
+  J-4 -- V-621   [line 4"-H-1055]
+  V-621 -- V-623   [line 4"-H-1055]
+  V-623 -- J-5   [line 4"-H-1055]
+  J-5 -- CK-612   [line 4"-H-1055]
+  CK-612 -- J-6   [line 4"-H-1055]
+  J-5 -- V-625   [line 4"-H-1055]
+  V-625 -- J-6   [line 4"-H-1055]
+  J-6 -- J-7   [line 4"-H-1055]
+  J-7 -- V-628   [line 2"-FG-8419]
+  V-628 -- CK-613   [line 2"-FG-8419]
+  CK-613 -- H-616   [line 2"-FG-8419]
+  J-7 -- H-618   [line 4"-H-1055]

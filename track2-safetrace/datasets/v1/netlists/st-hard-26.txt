@@ -1,0 +1,62 @@
+PLANT st-hard-26  (target equipment: E-417)
+
+EQUIPMENT AND VALVES:
+  CK-422: valve check
+  CK-423: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-3: terminal drain, TO DRAIN
+  E-417: target exchanger
+  FV-417: valve control
+  K-417: source compressor, HYDROGEN
+  T-408: source tank, SULFURIC ACID
+  T-411: source tank, CRUDE OIL
+  V-406: valve gate, drawn closed
+  V-407: valve gate, drawn open
+  V-408: valve ball, drawn closed
+  V-411: valve gate, drawn open
+  V-412: valve gate, drawn open
+  V-414: valve gate, drawn closed
+  V-415: valve ball, drawn open
+  V-416: valve globe, drawn open
+  V-419: valve globe, drawn open
+  V-421: valve globe, drawn closed
+  V-422: valve gate, drawn open
+  V-425: valve gate, drawn closed
+  V-428: valve gate, drawn open
+  VENT-2: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  E-417 -- V-406
+  V-406 -- DRAIN-1
+  E-417 -- V-407   [line 4"-PC-4991]
+  V-407 -- J-1   [line 4"-PC-4991]
+  J-1 -- V-408
+  V-408 -- VENT-2
+  J-1 -- J-2   [line 4"-PC-4991]
+  J-2 -- CK-422   [line 4"-PC-4991]
+  CK-422 -- J-3   [line 4"-PC-4991]
+  J-2 -- V-411   [line 4"-PC-4991]
+  V-411 -- J-3   [line 4"-PC-4991]
+  J-3 -- V-412   [line 4"-PC-4991]
+  V-412 -- J-4   [line 4"-PC-4991]
+  J-4 -- V-414   [line 8"-SA-1733]
+  V-414 -- T-408   [line 8"-SA-1733]
+  J-4 -- V-415   [line 4"-PC-4991]
+  V-415 -- J-5   [line 4"-PC-4991]
+  J-5 -- V-416   [line 4"-PC-4991]
+  V-416 -- FV-417   [line 4"-PC-4991]
+  FV-417 -- V-419   [line 4"-PC-4991]
+  V-419 -- J-6   [line 4"-PC-4991]
+  J-5 -- V-421   [line 4"-PC-4991]
+  V-421 -- J-6   [line 4"-PC-4991]
+  J-6 -- T-411   [line 4"-PC-4991]
+  E-417 -- V-422   [line 2"-H-3191]
+  V-422 -- J-7   [line 2"-H-3191]
+  J-7 -- V-425
+  V-425 -- DRAIN-3
+  J-7 -- J-8   [line 2"-H-3191]
+  J-8 -- CK-423   [line 2"-H-3191]
+  CK-423 -- J-9   [line 2"-H-3191]
+  J-8 -- V-428   [line 2"-H-3191]
+  V-428 -- J-9   [line 2"-H-3191]
+  J-9 -- K-417   [line 2"-H-3191]

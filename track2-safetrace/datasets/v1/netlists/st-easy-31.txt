@@ -1,0 +1,37 @@
+PLANT st-easy-31  (target equipment: P-806)
+
+EQUIPMENT AND VALVES:
+  CK-810: valve check
+  DRAIN-1: terminal drain, TO DRAIN
+  DRAIN-2: terminal drain, TO DRAIN
+  H-812: source header, FROM HYDROGEN HDR
+  K-819: source compressor, CRUDE OIL
+  P-806: target pump
+  T-813: source tank, HOT WATER
+  V-821: valve gate, drawn closed
+  V-823: valve gate, drawn open
+  V-825: valve gate, drawn open
+  V-827: valve gate, drawn closed
+  V-828: valve gate, drawn closed
+  V-830: valve gate, drawn closed
+  V-833: valve ball, drawn open
+  VENT-3: terminal vent, VENT
+
+PIPE CONNECTIONS (tees are shown as J-n):
+  P-806 -- V-821
+  V-821 -- DRAIN-1
+  P-806 -- J-1   [line 8"-PC-2525]
+  J-1 -- V-823   [line 4"-HW-5039]
+  V-823 -- T-813   [line 4"-HW-5039]
+  J-1 -- V-825   [line 8"-PC-2525]
+  V-825 -- V-827   [line 8"-PC-2525]
+  V-827 -- J-2   [line 8"-PC-2525]
+  J-2 -- V-828
+  V-828 -- DRAIN-2
+  J-2 -- K-819   [line 8"-PC-2525]
+  P-806 -- CK-810   [line 3"-H-8084]
+  CK-810 -- J-3   [line 3"-H-8084]
+  J-3 -- V-830
+  V-830 -- VENT-3
+  J-3 -- V-833   [line 3"-H-8084]
+  V-833 -- H-812   [line 3"-H-8084]

@@ -1,0 +1,120 @@
+{
+    "id": "c2909002-ace5-4dff-8123-62f2c50a74d5",
+    "task_name": "innodata-hackathon/safetrace-st-easy-10-L4-clean",
+    "trial_name": "safetrace-st-easy-10-L4-clean__5pAzodp",
+    "trial_uri": "file:///C:/Users/shiva/Documents/My%20Study/AI/innodata-hackathon/track2-safetrace/validation/harbor/safetrace-st-easy-10-L4-clean/oracle/2026-12-02__13-55-47/safetrace-st-easy-10-L4-clean__5pAzodp",
+    "task_id": {
+        "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\harbor_tasks\\safetrace-st-easy-10-L4-clean"
+    },
+    "source": null,
+    "task_checksum": "42f187f77613fb52b61496c19b50af6fd2006feccd069e52c570ab0c20cb220a",
+    "config": {
+        "task": {
+            "path": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\harbor_tasks\\safetrace-st-easy-10-L4-clean",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "safetrace-st-easy-10-L4-clean__5pAzodp",
+        "trials_dir": "C:\\Users\\shiva\\Documents\\My Study\\AI\\innodata-hackathon\\track2-safetrace\\validation\\harbor\\safetrace-st-easy-10-L4-clean\\oracle\\2026-12-02__13-55-47",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "fa1a040f-fb0b-4673-8963-75ce904ede31",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-12-02T08:25:48.334800Z",
+    "finished_at": "2026-12-02T08:26:16.015802Z",
+    "environment_setup": {
+        "started_at": "2026-12-02T08:25:48.462898Z",
+        "finished_at": "2026-12-02T08:25:55.684027Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-02T08:25:55.684533Z",
+        "finished_at": "2026-12-02T08:25:55.684533Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-02T08:25:55.684533Z",
+        "finished_at": "2026-12-02T08:25:57.723940Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-02T08:25:59.652410Z",
+        "finished_at": "2026-12-02T08:26:05.020520Z"
+    },
+    "step_results": null
+}
